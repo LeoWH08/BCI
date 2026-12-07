@@ -1,0 +1,102 @@
+Predicted subject 6 train/test 30 30
+Predicted subject 7 train/test 30 30
+Predicted subject 8 train/test 30 30
+Predicted subject 9 train/test 30 30
+{
+  "argmax": {
+    "n": 120,
+    "accepted": 120,
+    "correct": 47,
+    "wrong": 73,
+    "coverage": 1.0,
+    "correct_per_trial": 0.39166666666666666,
+    "wrong_per_trial": 0.6083333333333333,
+    "selective_error": 0.6083333333333333,
+    "intended_pick_trials": 90,
+    "correct_picks": 30,
+    "correct_pick_per_intended": 0.3333333333333333,
+    "mean_decision_or_timeout_s": 4.0,
+    "mean_accepted_decision_s": 4.0,
+    "timeouts": 0
+  },
+  "fixed_065": {
+    "n": 120,
+    "accepted": 77,
+    "correct": 28,
+    "wrong": 49,
+    "coverage": 0.6416666666666667,
+    "correct_per_trial": 0.23333333333333334,
+    "wrong_per_trial": 0.4083333333333333,
+    "selective_error": 0.6363636363636364,
+    "intended_pick_trials": 90,
+    "correct_picks": 18,
+    "correct_pick_per_intended": 0.2,
+    "mean_decision_or_timeout_s": 4.0,
+    "mean_accepted_decision_s": 4.0,
+    "timeouts": 43
+  },
+  "legacy_065": {
+    "n": 120,
+    "accepted": 99,
+    "correct": 39,
+    "wrong": 60,
+    "coverage": 0.825,
+    "correct_per_trial": 0.325,
+    "wrong_per_trial": 0.5,
+    "selective_error": 0.6060606060606061,
+    "intended_pick_trials": 90,
+    "correct_picks": 26,
+    "correct_pick_per_intended": 0.28888888888888886,
+    "mean_decision_or_timeout_s": 3.2708333333333335,
+    "mean_accepted_decision_s": 3.1161616161616164,
+    "timeouts": 21
+  },
+  "fixed_tuned": {
+    "n": 120,
+    "accepted": 77,
+    "correct": 28,
+    "wrong": 49,
+    "coverage": 0.6416666666666667,
+    "correct_per_trial": 0.23333333333333334,
+    "wrong_per_trial": 0.4083333333333333,
+    "selective_error": 0.6363636363636364,
+    "intended_pick_trials": 90,
+    "correct_picks": 18,
+    "correct_pick_per_intended": 0.2,
+    "mean_decision_or_timeout_s": 4.0,
+    "mean_accepted_decision_s": 4.0,
+    "timeouts": 43
+  },
+  "legacy_tuned": {
+    "n": 120,
+    "accepted": 91,
+    "correct": 36,
+    "wrong": 55,
+    "coverage": 0.7583333333333333,
+    "correct_per_trial": 0.3,
+    "wrong_per_trial": 0.4583333333333333,
+    "selective_error": 0.6043956043956044,
+    "intended_pick_trials": 90,
+    "correct_picks": 25,
+    "correct_pick_per_intended": 0.2777777777777778,
+    "mean_decision_or_timeout_s": 3.3291666666666666,
+    "mean_accepted_decision_s": 3.1153846153846154,
+    "timeouts": 29
+  },
+  "temporal_tuned": {
+    "n": 120,
+    "accepted": 84,
+    "correct": 29,
+    "wrong": 55,
+    "coverage": 0.7,
+    "correct_per_trial": 0.24166666666666667,
+    "wrong_per_trial": 0.4583333333333333,
+    "selective_error": 0.6547619047619048,
+    "intended_pick_trials": 90,
+    "correct_picks": 17,
+    "correct_pick_per_intended": 0.18888888888888888,
+    "mean_decision_or_timeout_s": 3.308333333333333,
+    "mean_accepted_decision_s": 3.011904761904762,
+    "timeouts": 36
+  }
+}

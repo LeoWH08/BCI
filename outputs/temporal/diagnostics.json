@@ -1,0 +1,508 @@
+{
+  "transitions": {
+    "fixed_tuned": {
+      "correct": {
+        "correct": 24,
+        "wrong": 0,
+        "abstain": 4
+      },
+      "wrong": {
+        "correct": 0,
+        "wrong": 46,
+        "abstain": 3
+      },
+      "abstain": {
+        "correct": 5,
+        "wrong": 9,
+        "abstain": 29
+      }
+    },
+    "legacy_tuned": {
+      "correct": {
+        "correct": 28,
+        "wrong": 1,
+        "abstain": 7
+      },
+      "wrong": {
+        "correct": 0,
+        "wrong": 50,
+        "abstain": 5
+      },
+      "abstain": {
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 24
+      }
+    }
+  },
+  "all_four_windows_same_leader": {
+    "n": 66,
+    "correct": 22,
+    "wrong": 44,
+    "records": [
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 0,
+        "correct": false,
+        "mean_confidence": 0.9037777031196905
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 1,
+        "correct": true,
+        "mean_confidence": 0.9992408051432398
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 2,
+        "correct": false,
+        "mean_confidence": 0.6723046065016952
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 6,
+        "correct": true,
+        "mean_confidence": 0.904411898106931
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 7,
+        "correct": false,
+        "mean_confidence": 0.960191766974702
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 8,
+        "correct": true,
+        "mean_confidence": 0.8441476097816967
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 9,
+        "correct": false,
+        "mean_confidence": 0.9766034606199565
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 11,
+        "correct": false,
+        "mean_confidence": 0.9738718929857229
+      },
+      {
+        "subject": 6,
+        "run": 12,
+        "index": 12,
+        "correct": false,
+        "mean_confidence": 0.9812020126673994
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 0,
+        "correct": false,
+        "mean_confidence": 0.9930151732580379
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 1,
+        "correct": false,
+        "mean_confidence": 0.9966541811380918
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 2,
+        "correct": false,
+        "mean_confidence": 0.9738422690391451
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 3,
+        "correct": false,
+        "mean_confidence": 0.9987525677771154
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 4,
+        "correct": false,
+        "mean_confidence": 0.9992381929683458
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 5,
+        "correct": false,
+        "mean_confidence": 0.9990637122680656
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 6,
+        "correct": false,
+        "mean_confidence": 0.9999823581841343
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 7,
+        "correct": false,
+        "mean_confidence": 0.9673937359012974
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 8,
+        "correct": false,
+        "mean_confidence": 0.8759626023330581
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 9,
+        "correct": false,
+        "mean_confidence": 0.9685018470346458
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 10,
+        "correct": false,
+        "mean_confidence": 0.9996935311032322
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 11,
+        "correct": false,
+        "mean_confidence": 0.984937816954851
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 12,
+        "correct": false,
+        "mean_confidence": 0.9863074147389599
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 13,
+        "correct": false,
+        "mean_confidence": 0.998044121977724
+      },
+      {
+        "subject": 6,
+        "run": 14,
+        "index": 14,
+        "correct": false,
+        "mean_confidence": 0.9663109234982568
+      },
+      {
+        "subject": 7,
+        "run": 12,
+        "index": 4,
+        "correct": true,
+        "mean_confidence": 0.9809467154163725
+      },
+      {
+        "subject": 7,
+        "run": 12,
+        "index": 6,
+        "correct": true,
+        "mean_confidence": 0.7947148420894259
+      },
+      {
+        "subject": 7,
+        "run": 12,
+        "index": 10,
+        "correct": false,
+        "mean_confidence": 0.873757592520591
+      },
+      {
+        "subject": 7,
+        "run": 12,
+        "index": 11,
+        "correct": true,
+        "mean_confidence": 0.9200171682948768
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 0,
+        "correct": true,
+        "mean_confidence": 0.8777774983172049
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 1,
+        "correct": true,
+        "mean_confidence": 0.9924482450647614
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 4,
+        "correct": false,
+        "mean_confidence": 0.8251697138516687
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 5,
+        "correct": true,
+        "mean_confidence": 0.8730571494100559
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 10,
+        "correct": true,
+        "mean_confidence": 0.9961495037083569
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 11,
+        "correct": true,
+        "mean_confidence": 0.9999467802074518
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 13,
+        "correct": false,
+        "mean_confidence": 0.6991860977744602
+      },
+      {
+        "subject": 7,
+        "run": 14,
+        "index": 14,
+        "correct": true,
+        "mean_confidence": 0.8890335900065406
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 0,
+        "correct": false,
+        "mean_confidence": 0.9992692734921484
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 1,
+        "correct": false,
+        "mean_confidence": 0.9993268219226421
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 2,
+        "correct": false,
+        "mean_confidence": 0.9348146616612962
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 3,
+        "correct": false,
+        "mean_confidence": 0.9734856937046011
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 4,
+        "correct": false,
+        "mean_confidence": 0.9997806028605227
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 5,
+        "correct": false,
+        "mean_confidence": 0.9910399215361322
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 6,
+        "correct": false,
+        "mean_confidence": 0.9623716627746784
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 7,
+        "correct": false,
+        "mean_confidence": 0.9959218985364234
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 8,
+        "correct": false,
+        "mean_confidence": 0.7805302980625427
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 9,
+        "correct": false,
+        "mean_confidence": 0.9985297544725167
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 10,
+        "correct": false,
+        "mean_confidence": 0.9917579858102443
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 11,
+        "correct": false,
+        "mean_confidence": 0.9167141865580611
+      },
+      {
+        "subject": 8,
+        "run": 12,
+        "index": 12,
+        "correct": false,
+        "mean_confidence": 0.9829792897661209
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 2,
+        "correct": true,
+        "mean_confidence": 0.7619739362388265
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 4,
+        "correct": true,
+        "mean_confidence": 0.8823259021888656
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 6,
+        "correct": true,
+        "mean_confidence": 0.9874344631420707
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 7,
+        "correct": true,
+        "mean_confidence": 0.9024943067286932
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 9,
+        "correct": true,
+        "mean_confidence": 0.8904698575816818
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 10,
+        "correct": true,
+        "mean_confidence": 0.9997413275290934
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 11,
+        "correct": false,
+        "mean_confidence": 0.9550784383528661
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 13,
+        "correct": true,
+        "mean_confidence": 0.9938069352717755
+      },
+      {
+        "subject": 8,
+        "run": 14,
+        "index": 14,
+        "correct": true,
+        "mean_confidence": 0.7703906911923196
+      },
+      {
+        "subject": 9,
+        "run": 12,
+        "index": 4,
+        "correct": false,
+        "mean_confidence": 0.9513054085417836
+      },
+      {
+        "subject": 9,
+        "run": 12,
+        "index": 5,
+        "correct": false,
+        "mean_confidence": 0.8880937087582149
+      },
+      {
+        "subject": 9,
+        "run": 12,
+        "index": 6,
+        "correct": false,
+        "mean_confidence": 0.9238179209149654
+      },
+      {
+        "subject": 9,
+        "run": 12,
+        "index": 10,
+        "correct": true,
+        "mean_confidence": 0.909048781237028
+      },
+      {
+        "subject": 9,
+        "run": 12,
+        "index": 12,
+        "correct": false,
+        "mean_confidence": 0.7703611549392524
+      },
+      {
+        "subject": 9,
+        "run": 14,
+        "index": 5,
+        "correct": false,
+        "mean_confidence": 0.6884839991456928
+      },
+      {
+        "subject": 9,
+        "run": 14,
+        "index": 10,
+        "correct": false,
+        "mean_confidence": 0.9847848200069385
+      },
+      {
+        "subject": 9,
+        "run": 14,
+        "index": 14,
+        "correct": true,
+        "mean_confidence": 0.7397505080760332
+      }
+    ]
+  },
+  "interpretation": "Stable predictions need not be correct; diagnostics are post-hoc and not an independent new method."
+}

@@ -1,0 +1,21 @@
+{
+  "raw_personal_to_bias_personal": {
+    "correct": {
+      "correct": 17,
+      "wrong": 4,
+      "abstain": 6
+    },
+    "wrong": {
+      "correct": 3,
+      "wrong": 22,
+      "abstain": 16
+    },
+    "abstain": {
+      "correct": 15,
+      "wrong": 12,
+      "abstain": 25
+    }
+  },
+  "corrected_argmax": 26,
+  "spoiled_argmax": 11
+}

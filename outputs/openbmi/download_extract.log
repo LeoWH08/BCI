@@ -1,0 +1,35 @@
+Cached 1 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 2 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 2 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 3 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 3 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 4 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 4 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 5 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 5 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 6 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 6 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 7 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 7 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 8 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 8 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 9 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 9 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 10 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 10 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 11 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 11 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 12 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 12 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 13 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 13 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 14 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 14 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 15 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 15 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 16 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 16 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 17 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 17 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 18 1 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}
+Cached 18 2 {'train': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}, 'test': {'n': 100, 'class_counts': [50, 50], 'mapping': {1: 'right', 2: 'left'}}}

@@ -1,0 +1,54 @@
+Prepared 6 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 7 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 8 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 9 {'train': 30, 'calibration': 30, 'test': 30}
+{
+  "development_subjects": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "confirmation_subjects": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "train_runs": [
+    4,
+    6
+  ],
+  "calibration_runs": [
+    8,
+    10
+  ],
+  "test_runs": [
+    12,
+    14
+  ],
+  "decoder": "logcov",
+  "decision_s": 4.0,
+  "risk_budget": 0.3,
+  "regularization_grid": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selected": {
+    "temperature": 0.1,
+    "bias": 0.01
+  },
+  "raw_global_threshold": 0.9,
+  "train60_global_threshold": 0.75,
+  "personal_threshold_selection": "Max correct subject-calibration trials under <=30% wrong/all; tie fewer wrong then higher threshold. Grid .25: .025:1 plus 1.01 abstain.",
+  "regularization_selection": "Development max correct under <=30% wrong/all; tie fewer wrong then larger regularization. If none feasible, minimum wrong then maximum correct then larger regularization.",
+  "calibration_split": "5-fold stratified trial-level OOF for calibrated thresholds, full 30-trial fit for inference. Raw personal threshold uses same 30 calibration labels.",
+  "primary": "bias_personal versus raw_personal (same 30+30 budget); compare temperature_personal and train60_fixed equal-total-data control.",
+  "success": "More correct tasks without more wrong, or fewer wrong without fewer correct. Otherwise report tradeoff/failure.",
+  "safety": "Empirical calibration budget is not a guaranteed test risk bound.",
+  "code_sha256": {
+    "src/eegcontrol/personalization.py": "0c3d5b553af9ce5963c984e5b342a6a223a6b4a03962e07fbfeaf2afac1f4ca5",
+    "scripts/personalization_experiment.py": "0b66892dae8b5ad28040fde801baf88c3f815e48d3b8376bc00a51ddda0318a0"
+  }
+}

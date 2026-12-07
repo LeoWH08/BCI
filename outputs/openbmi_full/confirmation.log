@@ -1,0 +1,116 @@
+Prepared external user 37
+Prepared external user 38
+Prepared external user 39
+Prepared external user 40
+Prepared external user 41
+Prepared external user 42
+Prepared external user 43
+Prepared external user 44
+Prepared external user 45
+Prepared external user 46
+Prepared external user 47
+Prepared external user 48
+Prepared external user 49
+Prepared external user 50
+Prepared external user 51
+Prepared external user 52
+Prepared external user 53
+Prepared external user 54
+{
+  "raw_argmax": {
+    "n": 1800,
+    "correct": 1143,
+    "wrong": 657,
+    "abstain": 0,
+    "correct_rate": 0.635,
+    "wrong_rate": 0.365
+  },
+  "raw_fixed065": {
+    "n": 1800,
+    "correct": 968,
+    "wrong": 483,
+    "abstain": 349,
+    "correct_rate": 0.5377777777777778,
+    "wrong_rate": 0.2683333333333333
+  },
+  "raw_global": {
+    "n": 1800,
+    "correct": 1042,
+    "wrong": 541,
+    "abstain": 217,
+    "correct_rate": 0.5788888888888889,
+    "wrong_rate": 0.3005555555555556
+  },
+  "raw_personal": {
+    "n": 1800,
+    "correct": 972,
+    "wrong": 468,
+    "abstain": 360,
+    "correct_rate": 0.54,
+    "wrong_rate": 0.26
+  },
+  "temperature_personal": {
+    "n": 1800,
+    "correct": 978,
+    "wrong": 474,
+    "abstain": 348,
+    "correct_rate": 0.5433333333333333,
+    "wrong_rate": 0.2633333333333333
+  },
+  "bias_argmax": {
+    "n": 1800,
+    "correct": 1187,
+    "wrong": 613,
+    "abstain": 0,
+    "correct_rate": 0.6594444444444445,
+    "wrong_rate": 0.34055555555555556
+  },
+  "bias_personal": {
+    "n": 1800,
+    "correct": 1023,
+    "wrong": 441,
+    "abstain": 336,
+    "correct_rate": 0.5683333333333334,
+    "wrong_rate": 0.245
+  },
+  "full_argmax": {
+    "n": 1800,
+    "correct": 1267,
+    "wrong": 533,
+    "abstain": 0,
+    "correct_rate": 0.7038888888888889,
+    "wrong_rate": 0.2961111111111111
+  },
+  "full_global": {
+    "n": 1800,
+    "correct": 1267,
+    "wrong": 533,
+    "abstain": 0,
+    "correct_rate": 0.7038888888888889,
+    "wrong_rate": 0.2961111111111111
+  },
+  "recent_global": {
+    "n": 1800,
+    "correct": 1188,
+    "wrong": 562,
+    "abstain": 50,
+    "correct_rate": 0.66,
+    "wrong_rate": 0.31222222222222223
+  },
+  "joint_argmax": {
+    "n": 1800,
+    "correct": 1231,
+    "wrong": 569,
+    "abstain": 0,
+    "correct_rate": 0.6838888888888889,
+    "wrong_rate": 0.3161111111111111
+  },
+  "joint_personal": {
+    "n": 1800,
+    "correct": 1080,
+    "wrong": 449,
+    "abstain": 271,
+    "correct_rate": 0.6,
+    "wrong_rate": 0.24944444444444444
+  }
+}

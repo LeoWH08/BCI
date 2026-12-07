@@ -1,0 +1,7682 @@
+[
+  {
+    "seed": 100,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.498240133794853,
+        -0.17375381424958516,
+        0.02483291329299147
+      ],
+      "pixels": 404,
+      "spread": 0.049964713798479166
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798089566897044,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3778022212166242,
+      0.3746875166340517,
+      0.024989624379941587
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.1754486273218883e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49674860270504595,
+          -0.17517221591094992,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49674859670465454,
+          -0.17517221897875448,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.49674859542500394,
+          -0.17517221929618784,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4963250777944387,
+          -0.17010243473421902,
+          0.02498913488134071
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4963219953810275,
+          -0.16757603583085845,
+          0.27798089566897044
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37808533020702206,
+          0.374964215746334,
+          0.2779845388574271
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3780900943996484,
+          0.37480046027982766,
+          0.03299204314615402
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37759031356775913,
+          0.3740011975658451,
+          0.025861370200738386
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3778022212166242,
+          0.3746875166340517,
+          0.024989624379941587
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002058282843737292,
+    "initial_true_xyz_for_evaluation": [
+      0.49674860270504595,
+      -0.17517221591094992,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.002058282843737292
+  },
+  {
+    "seed": 100,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47203727983496513,
+        -0.02193511122730419,
+        0.024832405292237736
+      ],
+      "pixels": 359,
+      "spread": 0.04699077319519368
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797741005061055,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3767139457323124,
+      0.37403033129996466,
+      0.024989544750167396
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.9994936091310014e-08,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46944268326450567,
+          -0.022852338724633766,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46944267726411426,
+          -0.02285234179243822,
+          0.024989601810259287
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46944267598446365,
+          -0.02285234210987158,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4689958955194456,
+          -0.01808062207270295,
+          0.0249891805527333
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4689955658036109,
+          -0.015223317801746497,
+          0.27797741005061055
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3769590354552446,
+          0.3749329272103954,
+          0.2779836686366239
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.376963965471402,
+          0.3747587752631054,
+          0.0329913416412982
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37677380049469644,
+          0.3738650840569464,
+          0.025216158681805323
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3767139457323124,
+          0.37403033129996466,
+          0.024989544750167396
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0027519516066416357,
+    "initial_true_xyz_for_evaluation": [
+      0.46944268326450567,
+      -0.022852338724633766,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0027519516066416357
+  },
+  {
+    "seed": 100,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5037418655665181,
+        0.1849517491389433,
+        0.02483291329299147
+      ],
+      "pixels": 397,
+      "spread": 0.04841041871174387
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779806801428268,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.38021973951025295,
+      0.37395134653318973,
+      0.024989853710103174
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.3593521744823932e-11,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5036822409352559,
+          0.18482366794389013,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5036822349348634,
+          0.18482366487608556,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5036822336552128,
+          0.1848236645586522,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5036822349235275,
+          0.1848236914091187,
+          0.02498959994093978
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5036811354098936,
+          0.18562709122080695,
+          0.2779806801428268
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37994366402360186,
+          0.37503316776332013,
+          0.2779849460174364
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37994781709465464,
+          0.3750367565854182,
+          0.03299161182603742
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.38005832117136584,
+          0.37390219850589296,
+          0.02520546202212031
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.38021973951025295,
+          0.37395134653318973,
+          0.024989853710103174
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.00014127947189666407,
+    "initial_true_xyz_for_evaluation": [
+      0.5036822409352559,
+      0.18482366794389013,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.00014127947189666407
+  },
+  {
+    "seed": 101,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5037418655665181,
+        -0.18465717290476058,
+        0.024832769548709527
+      ],
+      "pixels": 397,
+      "spread": 0.04984418516045497
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798120820353295,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3776648749554252,
+      0.37477568629243635,
+      0.02498962652562424
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 4.52832216168986e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5021761464604729,
+          -0.18702886559226561,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5021761404600804,
+          -0.18702886866007018,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5021761391804298,
+          -0.18702886897750354,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5018389083306604,
+          -0.1825650044324496,
+          0.02498907972782676
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5018368269300104,
+          -0.18032319136383712,
+          0.27798120820353295
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3780982384201625,
+          0.37499296194147186,
+          0.27798438499784855
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.378102990742614,
+          0.3748294421491192,
+          0.032991809183927315
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3776100726683763,
+          0.37400983669481314,
+          0.025782188951923933
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3776648749554252,
+          0.37477568629243635,
+          0.02498962652562424
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0028419012162634737,
+    "initial_true_xyz_for_evaluation": [
+      0.5021761464604729,
+      -0.18702886559226561,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0028419012162634737
+  },
+  {
+    "seed": 101,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49548726663171266,
+        0.005471026878305229,
+        0.024832805484780014
+      ],
+      "pixels": 360,
+      "spread": 0.0495625981359355
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797935090162235,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3781263832577279,
+      0.37404873306499686,
+      0.024989542089002493
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.66977021246135e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49423979177844435,
+          0.004563992002126245,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49423978577805294,
+          0.004563988934321819,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.49423978449840233,
+          0.0045639886168884905,
+          0.02498960077638724
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4938666533784385,
+          0.009472067274831478,
+          0.02498904995228077
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4938662898184365,
+          0.012657127177116196,
+          0.27797935090162235
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37838169798746224,
+          0.3749857470200403,
+          0.2779840190046095
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3783865124066977,
+          0.37481382076226855,
+          0.03299196304213372
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37822858927965836,
+          0.3738912607911337,
+          0.02524842636904074
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3781263832577279,
+          0.37404873306499686,
+          0.024989542089002493
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0015423701812930094,
+    "initial_true_xyz_for_evaluation": [
+      0.49423979177844435,
+      0.004563992002126245,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0015423701812930094
+  },
+  {
+    "seed": 101,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4717078717234301,
+        0.20155250498956362,
+        0.024832333489003572
+      ],
+      "pixels": 402,
+      "spread": 0.049159672110968305
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797795151712673,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.37826897496858763,
+      0.37402111995790815,
+      0.02498968409635663
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.3044066654876047e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4697159492397919,
+          0.20113636706180144,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46971594323940047,
+          0.20113636399399687,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46971594195974986,
+          0.2011363636765635,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46971485754897613,
+          0.20095589466493963,
+          0.02498941169710351
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46971027140643207,
+          0.200866928537071,
+          0.27797795151712673
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37800871391978585,
+          0.3750338785019299,
+          0.2779831669225997
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37801291809173304,
+          0.3750363579896759,
+          0.03299000629849351
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3783090701837792,
+          0.37386260847922737,
+          0.025189407063737214
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37826897496858763,
+          0.37402111995790815,
+          0.02498968409635663
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002034926523426745,
+    "initial_true_xyz_for_evaluation": [
+      0.4697159492397919,
+      0.20113636706180144,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.002034926523426745
+  },
+  {
+    "seed": 102,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.465122410468622,
+        -0.17425017829102502,
+        0.024831971270352818
+      ],
+      "pixels": 400,
+      "spread": 0.04995531047530405
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797696608221373,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37717102961898646,
+      0.3740257355095782,
+      0.024989540522939786
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.132370567695916e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4629990784301607,
+          -0.17570274151733292,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4629990724297693,
+          -0.1757027445851375,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4629990711501187,
+          -0.17570274490257085,
+          0.02498960077638725
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4625340952555963,
+          -0.17065869598978137,
+          0.02498910454055826
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4625297856456927,
+          -0.16826521508989725,
+          0.27797696608221373
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37740877952800816,
+          0.3749362352100068,
+          0.27798252818624297
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3774136637548155,
+          0.37475883330339443,
+          0.032990486936194406
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37723406337456045,
+          0.3738627698146329,
+          0.025214428671062817
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37717102961898646,
+          0.3740257355095782,
+          0.024989540522939786
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0025726404474738307,
+    "initial_true_xyz_for_evaluation": [
+      0.4629990784301607,
+      -0.17570274151733292,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0025726404474738307
+  },
+  {
+    "seed": 102,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.498240133794853,
+        -0.008207159827225467,
+        0.024832805484780014
+      ],
+      "pixels": 360,
+      "spread": 0.04913226682920324
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779798808161718,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37726322757744973,
+      0.37403335723699704,
+      0.024989099698296782
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.8301482339271137e-05,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4961913600390878,
+          -0.010136905421329554,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4961913540386964,
+          -0.010136908489133978,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4961913527590458,
+          -0.010136908806567308,
+          0.02498960077638726
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4957383353358295,
+          -0.00480058390183408,
+          0.024989068520500146
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4957377637168376,
+          -0.0015092278620702575,
+          0.2779798808161718
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37750073658329975,
+          0.3749462945819421,
+          0.2779845121815117
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3775053878237667,
+          0.3747822952883938,
+          0.03299246159655953
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37732540910108303,
+          0.37386881323530097,
+          0.025218196778060108
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37726322757744973,
+          0.37403335723699704,
+          0.024989099698296782
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002814496750802225,
+    "initial_true_xyz_for_evaluation": [
+      0.4961913600390878,
+      -0.010136905421329554,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.002814496750802225
+  },
+  {
+    "seed": 102,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4913554556965623,
+        0.17932851360014493,
+        0.024832769548709527
+      ],
+      "pixels": 400,
+      "spread": 0.04980287012060014
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798017693433935,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3772524042388519,
+      0.37403342941697376,
+      0.024989548217174848
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.9013063869693366e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4892444972572606,
+          0.17819429075595486,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4892444912568692,
+          0.1781942876881503,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4892444899772186,
+          0.17819428737071694,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.48886443292737264,
+          0.18308623740919522,
+          0.024989083405666718
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4888618293723472,
+          0.18701163252258163,
+          0.27798017693433935
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3775089355457637,
+          0.37497220409134063,
+          0.27798404766190166
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37751367789832047,
+          0.3747958622480056,
+          0.032991571608805226
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3773379248723422,
+          0.37388462281700674,
+          0.025224774724252226
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3772524042388519,
+          0.37403342941697376,
+          0.024989548217174848
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0023963737172531517,
+    "initial_true_xyz_for_evaluation": [
+      0.4892444972572606,
+      0.17819429075595486,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0023963737172531517
+  },
+  {
+    "seed": 103,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47203698308529074,
+        -0.19195314380643694,
+        0.024832333489003572
+      ],
+      "pixels": 396,
+      "spread": 0.04736287961734886
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779776716658184,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3779230699950756,
+      0.37403808878988837,
+      0.02498954153252207
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.867739467285655e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.47063368281609286,
+          -0.1937840061280419,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47063367681570145,
+          -0.19378400919584646,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.47063367553605084,
+          -0.19378400951327981,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.47019016525262286,
+          -0.1885130389045161,
+          0.02498917817318551
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.47018581138169835,
+          -0.18605078339713882,
+          0.2779776716658184
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37815112350185154,
+          0.37495970840669685,
+          0.2779828267410853
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3781560580307267,
+          0.3748189132495472,
+          0.032990693704688316
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3779859599607926,
+          0.37387506384228186,
+          0.02521447340703824
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3779230699950756,
+          0.37403808878988837,
+          0.02498954153252207
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0023067961518529394,
+    "initial_true_xyz_for_evaluation": [
+      0.47063368281609286,
+      -0.1937840061280419,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0023067961518529394
+  },
+  {
+    "seed": 103,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.46650607792775467,
+        0.01920168643577688,
+        0.024832369390620654
+      ],
+      "pixels": 360,
+      "spread": 0.04703438580084812
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779766504233422,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37687882705750575,
+      0.3739160908949345,
+      0.024989440740488103
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 7.777561196926646e-06,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46410000758466075,
+          0.01800901502032728,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46410000158426934,
+          0.018009011952522826,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46410000030461873,
+          0.01800901163508947,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4636571658368087,
+          0.022940704525541693,
+          0.024989181324851718
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46365748476746493,
+          0.026093299146988845,
+          0.2779766504233422
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37715146527317267,
+          0.3749398860554929,
+          0.27798318826516927
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3771564546243182,
+          0.37477637760545174,
+          0.03299085396643124
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3770510925249784,
+          0.373769037605412,
+          0.02531591944324806
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37687882705750575,
+          0.3739160908949345,
+          0.024989440740488103
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002685449608752073,
+    "initial_true_xyz_for_evaluation": [
+      0.46410000758466075,
+      0.01800901502032728,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002685449608752073
+  },
+  {
+    "seed": 103,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49961581739677263,
+        0.16142038966126085,
+        0.024832769548709527
+      ],
+      "pixels": 396,
+      "spread": 0.047135763616484194
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779804958302445,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37762214149144985,
+      0.37404227547301055,
+      0.024989449284989453
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.4937425587300286e-06,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49787664559896394,
+          0.1601782044196794,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49787663959857253,
+          0.16017820135187483,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4978766383189219,
+          0.16017820103444147,
+          0.02498960077638725
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4975075992280917,
+          0.16517255008428477,
+          0.024989025602098487
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4975052702853172,
+          0.16911840374438242,
+          0.2779804958302445
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3778923305603302,
+          0.37498240957370427,
+          0.2779843328711528
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3778972407023121,
+          0.37478594275254173,
+          0.032991796842072645
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.377738557000991,
+          0.3738814767375251,
+          0.025267348285682067
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37762214149144985,
+          0.37404227547301055,
+          0.024989449284989453
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0021372278111366364,
+    "initial_true_xyz_for_evaluation": [
+      0.49787664559896394,
+      0.1601782044196794,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0021372278111366364
+  },
+  {
+    "seed": 104,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.498240133794853,
+        -0.1682812531708581,
+        0.024832769548709527
+      ],
+      "pixels": 397,
+      "spread": 0.049627118224449984
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798096856070603,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3780248692390177,
+      0.3740474382083852,
+      0.024989470951423946
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 6.832744538514211e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49692776179842224,
+          -0.17039250982797693,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49692775579803083,
+          -0.1703925128957815,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4969277545183802,
+          -0.17039251321321486,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49648619020895396,
+          -0.1649911249964018,
+          0.024989182700630184
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49648312219372437,
+          -0.16234211095914916,
+          0.27798096856070603
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37824646690218877,
+          0.3749639468840598,
+          0.27798463487925507
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.378251163309261,
+          0.37482519768068856,
+          0.032992141118503585
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3780791904766242,
+          0.3738855147855986,
+          0.025205584566056406
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3780248692390177,
+          0.3740474382083852,
+          0.024989470951423946
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0024859052534729155,
+    "initial_true_xyz_for_evaluation": [
+      0.49692776179842224,
+      -0.17039250982797693,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0024859052534729155
+  },
+  {
+    "seed": 104,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.46788973608921575,
+        -0.01645818283044224,
+        0.024832226078443917
+      ],
+      "pixels": 360,
+      "spread": 0.0492241900910807
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797658756308274,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37713024380951693,
+      0.3747756866862885,
+      0.024989624358845573
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 6.3699046037869335e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4658039625912867,
+          -0.018729322362297244,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4658039565908953,
+          -0.0187293254301017,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4658039553112447,
+          -0.018729325747535056,
+          0.024989600776387233
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46547060825600917,
+          -0.01449203886257112,
+          0.024989143070827002
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4654707742936385,
+          -0.011839945769425344,
+          0.27797658756308274
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3775813029731162,
+          0.374988204479165,
+          0.27798306549285035
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3775862311279534,
+          0.3748205241082341,
+          0.032990768972020114
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37707273517785045,
+          0.3740144059652775,
+          0.025780072633279513
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37713024380951693,
+          0.3747756866862885,
+          0.024989624358845573
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0030835897680816303,
+    "initial_true_xyz_for_evaluation": [
+      0.4658039625912867,
+      -0.018729322362297244,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0030835897680816303
+  },
+  {
+    "seed": 104,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4745529050757181,
+        0.1932817435147157,
+        0.0248324770954719
+      ],
+      "pixels": 399,
+      "spread": 0.049310728462014175
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779782542931173,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.37930886675932246,
+      0.374078013315053,
+      0.02498967096931826
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 4.531097719252635e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.47375298563771884,
+          0.19269450864693516,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47375297963732743,
+          0.1926945055791306,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4737529783576768,
+          0.19269450526169724,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.473751843483498,
+          0.19258968289601752,
+          0.024989303157485248
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.47374736312938065,
+          0.19252945893052412,
+          0.2779782542931173
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37920051247041164,
+          0.37503314008090227,
+          0.27798348504994747
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3792062231101344,
+          0.37503512847429776,
+          0.03299029676449387
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3792844506139976,
+          0.37392849375229986,
+          0.02516142881236321
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37930886675932246,
+          0.374078013315053,
+          0.02498967096931826
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.000992328522832189,
+    "initial_true_xyz_for_evaluation": [
+      0.47375298563771884,
+      0.19269450864693516,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.000992328522832189
+  },
+  {
+    "seed": 105,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4899777668052126,
+        -0.15442420185114547,
+        0.024832695542315444
+      ],
+      "pixels": 387,
+      "spread": 0.04919709085523219
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797911846507023,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3761821423784433,
+      0.3740205135051373,
+      0.024989539238519695
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.957787573013674e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.48690928786002274,
+          -0.15542692848528136,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.48690928185963134,
+          -0.15542693155308593,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.48690928057998073,
+          -0.15542693187051929,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4864279958673202,
+          -0.15069646570210385,
+          0.024989159459193017
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.48642476452345496,
+          -0.14834661581817074,
+          0.27797911846507023
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37645023858603976,
+          0.3749092733771721,
+          0.2779834874935957
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3764549150647995,
+          0.3747617707747696,
+          0.032991092858565975
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37624687221180564,
+          0.3738542427936462,
+          0.02521991721507298
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3761821423784433,
+          0.3740205135051373,
+          0.024989539238519695
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0032281610461497964,
+    "initial_true_xyz_for_evaluation": [
+      0.48690928786002274,
+      -0.15542692848528136,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0032281610461497964
+  },
+  {
+    "seed": 105,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4623550446602543,
+        0.0013748688591632154,
+        0.0248324770954719
+      ],
+      "pixels": 362,
+      "spread": 0.04941565864747709
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779759690331833,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37679070984581736,
+      0.3740284692353252,
+      0.024989514042202808
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.6107897028959923e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4598359939522767,
+          0.00033529982914337435,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4598359879518853,
+          0.00033529676133894627,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4598359866722347,
+          0.0003352964439056167,
+          0.02498960077638726
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4593898149502008,
+          0.005181661678013324,
+          0.02498918871178231
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.45939073759745913,
+          0.008184373492578764,
+          0.2779759690331833
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3770355123699719,
+          0.37493561488013977,
+          0.27798276589731724
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37704024555260585,
+          0.3747433785231445,
+          0.032990523839846506
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37685654708269595,
+          0.37386380396909896,
+          0.025219943225237927
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37679070984581736,
+          0.3740284692353252,
+          0.024989514042202808
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0027251275635351057,
+    "initial_true_xyz_for_evaluation": [
+      0.4598359939522767,
+      0.00033529982914337435,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0027251275635351057
+  },
+  {
+    "seed": 105,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47618229918747246,
+        0.1658658933707844,
+        0.024832551866355045
+      ],
+      "pixels": 396,
+      "spread": 0.04972160415611521
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779779945250853,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.37892083362966816,
+      0.3740302260700344,
+      0.0249896405314539
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.010786064905357e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.47482146875409326,
+          0.16530089454298796,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47482146275370185,
+          0.1653008914751834,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.47482146147405124,
+          0.16530089115775004,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.47482151995782845,
+          0.16543751201738802,
+          0.02498962652455986
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.47481611037516325,
+          0.16617013125562974,
+          0.2779779945250853
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37863969577166967,
+          0.37503340428259946,
+          0.2779833120812126
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3786441235610101,
+          0.375036344630069,
+          0.032990330563777655
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3789550484959297,
+          0.3738666593863472,
+          0.02518766991575447
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37892083362966816,
+          0.3740302260700344,
+          0.0249896405314539
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0014734595833691398,
+    "initial_true_xyz_for_evaluation": [
+      0.47482146875409326,
+      0.16530089454298796,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0014734595833691398
+  },
+  {
+    "seed": 106,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5050185097557791,
+        -0.20100247380288006,
+        0.02483291329299147
+      ],
+      "pixels": 415,
+      "spread": 0.04944162911080904
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779821310113298,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3784047560697085,
+      0.37472395431232863,
+      0.024989812785697754
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.3920346458013617e-09,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5041199139531121,
+          -0.20297990961466142,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5041199079527195,
+          -0.20297991268246598,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5041199066730689,
+          -0.20297991299989934,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5037075855967954,
+          -0.19764649727580244,
+          0.024989171417792434
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5037059104278617,
+          -0.1951051617076881,
+          0.2779821310113298
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37869025848158266,
+          0.3749806939215083,
+          0.2779849247027927
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3786952196865779,
+          0.37479416357677786,
+          0.03299235908778013
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37821392308191915,
+          0.37399870411305475,
+          0.025878873299708074
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3784047560697085,
+          0.37472395431232863,
+          0.024989812785697754
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002172032874126507,
+    "initial_true_xyz_for_evaluation": [
+      0.5041199139531121,
+      -0.20297990961466142,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002172032874126507
+  },
+  {
+    "seed": 106,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.463738572216602,
+        -3.65376132127615e-17,
+        0.02483206182501551
+      ],
+      "pixels": 360,
+      "spread": 0.04705518401562181
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797652896554753,
+    "finger_contacts": [
+      2,
+      2
+    ],
+    "final_xyz": [
+      0.3767049666088192,
+      0.3746136302785239,
+      0.02498962278511693
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.322131624296946e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46113885567149226,
+          -0.0017866441029710807,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46113884967110086,
+          -0.001786647170775509,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46113884839145025,
+          -0.0017866474882088387,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46066430559245397,
+          0.00343602339544544,
+          0.024989261924904166
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46066498966987873,
+          0.006591486918329863,
+          0.27797652896554753
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3769263840158199,
+          0.3742504551839926,
+          0.277983239051499
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3769311475324546,
+          0.37415226134362706,
+          0.03299097298519347
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37661133728714813,
+          0.37395184175037255,
+          0.0257262263296116
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3767049666088192,
+          0.3746136302785239,
+          0.02498962278511693
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.003154460851809445,
+    "initial_true_xyz_for_evaluation": [
+      0.46113885567149226,
+      -0.0017866441029710807,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.003154460851809445
+  },
+  {
+    "seed": 106,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5050015317589042,
+        0.16271628831661722,
+        0.02483291329299147
+      ],
+      "pixels": 378,
+      "spread": 0.049382656919600365
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779814258866472,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37752183622143365,
+      0.37475117374671635,
+      0.02498962572241012
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.281508315604698e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5032216359100994,
+          0.16194004842786502,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5032216299097069,
+          0.16194004536006046,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5032216286300563,
+          0.1619400450426271,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5028686383072838,
+          0.16675463822618217,
+          0.02498898769018012
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5028668715490558,
+          0.1706808893811725,
+          0.2779814258866472
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3778682898122767,
+          0.3749867022225225,
+          0.27798481282002024
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3778728233534996,
+          0.37479051877905645,
+          0.032992194549344045
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3773525325723318,
+          0.37399968273541273,
+          0.0258808346656403
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37752183622143365,
+          0.37475117374671635,
+          0.02498962572241012
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0019417975171171962,
+    "initial_true_xyz_for_evaluation": [
+      0.5032216359100994,
+      0.16194004842786502,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0019417975171171962
+  },
+  {
+    "seed": 107,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4885786923685407,
+        -0.17936940058052697,
+        0.024832695542315444
+      ],
+      "pixels": 400,
+      "spread": 0.049665667295117455
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779797682502292,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3781014597078195,
+      0.3747429188227283,
+      0.024989630353574783
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.987299214079031e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4874263171499584,
+          -0.18111548879325107,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.48742631114956697,
+          -0.18111549186105563,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.48742630986991636,
+          -0.181115492178489,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.48700388564265207,
+          -0.1758652870322371,
+          0.024989152108034377
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.48700013163909206,
+          -0.17331655708797436,
+          0.2779797682502292
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37842478319408535,
+          0.3749720177139372,
+          0.27798400562199077
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37842950466761643,
+          0.3747808869021589,
+          0.03299163485520333
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3779645234591649,
+          0.37399006783451283,
+          0.025855147027119933
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3781014597078195,
+          0.3747429188227283,
+          0.024989630353574783
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0020920785575634184,
+    "initial_true_xyz_for_evaluation": [
+      0.4874263171499584,
+      -0.18111548879325107,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0020920785575634184
+  },
+  {
+    "seed": 107,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4817040904295462,
+        0.013697376604017299,
+        0.024832587785345146
+      ],
+      "pixels": 360,
+      "spread": 0.049675685497885924
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779777907397815,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3777167290146329,
+      0.3746845248511762,
+      0.024989618824949482
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 9.783840404521668e-16,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4801363902759078,
+          0.011739277009097085,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4801363842755164,
+          0.011739273941292662,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4801363829958658,
+          0.011739273623859332,
+          0.02498960077638724
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.479707037555965,
+          0.0171524938018578,
+          0.02498907675851414
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.47970674484015796,
+          0.02055552893967742,
+          0.2779777907397815
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37800468392418457,
+          0.37496417619838524,
+          0.2779836201065536
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3780093615665548,
+          0.37479784117371895,
+          0.032991112602960955
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37749571761605816,
+          0.37400054816874334,
+          0.025868841430291136
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3777167290146329,
+          0.3746845248511762,
+          0.024989618824949482
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0025083536025338454,
+    "initial_true_xyz_for_evaluation": [
+      0.4801363902759078,
+      0.011739277009097085,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0025083536025338454
+  },
+  {
+    "seed": 107,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4817040904295462,
+        0.1602366856987043,
+        0.024832551866355045
+      ],
+      "pixels": 392,
+      "spread": 0.04977883813734413
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779792167579577,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37721495542727856,
+      0.3740503583905063,
+      0.02498947898179758
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.6558947684463994e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.479558185148204,
+          0.15882673080070886,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47955817914781257,
+          0.1588267277329043,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.47955817786816196,
+          0.15882672741547094,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.47915778444320795,
+          0.16383577015115272,
+          0.02498913758541031
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4791542250285659,
+          0.167679527882858,
+          0.2779792167579577
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3774524731348659,
+          0.3749646603942787,
+          0.27798375932342495
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37745720264373683,
+          0.3748169467916683,
+          0.032991560334958356
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37727280330785884,
+          0.37388399628910757,
+          0.025213615991914316
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37721495542727856,
+          0.3740503583905063,
+          0.02498947898179758
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0025676608597853864,
+    "initial_true_xyz_for_evaluation": [
+      0.479558185148204,
+      0.15882673080070886,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0025676608597853864
+  },
+  {
+    "seed": 108,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.498240133794853,
+        -0.17105650356963897,
+        0.02483291329299147
+      ],
+      "pixels": 396,
+      "spread": 0.048988887678498155
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779798872271454,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3791866755958328,
+      0.3740280162913695,
+      0.024989541111159357
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.2705624554474664e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49779921204637523,
+          -0.17338615949586597,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4977992060459838,
+          -0.17338616256367054,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4977992047663332,
+          -0.1733861628811039,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49751716150167363,
+          -0.1679437502684745,
+          0.024987993695992732
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49751354702342787,
+          -0.16375919899692984,
+          0.2779798872271454
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.379289259229867,
+          0.3743651631559407,
+          0.2779848930127354
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37929406986254166,
+          0.37429455893127844,
+          0.03299235762688744
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37927281418798964,
+          0.37387343536032125,
+          0.02522906744999938
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3791866755958328,
+          0.3740280162913695,
+          0.024989541111159357
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002371014281459574,
+    "initial_true_xyz_for_evaluation": [
+      0.49779921204637523,
+      -0.17338615949586597,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002371014281459574
+  },
+  {
+    "seed": 108,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4623550446602543,
+        -0.005486008044608373,
+        0.024832333489003572
+      ],
+      "pixels": 378,
+      "spread": 0.04983422280627864
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779760329205225,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3778587497963896,
+      0.37393596334929213,
+      0.024989539871897243
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.647939010385422e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4608947990279275,
+          -0.00746828295050392,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4608947930275361,
+          -0.0074682860183083455,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4608947917478855,
+          -0.007468286335741674,
+          0.02498960077638726
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4604616803021435,
+          -0.002004561178108552,
+          0.024989081722268717
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4604625279744738,
+          0.0012893057125212125,
+          0.2779760329205225
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37810714583086796,
+          0.3749639417800974,
+          0.2779828291481073
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37811205088679145,
+          0.3747964218138125,
+          0.03299059963708256
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3780150697931776,
+          0.37378805101168017,
+          0.02530073373586712
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3778587497963896,
+          0.37393596334929213,
+          0.024989539871897243
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0024620583074477778,
+    "initial_true_xyz_for_evaluation": [
+      0.4608947990279275,
+      -0.00746828295050392,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0024620583074477778
+  },
+  {
+    "seed": 108,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4706551861293426,
+        0.1603095387408914,
+        0.024832190274924032
+      ],
+      "pixels": 388,
+      "spread": 0.049655020229651764
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797776958474096,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37558946041431984,
+      0.374022875087371,
+      0.024989543403151855
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 6.452202392405943e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4670049657013276,
+          0.1587918583163266,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4670049597009362,
+          0.15879185524852205,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4670049584212856,
+          0.1587918549310887,
+          0.02498960077638725
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46652608571927784,
+          0.16372355404048664,
+          0.024989220542618713
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4665219529098641,
+          0.16749779406877494,
+          0.27797776958474096
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37586856731175117,
+          0.37490425423399165,
+          0.2779833084476835
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3758733757996709,
+          0.37475217755373247,
+          0.03299065696747006
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3756536726819754,
+          0.3738575377838598,
+          0.025219820519361558
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37558946041431984,
+          0.374022875087371,
+          0.024989543403151855
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0039531586161201705,
+    "initial_true_xyz_for_evaluation": [
+      0.4670049657013276,
+      0.1587918583163266,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0039531586161201705
+  },
+  {
+    "seed": 109,
+    "depth_noise": 0,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.48446324058623,
+        -0.16056611049392,
+        0.024832551866355045
+      ],
+      "pixels": 397,
+      "spread": 0.04990594169139351
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779786160922124,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3770506970244373,
+      0.37396000400783075,
+      0.024989541641713176
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.2209482967721285e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.48218663362583447,
+          -0.16292947498035687,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.48218662762544306,
+          -0.16292947804816144,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.48218662634579246,
+          -0.1629294783655948,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.481816227377497,
+          -0.15859702810281712,
+          0.02498914176823741
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.48181287077042084,
+          -0.1565102141550174,
+          0.2779786160922124
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.377352071200411,
+          0.37496856006668733,
+          0.27798304811817914
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37735700531080374,
+          0.3747942410353388,
+          0.032990708463798424
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3772424513951684,
+          0.3737952378512314,
+          0.02533732400894149
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3770506970244373,
+          0.37396000400783075,
+          0.024989541641713176
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.003281528751644955,
+    "initial_true_xyz_for_evaluation": [
+      0.48218663362583447,
+      -0.16292947498035687,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.003281528751644955
+  },
+  {
+    "seed": 109,
+    "depth_noise": 0,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49411020560981234,
+        -0.006843039895258234,
+        0.024832877356920982
+      ],
+      "pixels": 378,
+      "spread": 0.04936559523019546
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797995570931516,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37772673281149904,
+      0.3740248234838138,
+      0.024989523795127446
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.0565043903221166e-05,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49250332496216737,
+          -0.008418145862275737,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49250331896177596,
+          -0.00841814893008016,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.49250331768212535,
+          -0.00841814924751349,
+          0.024989600776387247
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49208543408277494,
+          -0.003219724684388719,
+          0.024989065076264375
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49208457723455046,
+          1.1324648274331042e-05,
+          0.27797995570931516
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3779769841965184,
+          0.37496609095209865,
+          0.27798466897409646
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3779817421172471,
+          0.3747724954337912,
+          0.03299266563892788
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3778206281127049,
+          0.37387429458102284,
+          0.025236106634405966
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37772673281149904,
+          0.3740248234838138,
+          0.024989523795127446
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002250116491008868,
+    "initial_true_xyz_for_evaluation": [
+      0.49250332496216737,
+      -0.008418145862275737,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002250116491008868
+  },
+  {
+    "seed": 109,
+    "depth_noise": 0,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.48722113242458936,
+        0.16573375882632918,
+        0.024832551866355045
+      ],
+      "pixels": 397,
+      "spread": 0.04976929081757342
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797948869785927,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3771216213782605,
+      0.37404881224011505,
+      0.024989551424937688
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.0743280862986199e-13,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.48496217715179213,
+          0.16472514460306223,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4849621711514007,
+          0.16472514153525766,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4849621698717501,
+          0.1647251412178243,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4845742050363431,
+          0.16954423993623058,
+          0.024989124906574192
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4845707602869325,
+          0.17335316888825222,
+          0.27797948869785927
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37735260671671833,
+          0.3749660014630351,
+          0.2779839172081889
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37735717057810475,
+          0.3747780658889154,
+          0.03299160638728373
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3771792300955005,
+          0.37388322729603174,
+          0.025212999255167328
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3771216213782605,
+          0.37404881224011505,
+          0.024989551424937688
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0024739000739469716,
+    "initial_true_xyz_for_evaluation": [
+      0.48496217715179213,
+      0.16472514460306223,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0024739000739469716
+  },
+  {
+    "seed": 100,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4982148665245252,
+        -0.1738174215933414,
+        0.026480944040584917
+      ],
+      "pixels": 404,
+      "spread": 0.05077334472627962
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779808785498813,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37782011481974115,
+      0.3740191555125912,
+      0.024989555092922302
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 8.398143291898919e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49674860270504595,
+          -0.17517221591094992,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49674859670465454,
+          -0.17517221897875448,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.49674859542500394,
+          -0.17517221929618784,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49632877388914226,
+          -0.17012704301285297,
+          0.024989129593574456
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.496325688732041,
+          -0.1676080965301229,
+          0.2779808785498813
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37811428934640134,
+          0.37496576636645046,
+          0.27798452091169196
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37811905492297887,
+          0.3748036821919654,
+          0.0329920246192438
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3779579768333232,
+          0.3738694299796454,
+          0.02527538855365421
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37782011481974115,
+          0.3740191555125912,
+          0.024989555092922302
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0019951926110474342,
+    "initial_true_xyz_for_evaluation": [
+      0.49674860270504595,
+      -0.17517221591094992,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.001996345969850452
+  },
+  {
+    "seed": 100,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47113541257467406,
+        -0.020652435087656046,
+        0.02657425490709208
+      ],
+      "pixels": 359,
+      "spread": 0.04841496781290616
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779765069390997,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3777735991482446,
+      0.37405332520120393,
+      0.02498954703262486
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.809726581424671e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46944268326450567,
+          -0.022852338724633766,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46944267726411426,
+          -0.02285234179243822,
+          0.024989601810259287
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46944267598446365,
+          -0.02285234210987158,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4691410696432552,
+          -0.01783960872270494,
+          0.024988195239958294
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46914049075788705,
+          -0.01348496933507099,
+          0.2779765069390997
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3780056810116459,
+          0.37500200541626294,
+          0.2779825821483746
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3780106200013379,
+          0.37482292633175385,
+          0.03299024857454449
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37786460787261056,
+          0.3738988884100821,
+          0.02523557183828586
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3777735991482446,
+          0.37405332520120393,
+          0.02498954703262486
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0017318107057665978,
+    "initial_true_xyz_for_evaluation": [
+      0.46944268326450567,
+      -0.022852338724633766,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0027757716998144805
+  },
+  {
+    "seed": 100,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5043562696769075,
+        0.18549854601828,
+        0.0261601813188886
+      ],
+      "pixels": 397,
+      "spread": 0.049422346500525266
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779801319075772,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.3794226692535527,
+      0.3739711410169631,
+      0.024989655380528712
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 4.5921599856058176e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5036822409352559,
+          0.18482366794389013,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5036822349348634,
+          0.18482366487608556,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5036822336552128,
+          0.1848236645586522,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5036812039851457,
+          0.18471457193638402,
+          0.024989308541293446
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5036790756677858,
+          0.18445337463384484,
+          0.2779801319075772
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3793295881491387,
+          0.3750333353643668,
+          0.27798506665279754
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37933366292449433,
+          0.3750368410744738,
+          0.03299161419606131
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3793981440338952,
+          0.3739226596005048,
+          0.02506138263389031
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3794226692535527,
+          0.3739711410169631,
+          0.024989655380528712
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0005876771841226524,
+    "initial_true_xyz_for_evaluation": [
+      0.5036822409352559,
+      0.18482366794389013,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.000953821345884321
+  },
+  {
+    "seed": 101,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5037147106453893,
+        -0.1849710692462247,
+        0.026896915630139198
+      ],
+      "pixels": 397,
+      "spread": 0.05053966508969099
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779815937180769,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3777905552780441,
+      0.37404201122859293,
+      0.024989573223721206
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.3831855228399398e-13,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5021761464604729,
+          -0.18702886559226561,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5021761404600804,
+          -0.18702886866007018,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5021761391804298,
+          -0.18702886897750354,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5017268024914207,
+          -0.18170124338268523,
+          0.024989194418438783
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5017245811666272,
+          -0.17913238935315043,
+          0.2779815937180769
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.378013267274947,
+          0.37495668578496566,
+          0.27798476787685056
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3780180274706391,
+          0.3747765793879594,
+          0.03299221514788776
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3778497867538456,
+          0.37387922682808056,
+          0.02521063783850274
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3777905552780441,
+          0.37404201122859293,
+          0.024989573223721206
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0027978288278121374,
+    "initial_true_xyz_for_evaluation": [
+      0.5021761464604729,
+      -0.18702886559226561,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002569378437071262
+  },
+  {
+    "seed": 101,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49559167649696445,
+        0.005469353450550993,
+        0.02689099027648808
+      ],
+      "pixels": 360,
+      "spread": 0.05056115021481311
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779793679918948,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3779622533413832,
+      0.37401260843876133,
+      0.024989548056267196
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.99408135286161e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49423979177844435,
+          0.004563992002126245,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49423978577805294,
+          0.004563988934321819,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.49423978449840233,
+          0.0045639886168884905,
+          0.02498960077638724
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4938617284179257,
+          0.009458098243181862,
+          0.024989061740525613
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.493861361329473,
+          0.012628740811583545,
+          0.2779793679918948
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37827236156703326,
+          0.3749822399539368,
+          0.27798403565919555
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37827718378564423,
+          0.37481538511712703,
+          0.032991978901803595
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37813231883861703,
+          0.37381817048885047,
+          0.0253361198190962
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3779622533413832,
+          0.37401260843876133,
+          0.024989548056267196
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.001284264874958478,
+    "initial_true_xyz_for_evaluation": [
+      0.49423979177844435,
+      0.004563992002126245,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.001627043836060336
+  },
+  {
+    "seed": 101,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4711637112044272,
+        0.2019577447479401,
+        0.02675150883957572
+      ],
+      "pixels": 402,
+      "spread": 0.05017636418881102
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779777914171124,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37780262588347757,
+      0.37479611491056825,
+      0.024989637212952002
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.0207112932647705e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4697159492397919,
+          0.20113636706180144,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46971594323940047,
+          0.20113636399399687,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46971594195974986,
+          0.2011363636765635,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46937974801728644,
+          0.20595319428696818,
+          0.02498905605906296
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4693754449549664,
+          0.20993149090247437,
+          0.2779777914171124
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3782141508367772,
+          0.37499815348193916,
+          0.27798300107408586
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3782187524369443,
+          0.3748035129721428,
+          0.03299015743969537
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3777394207367343,
+          0.3740105432423097,
+          0.025809709712589907
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37780262588347757,
+          0.37479611491056825,
+          0.024989637212952002
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0027640693100086555,
+    "initial_true_xyz_for_evaluation": [
+      0.4697159492397919,
+      0.20113636706180144,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.001664534772701124
+  },
+  {
+    "seed": 102,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.465079175264032,
+        -0.1743014740743391,
+        0.026795605231105087
+      ],
+      "pixels": 400,
+      "spread": 0.050602280570557795
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.277976939728266,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37721410942436323,
+      0.37402278798177624,
+      0.024989507797020628
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.458433569774331e-05,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4629990784301607,
+          -0.17570274151733292,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4629990724297693,
+          -0.1757027445851375,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4629990711501187,
+          -0.17570274490257085,
+          0.02498960077638725
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46253827370860395,
+          -0.17068275913219383,
+          0.02498910761438715
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46253396483304965,
+          -0.16830408720797183,
+          0.277976939728266
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3774561877163325,
+          0.3749384664536979,
+          0.2779825020369106
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3774610741511464,
+          0.3747654998161066,
+          0.032990460290286135
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37728180374329673,
+          0.3738630189776784,
+          0.025218174277671482
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37721410942436323,
+          0.37402278798177624,
+          0.024989507797020628
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0025974676087704373,
+    "initial_true_xyz_for_evaluation": [
+      0.4629990784301607,
+      -0.17570274151733292,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002508057671800185
+  },
+  {
+    "seed": 102,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4981127671176022,
+        -0.009556961065843798,
+        0.026844656272909356
+      ],
+      "pixels": 360,
+      "spread": 0.05003094027379967
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779793844835683,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.37834971230807335,
+      0.3740248998477204,
+      0.02498969107112752
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 9.27730114952465e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4961913600390878,
+          -0.010136905421329554,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4961913540386964,
+          -0.010136908489133978,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4961913527590458,
+          -0.010136908806567308,
+          0.02498960077638726
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49619134562749173,
+          -0.009975376439128355,
+          0.024989601296247037
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49619089116940546,
+          -0.010012523389595232,
+          0.2779793844835683
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37808317425062127,
+          0.37503385135372624,
+          0.27798392832928626
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37808804099838644,
+          0.37503579120984737,
+          0.03299082553537431
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37838728765007273,
+          0.3738625617206575,
+          0.02518952344749151
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37834971230807335,
+          0.3740248998477204,
+          0.02498969107112752
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002123794527035823,
+    "initial_true_xyz_for_evaluation": [
+      0.4961913600390878,
+      -0.010136905421329554,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.002007022824191355
+  },
+  {
+    "seed": 102,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49222610411796636,
+        0.1792063238462032,
+        0.026775852174722878
+      ],
+      "pixels": 400,
+      "spread": 0.05075174405212399
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798032452871896,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37631585358015596,
+      0.37391622703350585,
+      0.02498954611657933
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.0333131458139042e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4892444972572606,
+          0.17819429075595486,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4892444912568692,
+          0.1781942876881503,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4892444899772186,
+          0.17819428737071694,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.48882844279597626,
+          0.1829448181361873,
+          0.024989154963514986
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.48882585923200556,
+          0.1867697974560531,
+          0.27798032452871896
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37660243536456317,
+          0.3749421095919703,
+          0.27798419885111275
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37660711858631724,
+          0.3747617392413731,
+          0.0329917164817277
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3765041944151634,
+          0.3737716354631677,
+          0.025313489992698654
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37631585358015596,
+          0.37391622703350585,
+          0.02498954611657933
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0033046360874343346,
+    "initial_true_xyz_for_evaluation": [
+      0.4892444972572606,
+      0.17819429075595486,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.00314868074716463
+  },
+  {
+    "seed": 103,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47136868623618133,
+        -0.19175243340161066,
+        0.026462901330880716
+      ],
+      "pixels": 396,
+      "spread": 0.04947431726358911
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779781342088117,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37854063973189345,
+      0.3740153184971263,
+      0.02498954057505059
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.5647888518465735e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.47063368281609286,
+          -0.1937840061280419,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47063367681570145,
+          -0.19378400919584646,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.47063367553605084,
+          -0.19378400951327981,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4702166944092483,
+          -0.18835694132736522,
+          0.02498917429000499
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4702121296957901,
+          -0.18583017998287465,
+          0.2779781342088117
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37884564728542375,
+          0.374981256706945,
+          0.2779833044828538
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37885060842710344,
+          0.37481978635925683,
+          0.03299117571220805
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3787020280311103,
+          0.3738138715764251,
+          0.0253424112534688
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37854063973189345,
+          0.3740153184971263,
+          0.02498954057505059
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.001644795161867627,
+    "initial_true_xyz_for_evaluation": [
+      0.47063368281609286,
+      -0.1937840061280419,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0021604438827058153
+  },
+  {
+    "seed": 103,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.467611737699011,
+        0.01788349253484816,
+        0.02682516769578832
+      ],
+      "pixels": 360,
+      "spread": 0.04793575150167706
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779765285354838,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.37670241581923813,
+      0.37401627086357864,
+      0.02498966322858938
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.689893001203927e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46410000758466075,
+          0.01800901502032728,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46410000158426934,
+          0.018009011952522826,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46410000030461873,
+          0.01800901163508947,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46409999577514494,
+          0.018012598449198853,
+          0.024989604159664877
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4641001089026947,
+          0.018123196668755212,
+          0.2779765285354838
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37649075794610815,
+          0.37503328328525964,
+          0.2779829522683045
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37649577752197577,
+          0.3750362430942373,
+          0.03298927848604989
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37674012738343526,
+          0.37386307584775447,
+          0.025179964680556718
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37670241581923813,
+          0.37401627086357864,
+          0.02498966322858938
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0030233709050583608,
+    "initial_true_xyz_for_evaluation": [
+      0.46410000758466075,
+      0.01800901502032728,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0035139727219196254
+  },
+  {
+    "seed": 103,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49973409603628605,
+        0.1606366678658469,
+        0.02650423681005222
+      ],
+      "pixels": 396,
+      "spread": 0.049110466145784876
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798060895181864,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.37818167621198334,
+      0.3738971511895629,
+      0.024989463254970888
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 7.634245329080493e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49787664559896394,
+          0.1601782044196794,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49787663959857253,
+          0.16017820135187483,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4978766383189219,
+          0.16017820103444147,
+          0.02498960077638725
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4978754209397836,
+          0.16019789143047944,
+          0.024989364984688574
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4978731117474215,
+          0.15978988836204258,
+          0.27798060895181864
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37814595194907696,
+          0.37494202331830606,
+          0.2779844105549362
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37815120219703674,
+          0.3738825901721127,
+          0.0329908201996824
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37815988184004945,
+          0.3738981136797808,
+          0.024978539477264274
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37818167621198334,
+          0.3738971511895629,
+          0.024989463254970888
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.001419019398820675,
+    "initial_true_xyz_for_evaluation": [
+      0.49787664559896394,
+      0.1601782044196794,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0019131938894372082
+  },
+  {
+    "seed": 104,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49816184677607517,
+        -0.16828302627102418,
+        0.026869194870256283
+      ],
+      "pixels": 397,
+      "spread": 0.05056098765425637
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798094839795484,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37811266037101626,
+      0.37404958112973974,
+      0.024989039155177237
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.7150414985924835e-05,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49692776179842224,
+          -0.17039250982797693,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49692775579803083,
+          -0.1703925128957815,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4969277545183802,
+          -0.17039251321321486,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49649031161616414,
+          -0.1649842535462457,
+          0.024989179424284805
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49648724487454626,
+          -0.16233062769939605,
+          0.27798094839795484
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3783288671581503,
+          0.3749667946290602,
+          0.2779846142402834
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3783335670247463,
+          0.3748260530643487,
+          0.032992120691307525
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3781637604540506,
+          0.3738867608382026,
+          0.02520421606152283
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37811266037101626,
+          0.37404958112973974,
+          0.024989039155177237
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0025022080118055788,
+    "initial_true_xyz_for_evaluation": [
+      0.49692776179842224,
+      -0.17039250982797693,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0024439489784205157
+  },
+  {
+    "seed": 104,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4678711810066111,
+        -0.01645584563511475,
+        0.026894265341146674
+      ],
+      "pixels": 360,
+      "spread": 0.05033533787582217
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779765841784446,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3771565204889113,
+      0.3747729077433178,
+      0.02498962722468487
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.1302404284995245e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4658039625912867,
+          -0.018729322362297244,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4658039565908953,
+          -0.0187293254301017,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4658039553112447,
+          -0.018729325747535056,
+          0.024989600776387233
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.465470820542902,
+          -0.014486686262691338,
+          0.02498914226122308
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4654709884237119,
+          -0.011832638614176614,
+          0.2779765841784446
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37760005529720136,
+          0.3749883244256175,
+          0.27798306341610896
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3776049983095717,
+          0.3748150406305875,
+          0.032990766332544545
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37709266837069005,
+          0.3740140363188845,
+          0.025785155449031975
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3771565204889113,
+          0.3747729077433178,
+          0.02498962722468487
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0030797139813831804,
+    "initial_true_xyz_for_evaluation": [
+      0.4658039625912867,
+      -0.018729322362297244,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.003072798139432014
+  },
+  {
+    "seed": 104,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47560344581647807,
+        0.1932743448628241,
+        0.026559959115883214
+      ],
+      "pixels": 399,
+      "spread": 0.050582122449002426
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779785053792596,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.3784151705678976,
+      0.37402310890394164,
+      0.02498966405678839
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 4.235500838944979e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.47375298563771884,
+          0.19269450864693516,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47375297963732743,
+          0.1926945055791306,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4737529783576768,
+          0.19269450526169724,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.47375197885155496,
+          0.1925990330921303,
+          0.024989385244040988
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4737480567766256,
+          0.19262748628690848,
+          0.2779785053792596
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37815035223805393,
+          0.3750336322627914,
+          0.2779830558094739
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37815511926096773,
+          0.3750361812833844,
+          0.03298981841581958
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37845537901796644,
+          0.37386297535583596,
+          0.025189503290483264
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3784151705678976,
+          0.37402310890394164,
+          0.02498966405678839
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0006524216012439864,
+    "initial_true_xyz_for_evaluation": [
+      0.47375298563771884,
+      0.19269450864693516,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.001939178411191205
+  },
+  {
+    "seed": 105,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4876421278144749,
+        -0.1542758380752884,
+        0.026287884170787305
+      ],
+      "pixels": 387,
+      "spread": 0.04945956239623436
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.277979243035121,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.378606556101707,
+      0.3739863288488806,
+      0.024989554923927633
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.480243167212102e-13,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.48690928786002274,
+          -0.15542692848528136,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.48690928185963134,
+          -0.15542693155308593,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.48690928057998073,
+          -0.15542693187051929,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4865303231832036,
+          -0.15037624794574925,
+          0.02498907835108774
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.48652680282964167,
+          -0.1477799258841843,
+          0.277979243035121
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37888760545431144,
+          0.37499170502951734,
+          0.27798362461002724
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.378892391796516,
+          0.3748279274180184,
+          0.032991239975948335
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37876892559537867,
+          0.3738179026785205,
+          0.025311261582839875
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.378606556101707,
+          0.3739863288488806,
+          0.024989554923927633
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0032312765332167532,
+    "initial_true_xyz_for_evaluation": [
+      0.48690928786002274,
+      -0.15542692848528136,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0013645744870908272
+  },
+  {
+    "seed": 105,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.46237212784116294,
+        0.0013740873018345133,
+        0.026444024268286938
+      ],
+      "pixels": 362,
+      "spread": 0.05032318458691282
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779759731091353,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37677081822856817,
+      0.37403008447401903,
+      0.024989541460958938
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 5.230250175993576e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4598359939522767,
+          0.00033529982914337435,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4598359879518853,
+          0.00033529676133894627,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4598359866722347,
+          0.0003352964439056167,
+          0.02498960077638726
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.45938906726511936,
+          0.005179793125337639,
+          0.02498918925287744
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4593899878987573,
+          0.008181664557069318,
+          0.2779759731091353
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3770176747632001,
+          0.3749350418205056,
+          0.27798276956678414
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37702241477601245,
+          0.37476255539936815,
+          0.03299052752831358
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.376833415466795,
+          0.3738658552112628,
+          0.02521552169794991
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37677081822856817,
+          0.37403008447401903,
+          0.024989541460958938
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.00437658174925409,
+    "initial_true_xyz_for_evaluation": [
+      0.4598359939522767,
+      0.00033529982914337435,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0027406303135916158
+  },
+  {
+    "seed": 105,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.47618434442088087,
+        0.16620396091017514,
+        0.026322110241181702
+      ],
+      "pixels": 396,
+      "spread": 0.05077146308331376
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779780577274469,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37804854690041956,
+      0.3741584351331907,
+      0.02498969958088569
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.58046925441938e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.47482146875409326,
+          0.16530089454298796,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47482146275370185,
+          0.1653008914751834,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.47482146147405124,
+          0.16530089115775004,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.474476986287756,
+          0.17016660621430457,
+          0.02498907153506532
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.47447273859004074,
+          0.17402415903432247,
+          0.2779780577274469
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3782908447977983,
+          0.3749962783389679,
+          0.27798334538345887
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3782955641204687,
+          0.3748199065798914,
+          0.03299120614113864
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3781337309946624,
+          0.37391058250615683,
+          0.025319600547294575
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37804854690041956,
+          0.3741584351331907,
+          0.02498969958088569
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0016044135885530588,
+    "initial_true_xyz_for_evaluation": [
+      0.47482146875409326,
+      0.16530089454298796,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.001634918636099797
+  },
+  {
+    "seed": 106,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5061508922135047,
+        -0.20084933818521444,
+        0.026443084228300794
+      ],
+      "pixels": 415,
+      "spread": 0.050145746851028516
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798240644421107,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3772487684841905,
+      0.3740246560419834,
+      0.02498954569090873
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.516647497989846e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5041199139531121,
+          -0.20297990961466142,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5041199079527195,
+          -0.20297991268246598,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5041199066730689,
+          -0.20297991299989934,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5036437974629787,
+          -0.19769253054505093,
+          0.024989227932505437
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5036421448290119,
+          -0.19521109615778887,
+          0.27798240644421107
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3774942191752477,
+          0.3749377447525663,
+          0.2779852177950167
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3774991284979937,
+          0.37477289219199994,
+          0.03299265124455318
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37732007743923135,
+          0.373862668002126,
+          0.025221893662869133
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3772487684841905,
+          0.3740246560419834,
+          0.02498954569090873
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0026974979486501954,
+    "initial_true_xyz_for_evaluation": [
+      0.5041199139531121,
+      -0.20297990961466142,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0029435025582056763
+  },
+  {
+    "seed": 106,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.46491415559665883,
+        0.0013661953512284467,
+        0.0267022992306655
+      ],
+      "pixels": 360,
+      "spread": 0.04837352472379719
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779763117753671,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3753217989851489,
+      0.3739526713745906,
+      0.02498954326008182
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 6.496519230178096e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46113885567149226,
+          -0.0017866441029710807,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46113884967110086,
+          -0.001786647170775509,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46113884839145025,
+          -0.0017866474882088387,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.460545016097992,
+          0.003848131530727278,
+          0.024989227683885014
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46054562760586076,
+          0.006899541522302541,
+          0.2779763117753671
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37563129927229877,
+          0.37482912552980185,
+          0.27798297722275683
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37563633905050425,
+          0.3746980164809569,
+          0.032990701203116916
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3754047314254361,
+          0.3737924889397082,
+          0.02522925127664679
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3753217989851489,
+          0.3739526713745906,
+          0.02498954326008182
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.004630970783462674,
+    "initial_true_xyz_for_evaluation": [
+      0.46113885567149226,
+      -0.0017866441029710807,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.004918667111008818
+  },
+  {
+    "seed": 106,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.5060437360669838,
+        0.1628081380779453,
+        0.0266067427273025
+      ],
+      "pixels": 378,
+      "spread": 0.0499411774488632
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798159052844656,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3764893059467642,
+      0.37392605028346115,
+      0.02498954621568882
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 4.500117549555535e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.5032216359100994,
+          0.16194004842786502,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.5032216299097069,
+          0.16194004536006046,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.5032216286300563,
+          0.1619400450426271,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.5028174410849017,
+          0.16666633953650492,
+          0.02498910694149266
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.5028156845687933,
+          0.17047149719632748,
+          0.27798159052844656
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37677469546824405,
+          0.3749492452234947,
+          0.2779850267343804
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3767795200438344,
+          0.3748821304708173,
+          0.03299236999920875
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37664842949737093,
+          0.37378845917899595,
+          0.025277702190036354
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3764893059467642,
+          0.37392605028346115,
+          0.02498954621568882
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002793741764538614,
+    "initial_true_xyz_for_evaluation": [
+      0.5032216359100994,
+      0.16194004842786502,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002952596981652544
+  },
+  {
+    "seed": 107,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.48945620474150175,
+        -0.17940043438715034,
+        0.026157197327127575
+      ],
+      "pixels": 400,
+      "spread": 0.05069762296790564
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798051219237085,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.377256927277305,
+      0.374026767537316,
+      0.02498953918249139
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.0666328450948583e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4874263171499584,
+          -0.18111548879325107,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.48742631114956697,
+          -0.18111549186105563,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.48742630986991636,
+          -0.181115492178489,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.48696174150925214,
+          -0.17596315878299912,
+          0.024989180777261692
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4869585403954827,
+          -0.17347019721230653,
+          0.27798051219237085
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3775052243489407,
+          0.37494019752092744,
+          0.27798422595526456
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3775099058308335,
+          0.37478847982189867,
+          0.032991851972893255
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37732757986860105,
+          0.37386544833255725,
+          0.025220851784362553
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.377256927277305,
+          0.374026767537316,
+          0.02498953918249139
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0018675008927934184,
+    "initial_true_xyz_for_evaluation": [
+      0.4874263171499584,
+      -0.18111548879325107,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0026574151444942328
+  },
+  {
+    "seed": 107,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.48169906154050196,
+        0.012374016869613627,
+        0.02662849417663618
+      ],
+      "pixels": 360,
+      "spread": 0.050798119259354235
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797748644603265,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.3787135030154076,
+      0.3740219563140877,
+      0.02498968110917348
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.177530295493066e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4801363902759078,
+          0.011739277009097085,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4801363842755164,
+          0.011739273941292662,
+          0.024989601810259277
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4801363829958658,
+          0.011739273623859332,
+          0.02498960077638724
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.48013637332351444,
+          0.011926770840202711,
+          0.02498959864747567
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4801361177549679,
+          0.012003301127186318,
+          0.27797748644603265
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37844125757799224,
+          0.37503384173826115,
+          0.277983277156617
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3784461514253288,
+          0.37503603061167584,
+          0.032989762579824715
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3787548818103207,
+          0.37386470165440544,
+          0.025188939874569667
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3787135030154076,
+          0.3740219563140877,
+          0.02498968110917348
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0036527374190575158,
+    "initial_true_xyz_for_evaluation": [
+      0.4801363902759078,
+      0.011739277009097085,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0016866642142752681
+  },
+  {
+    "seed": 107,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4815770024493494,
+        0.16023294747289646,
+        0.02614539497536572
+      ],
+      "pixels": 392,
+      "spread": 0.050404240152514795
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797918328683463,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3773597234917031,
+      0.37404547056062076,
+      0.024989538013142458
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 2.3276736560596524e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.479558185148204,
+          0.15882673080070886,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.47955817914781257,
+          0.1588267277329043,
+          0.02498960181025928
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.47955817786816196,
+          0.15882672741547094,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.47916409409737265,
+          0.1638474016420182,
+          0.02498912814252987
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4791605356525461,
+          0.16770149347282604,
+          0.27797918328683463
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37758585422556357,
+          0.3749688633195412,
+          0.27798372633005974
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37759058896584763,
+          0.3747881471004378,
+          0.032991528031100545
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3774157434783814,
+          0.37388338548201383,
+          0.025209384698528868
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3773597234917031,
+          0.37404547056062076,
+          0.024989538013142458
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002627940080173995,
+    "initial_true_xyz_for_evaluation": [
+      0.479558185148204,
+      0.15882673080070886,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0024602984828151556
+  },
+  {
+    "seed": 108,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4985622231023147,
+        -0.1709833935987744,
+        0.026727158065292883
+      ],
+      "pixels": 396,
+      "spread": 0.04968581029725086
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27798003030124946,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3788426013296551,
+      0.37402598406131216,
+      0.024989546473837835
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.5006744309761033e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49779921204637523,
+          -0.17338615949586597,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4977992060459838,
+          -0.17338616256367054,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4977992047663332,
+          -0.1733861628811039,
+          0.024989600776387243
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.49748893477046646,
+          -0.16791889682067407,
+          0.024988092405965227
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49748535599247135,
+          -0.16383626687918346,
+          0.27798003030124946
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3789393739870842,
+          0.3743534007460073,
+          0.27798505376191657
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3789441563092322,
+          0.3742947266817303,
+          0.03299251707880826
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37891551638240134,
+          0.37386492929633874,
+          0.025222931004639612
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3788426013296551,
+          0.37402598406131216,
+          0.024989546473837835
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0020881665991902953,
+    "initial_true_xyz_for_evaluation": [
+      0.49779921204637523,
+      -0.17338615949586597,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.002521005717508807
+  },
+  {
+    "seed": 108,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4622753613146574,
+        -0.005489821008600069,
+        0.026962597729251074
+      ],
+      "pixels": 378,
+      "spread": 0.051269931121156465
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797600673776246,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37787090941448387,
+      0.3747041707824449,
+      0.024989618603676052
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.7319479184152445e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4608947990279275,
+          -0.00746828295050392,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4608947930275361,
+          -0.0074682860183083455,
+          0.024989601810259294
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4608947917478855,
+          -0.007468286335741674,
+          0.02498960077638726
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46046594191673573,
+          -0.00199790885767037,
+          0.02498907710301583
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46046679595244755,
+          0.0013013509751659991,
+          0.27797600673776246
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37819108294384207,
+          0.3749671371547738,
+          0.2779828065156231
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3781959926579802,
+          0.3748423798208166,
+          0.032990577400699425
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37769176853964465,
+          0.3740030839256509,
+          0.025841390211689453
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37787090941448387,
+          0.3747041707824449,
+          0.024989618603676052
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0017322267243112316,
+    "initial_true_xyz_for_evaluation": [
+      0.4608947990279275,
+      -0.00746828295050392,
+      0.024989606382492615
+    ],
+    "executed_observation_xy_error": 0.0024125223072756913
+  },
+  {
+    "seed": 108,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4703117024680406,
+        0.1602362921117282,
+        0.02684312730076866
+      ],
+      "pixels": 388,
+      "spread": 0.05072017801403614
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.27797764100589234,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3760675842425165,
+      0.37384507619047197,
+      0.024989589955396855
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 9.984486664103608e-11,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.4670049657013276,
+          0.1587918583163266,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4670049597009362,
+          0.15879185524852205,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4670049584212856,
+          0.1587918549310887,
+          0.02498960077638725
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46654495722818823,
+          0.16371439071202187,
+          0.02498921719488478
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4665408380026168,
+          0.16748196293873502,
+          0.27797764100589234
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37623085189053235,
+          0.37479613248480287,
+          0.2779831841222394
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3762357057038331,
+          0.3738093542027958,
+          0.032990528458070885
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37614813236106076,
+          0.37374980657459467,
+          0.02513622990325753
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3760675842425165,
+          0.37384507619047197,
+          0.024989589955396855
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.003688074488968481,
+    "initial_true_xyz_for_evaluation": [
+      0.4670049657013276,
+      0.1587918583163266,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.0036084480089963664
+  },
+  {
+    "seed": 109,
+    "depth_noise": 0.003,
+    "command": "red",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.48388770552016547,
+        -0.1616772121391235,
+        0.026045439938299504
+      ],
+      "pixels": 397,
+      "spread": 0.04994846475939993
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779787438434286,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37763692506697877,
+      0.3740375734232395,
+      0.024989558881638733
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.7748688272135227e-13,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.48218663362583447,
+          -0.16292947498035687,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.48218662762544306,
+          -0.16292947804816144,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.48218662634579246,
+          -0.1629294783655948,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4817554982925867,
+          -0.15794534359882798,
+          0.024989062153416883
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4817520184098997,
+          -0.15545873598065416,
+          0.2779787438434286
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37786678580392574,
+          0.3749566008258946,
+          0.27798317028076314
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37787175923686767,
+          0.37480285209342035,
+          0.03299084996518546
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.377697925005844,
+          0.37387423503239503,
+          0.025213650151850994
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37763692506697877,
+          0.3740375734232395,
+          0.024989558881638733
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.0032075054417673695,
+    "initial_true_xyz_for_evaluation": [
+      0.48218663362583447,
+      -0.16292947498035687,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.002112299177014635
+  },
+  {
+    "seed": 109,
+    "depth_noise": 0.003,
+    "command": "blue",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.49508047002837874,
+        -0.0068476865339151035,
+        0.02613668316413207
+      ],
+      "pixels": 378,
+      "spread": 0.04947013999794109
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779801475252782,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.37670607159712777,
+      0.3740231631357722,
+      0.024989562514079876
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 1.8804402479588687e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.49250332496216737,
+          -0.008418145862275737,
+          0.02498960638249261
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.49250331896177596,
+          -0.00841814893008016,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.49250331768212535,
+          -0.00841814924751349,
+          0.024989600776387247
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4920384794139841,
+          -0.00332266698820792,
+          0.024989120393420754
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.49203757669119436,
+          -0.0001646066024944236,
+          0.2779801475252782
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.3769598607567889,
+          0.37492978153097,
+          0.2779848526202758
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.37696456795255595,
+          0.3747479992907521,
+          0.03299284507126711
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37677631683222046,
+          0.3738605081744103,
+          0.02522119698970504
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.37670607159712777,
+          0.3740231631357722,
+          0.024989562514079876
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002893247824393501,
+    "initial_true_xyz_for_evaluation": [
+      0.49250332496216737,
+      -0.008418145862275737,
+      0.02498960638249261
+    ],
+    "executed_observation_xy_error": 0.003017949501620687
+  },
+  {
+    "seed": 109,
+    "depth_noise": 0.003,
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4870656110846002,
+        0.16563556378827796,
+        0.02611900930362826
+      ],
+      "pixels": 397,
+      "spread": 0.05079941947382585
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779794361784721,
+    "finger_contacts": [
+      2,
+      1
+    ],
+    "final_xyz": [
+      0.3772620404718115,
+      0.37403695820876215,
+      0.024989555066477473
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 3.408384686292621e-14,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.48496217715179213,
+          0.16472514460306223,
+          0.02498960638249262
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.4849621711514007,
+          0.16472514153525766,
+          0.02498960181025929
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.4849621698717501,
+          0.1647251412178243,
+          0.024989600776387257
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.4845849697547869,
+          0.1695200736115127,
+          0.024989110445419755
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.4845815298060576,
+          0.17332964656036937,
+          0.2779794361784721
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37751887101329684,
+          0.37497240631059964,
+          0.27798386437930767
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3775234431236406,
+          0.3748014997373849,
+          0.03299155358921946
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.3773460776587274,
+          0.37388521190897067,
+          0.025224841087403464
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3772620404718115,
+          0.37403695820876215,
+          0.024989555066477473
+        ]
+      }
+    ],
+    "diagnostic_observation_xy_error": 0.002276261853311541,
+    "initial_true_xyz_for_evaluation": [
+      0.48496217715179213,
+      0.16472514460306223,
+      0.02498960638249262
+    ],
+    "executed_observation_xy_error": 0.0022920072867461407
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "decoder": "logcov",
+  "subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "policies": {
+    "argmax": {
+      "n": 120,
+      "accepted": 120,
+      "wrong_intents": 75,
+      "intent_successes": 45,
+      "intent_success_rate": 0.375,
+      "executed_picks": 75,
+      "physical_pick_successes": 75,
+      "intended_picks": 90,
+      "correct_pick_successes": 27
+    },
+    "threshold": {
+      "n": 120,
+      "accepted": 63,
+      "wrong_intents": 35,
+      "intent_successes": 28,
+      "intent_success_rate": 0.23333333333333334,
+      "executed_picks": 40,
+      "physical_pick_successes": 40,
+      "intended_picks": 90,
+      "correct_pick_successes": 17
+    },
+    "conformal_0.2": {
+      "n": 120,
+      "accepted": 12,
+      "wrong_intents": 5,
+      "intent_successes": 7,
+      "intent_success_rate": 0.058333333333333334,
+      "executed_picks": 9,
+      "physical_pick_successes": 9,
+      "intended_picks": 90,
+      "correct_pick_successes": 5
+    }
+  },
+  "cache": "Same subject/trial/command executed once; identical commands share measured physics outcomes. No label-driven scene selection."
+}

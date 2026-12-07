@@ -1,0 +1,65 @@
+{
+  "development_subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "confirmation_subjects": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "decoder": "logcov",
+  "train_runs": [
+    4,
+    6
+  ],
+  "reserved_unused_runs": [
+    8,
+    10
+  ],
+  "test_runs": [
+    12,
+    14
+  ],
+  "per_subject_training": true,
+  "risk_target_development": 0.3,
+  "selection": "Max correct under risk cap; ties: lower mean decision-or-timeout, fewer wrong, higher threshold.",
+  "primary": "temporal_tuned vs fixed_tuned; also compare legacy_tuned and original .65 gates",
+  "success": "Look for more correct tasks without more wrong actions; otherwise report tradeoff or failure.",
+  "data_limit": "Four-class cued replay; no online user feedback, no continuous idle-state detection.",
+  "policies": {
+    "argmax": {
+      "kind": "argmax"
+    },
+    "fixed_065": {
+      "kind": "fixed",
+      "threshold": 0.65
+    },
+    "legacy_065": {
+      "kind": "legacy",
+      "threshold": 0.65
+    },
+    "fixed_tuned": {
+      "kind": "fixed",
+      "threshold": 0.65,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "legacy_tuned": {
+      "kind": "legacy",
+      "threshold": 0.75,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "temporal_tuned": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.0,
+      "confirmations": 2
+    }
+  },
+  "code_sha256": "e562eec95e82bb837255506b6ea96e98c89454e9cf73d3afd7895a555f7af001"
+}

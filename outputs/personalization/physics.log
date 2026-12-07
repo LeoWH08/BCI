@@ -1,0 +1,297 @@
+pybullet build time: Jan 29 2025 23:16:28
+Physics 1 / 120
+Physics 11 / 120
+Physics 21 / 120
+Physics 31 / 120
+Physics 41 / 120
+Physics 51 / 120
+Physics 61 / 120
+Physics 71 / 120
+Physics 81 / 120
+Physics 91 / 120
+Physics 101 / 120
+Physics 111 / 120
+{
+  "raw_argmax": {
+    "n": 120,
+    "correct_tasks": 40,
+    "intended_picks": 90,
+    "correct_target_picks": 17,
+    "executed_picks": 50,
+    "physical_pick_successes": 50
+  },
+  "raw_fixed065": {
+    "n": 120,
+    "correct_tasks": 30,
+    "intended_picks": 90,
+    "correct_target_picks": 11,
+    "executed_picks": 36,
+    "physical_pick_successes": 36
+  },
+  "raw_fixed_tuned": {
+    "n": 120,
+    "correct_tasks": 20,
+    "intended_picks": 90,
+    "correct_target_picks": 6,
+    "executed_picks": 20,
+    "physical_pick_successes": 20
+  },
+  "raw_personal": {
+    "n": 120,
+    "correct_tasks": 27,
+    "intended_picks": 90,
+    "correct_target_picks": 10,
+    "executed_picks": 32,
+    "physical_pick_successes": 32
+  },
+  "temperature_personal": {
+    "n": 120,
+    "correct_tasks": 23,
+    "intended_picks": 90,
+    "correct_target_picks": 8,
+    "executed_picks": 31,
+    "physical_pick_successes": 31
+  },
+  "bias_argmax": {
+    "n": 120,
+    "correct_tasks": 55,
+    "intended_picks": 90,
+    "correct_target_picks": 36,
+    "executed_picks": 82,
+    "physical_pick_successes": 82
+  },
+  "bias_personal": {
+    "n": 120,
+    "correct_tasks": 35,
+    "intended_picks": 90,
+    "correct_target_picks": 19,
+    "executed_picks": 44,
+    "physical_pick_successes": 44
+  },
+  "train60_argmax": {
+    "n": 120,
+    "correct_tasks": 54,
+    "intended_picks": 90,
+    "correct_target_picks": 35,
+    "executed_picks": 87,
+    "physical_pick_successes": 87
+  },
+  "train60_fixed": {
+    "n": 120,
+    "correct_tasks": 28,
+    "intended_picks": 90,
+    "correct_target_picks": 18,
+    "executed_picks": 30,
+    "physical_pick_successes": 30
+  }
+}
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=

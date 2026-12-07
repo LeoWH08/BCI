@@ -1,0 +1,4922 @@
+[
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 0,
+    "true_label": 0,
+    "probabilities": [
+      0.10823607955344228,
+      9.855028406997364e-05,
+      0.7777047730199455,
+      0.11396059714254222
+    ],
+    "calibrated_probabilities": [
+      0.302400777556077,
+      0.05369363685045221,
+      0.5700269363035824,
+      0.07387864928988838
+    ],
+    "temperature_probabilities": [
+      0.25670040301721386,
+      0.035816732231788,
+      0.4470338595028967,
+      0.26044900524810133
+    ],
+    "train60_probabilities": [
+      0.942486200102626,
+      0.0033570279468758497,
+      0.03989992761071784,
+      0.014256844339780257
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 1,
+    "true_label": 1,
+    "probabilities": [
+      0.005138623154724634,
+      0.00012309838807006627,
+      0.2757688600002152,
+      0.7189694184569901
+    ],
+    "calibrated_probabilities": [
+      0.12026847460810719,
+      0.0886748105706508,
+      0.5440924457321829,
+      0.2469642690890591
+    ],
+    "temperature_probabilities": [
+      0.11861880544079771,
+      0.0415228256017178,
+      0.36367271674542234,
+      0.4761856522120622
+    ],
+    "train60_probabilities": [
+      0.20761413395633016,
+      0.3200149839576256,
+      0.32167794961322266,
+      0.15069293247282162
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 2,
+    "true_label": 1,
+    "probabilities": [
+      0.014592744950552544,
+      0.00022079782866292146,
+      0.05004455012478375,
+      0.9351419070960009
+    ],
+    "calibrated_probabilities": [
+      0.22567021287995495,
+      0.13622011013521063,
+      0.3082683092528317,
+      0.32984136773200273
+    ],
+    "temperature_probabilities": [
+      0.16821646754531674,
+      0.05174517691884788,
+      0.2379160120984648,
+      0.5421223434373705
+    ],
+    "train60_probabilities": [
+      0.08213117831253508,
+      0.010016056490383979,
+      0.6818855710895992,
+      0.22596719410748178
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 3,
+    "true_label": 0,
+    "probabilities": [
+      0.03525880989180571,
+      0.0010757398738786743,
+      0.28076470924129376,
+      0.6829007409930218
+    ],
+    "calibrated_probabilities": [
+      0.21465842810261435,
+      0.17584392388401068,
+      0.4231485886896493,
+      0.18634905932372567
+    ],
+    "temperature_probabilities": [
+      0.18285015270383906,
+      0.06851321155415033,
+      0.3277661057064728,
+      0.42087053003553787
+    ],
+    "train60_probabilities": [
+      0.5466890574520922,
+      0.03434059090477282,
+      0.3472375855679834,
+      0.0717327660751516
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 4,
+    "true_label": 1,
+    "probabilities": [
+      0.001568221793631308,
+      0.0031570015086956754,
+      0.09381702389302088,
+      0.9014577528046521
+    ],
+    "calibrated_probabilities": [
+      0.06840715479275275,
+      0.3472521186480618,
+      0.32446087937345186,
+      0.25987984718573354
+    ],
+    "temperature_probabilities": [
+      0.08808794881684875,
+      0.1072489725259862,
+      0.27844793988440886,
+      0.5262151387727562
+    ],
+    "train60_probabilities": [
+      0.2077550289020328,
+      0.6802897130820127,
+      0.08971557420571478,
+      0.022239683810239715
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 5,
+    "true_label": 0,
+    "probabilities": [
+      0.0012034580665167664,
+      7.20131924773549e-05,
+      0.007504121624373082,
+      0.9912204071166328
+    ],
+    "calibrated_probabilities": [
+      0.12028523730499123,
+      0.13211797970323497,
+      0.21316508452923183,
+      0.534431698462542
+    ],
+    "temperature_probabilities": [
+      0.10271157532060754,
+      0.04651458215848022,
+      0.17187503331091383,
+      0.6788988092099985
+    ],
+    "train60_probabilities": [
+      0.00036404181162844344,
+      0.008129837710379577,
+      0.691301686093834,
+      0.30020443438415795
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 6,
+    "true_label": 0,
+    "probabilities": [
+      0.08474632057091953,
+      0.0035666015090537457,
+      0.23974667847627995,
+      0.6719403994437467
+    ],
+    "calibrated_probabilities": [
+      0.2640634380095829,
+      0.24883380111462222,
+      0.33171824646957565,
+      0.15538451440621917
+    ],
+    "temperature_probabilities": [
+      0.22024674859117965,
+      0.09034079220164193,
+      0.2950880948827732,
+      0.39432436432440515
+    ],
+    "train60_probabilities": [
+      0.13840706492517413,
+      0.25930198550292843,
+      0.5874854962538116,
+      0.014805453318085823
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 7,
+    "true_label": 1,
+    "probabilities": [
+      0.004697043635051246,
+      0.013993777381536626,
+      0.1989047992158113,
+      0.7824043797676008
+    ],
+    "calibrated_probabilities": [
+      0.07509172542593293,
+      0.4521243512770613,
+      0.306422624950994,
+      0.16636129834601177
+    ],
+    "temperature_probabilities": [
+      0.10588745972449926,
+      0.14394939922434438,
+      0.30371245278653836,
+      0.4464506882646181
+    ],
+    "train60_probabilities": [
+      0.03665994966074016,
+      0.01038116540820018,
+      0.8916809353493026,
+      0.06127794958175706
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 8,
+    "true_label": 0,
+    "probabilities": [
+      0.12832097191483904,
+      0.0013840782212232875,
+      0.17809527828504151,
+      0.6921996715788962
+    ],
+    "calibrated_probabilities": [
+      0.3401582031864984,
+      0.17719342259618343,
+      0.3133901658439439,
+      0.1692582083733743
+    ],
+    "temperature_probabilities": [
+      0.25107981416027186,
+      0.07022053279460874,
+      0.27533132060043064,
+      0.4033683324446888
+    ],
+    "train60_probabilities": [
+      0.2667211044767106,
+      0.0461748354636195,
+      0.6112119463165804,
+      0.07589211374308938
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 9,
+    "true_label": 1,
+    "probabilities": [
+      0.3077684015017246,
+      0.0013346121755038207,
+      0.05034759621759765,
+      0.640549390105174
+    ],
+    "calibrated_probabilities": [
+      0.4896738995532048,
+      0.17154384851337903,
+      0.1778305993965437,
+      0.16095165253687244
+    ],
+    "temperature_probabilities": [
+      0.3282606667433777,
+      0.07104824843923807,
+      0.19726554185580267,
+      0.4034255429615817
+    ],
+    "train60_probabilities": [
+      0.7218702165683806,
+      0.011581471368992895,
+      0.1122168984987781,
+      0.15433141356384839
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": 0,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 10,
+    "true_label": 0,
+    "probabilities": [
+      0.0029713779816507575,
+      0.00033589047102263364,
+      0.1543114472383876,
+      0.8423812843089391
+    ],
+    "calibrated_probabilities": [
+      0.10307933308180746,
+      0.14934887922997206,
+      0.45971067100190743,
+      0.2878611166863129
+    ],
+    "temperature_probabilities": [
+      0.10553098632441545,
+      0.05715578314006787,
+      0.3205725966170914,
+      0.5167406339184253
+    ],
+    "train60_probabilities": [
+      0.010709818686610756,
+      0.1492420932605583,
+      0.7672747958293951,
+      0.07277329222343593
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 11,
+    "true_label": 1,
+    "probabilities": [
+      0.0022381386602690857,
+      1.2524997080312245e-05,
+      0.006309878178087284,
+      0.9914394581645632
+    ],
+    "calibrated_probabilities": [
+      0.16563500896551286,
+      0.06484017073516433,
+      0.20775960448103142,
+      0.5617652158182913
+    ],
+    "temperature_probabilities": [
+      0.1231130883440309,
+      0.02862826171991147,
+      0.16478781462064945,
+      0.6834708353154081
+    ],
+    "train60_probabilities": [
+      0.12817799463543644,
+      0.0009128969810979692,
+      0.023939756590000312,
+      0.8469693517934653
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 12,
+    "true_label": 1,
+    "probabilities": [
+      0.021111187763014776,
+      0.00027458283569184975,
+      0.08258360081512009,
+      0.8960306285861732
+    ],
+    "calibrated_probabilities": [
+      0.23622121627372297,
+      0.1335001992577084,
+      0.34171270614982124,
+      0.2885658783187474
+    ],
+    "temperature_probabilities": [
+      0.1775384756471225,
+      0.05233756688072134,
+      0.2605714956450672,
+      0.509552461827089
+    ],
+    "train60_probabilities": [
+      0.6509228171921508,
+      0.005485545459353407,
+      0.3354674382888076,
+      0.008124199059688067
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 13,
+    "true_label": 0,
+    "probabilities": [
+      0.08230340024153608,
+      0.0003303145568853905,
+      0.07698775577108498,
+      0.8403785294304935
+    ],
+    "calibrated_probabilities": [
+      0.3608101001425743,
+      0.1222104994730513,
+      0.2799486172214309,
+      0.23703078316294357
+    ],
+    "temperature_probabilities": [
+      0.24297970083053072,
+      0.05145730500199607,
+      0.2384588814140316,
+      0.4671041127534416
+    ],
+    "train60_probabilities": [
+      0.5637474149805595,
+      0.35232291155835926,
+      0.05096000162753095,
+      0.0329696718335502
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 12,
+    "index": 14,
+    "true_label": 0,
+    "probabilities": [
+      0.009415930590505552,
+      0.0001390225522000138,
+      0.05550733721984116,
+      0.9349377096374532
+    ],
+    "calibrated_probabilities": [
+      0.19626283748214945,
+      0.11721260619964535,
+      0.3394112218145918,
+      0.34711333450361337
+    ],
+    "temperature_probabilities": [
+      0.15156362810864504,
+      0.046302512043572344,
+      0.24964904469765703,
+      0.5524848151501256
+    ],
+    "train60_probabilities": [
+      0.370445192835281,
+      0.02421264463383637,
+      0.515343626931305,
+      0.08999853559957771
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 0,
+    "true_label": 2,
+    "probabilities": [
+      0.06304111661861636,
+      0.001011924026259859,
+      0.686203632496358,
+      0.24974332685876582
+    ],
+    "calibrated_probabilities": [
+      0.23185559540126943,
+      0.143601648497894,
+      0.5236834191255276,
+      0.10085933697530904
+    ],
+    "temperature_probabilities": [
+      0.2108380190072067,
+      0.06594321148419181,
+      0.41267177026072194,
+      0.31054699924787954
+    ],
+    "train60_probabilities": [
+      0.009853615694290777,
+      0.021810994927801843,
+      0.9592537793902591,
+      0.009081609987648285
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 1,
+    "true_label": 3,
+    "probabilities": [
+      0.008123740552863067,
+      0.0005444489161412625,
+      0.022915221636342235,
+      0.9684165888946534
+    ],
+    "calibrated_probabilities": [
+      0.1878402240930355,
+      0.21675452578498056,
+      0.23566737663132614,
+      0.35973787349065783
+    ],
+    "temperature_probabilities": [
+      0.15051585062496314,
+      0.0703715886294216,
+      0.2014971639221622,
+      0.5776153968234531
+    ],
+    "train60_probabilities": [
+      0.34127987450889075,
+      0.0563524859108486,
+      0.1432010908040629,
+      0.45916654877619784
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 2,
+    "true_label": 2,
+    "probabilities": [
+      0.089367374896215,
+      0.00010966781508167443,
+      0.5533428475754759,
+      0.35718010971322744
+    ],
+    "calibrated_probabilities": [
+      0.293631510106036,
+      0.05937117051972685,
+      0.5187724286799488,
+      0.1282248906942884
+    ],
+    "temperature_probabilities": [
+      0.23264472405657707,
+      0.0353030813354269,
+      0.3885327635589399,
+      0.34351943104905625
+    ],
+    "train60_probabilities": [
+      0.8402417106448714,
+      0.029078210492653835,
+      0.12898727583429623,
+      0.001692803028178545
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 3,
+    "true_label": 3,
+    "probabilities": [
+      0.0005362664629230064,
+      2.1335750615405513e-06,
+      0.002741601264299666,
+      0.9967199986977158
+    ],
+    "calibrated_probabilities": [
+      0.10758199903038529,
+      0.03630132767249795,
+      0.17486096650948604,
+      0.6812557067876308
+    ],
+    "temperature_probabilities": [
+      0.09005842741970863,
+      0.019025556106002244,
+      0.14251393280800972,
+      0.7484020836662794
+    ],
+    "train60_probabilities": [
+      0.0010918396214358165,
+      0.00011619135868814906,
+      0.01030049607783547,
+      0.9884914729420405
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 4,
+    "true_label": 3,
+    "probabilities": [
+      3.160272557542174e-05,
+      0.00021399601374191314,
+      0.023116030204005836,
+      0.9766383710566768
+    ],
+    "calibrated_probabilities": [
+      0.022099781681896028,
+      0.19023998495393415,
+      0.3117860427242052,
+      0.4758741906399646
+    ],
+    "temperature_probabilities": [
+      0.036457234252369804,
+      0.06243828453867671,
+      0.23306035941914469,
+      0.6680441217898089
+    ],
+    "train60_probabilities": [
+      3.699608510867737e-05,
+      0.001972554509912226,
+      0.17815343586142926,
+      0.8198370135435498
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 5,
+    "true_label": 2,
+    "probabilities": [
+      0.38713488474178454,
+      0.0003329978126171447,
+      0.06703442831420968,
+      0.5454976891313886
+    ],
+    "calibrated_probabilities": [
+      0.5485984741080349,
+      0.09502489406112696,
+      0.2042208079130678,
+      0.15215582391777044
+    ],
+    "temperature_probabilities": [
+      0.3509748077324424,
+      0.04819316453030327,
+      0.21431420720202382,
+      0.38651782053523037
+    ],
+    "train60_probabilities": [
+      0.5019536773230362,
+      0.16955548527385794,
+      0.3190248267052976,
+      0.009466010697808332
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": 0,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 6,
+    "true_label": 3,
+    "probabilities": [
+      0.0006287869538440666,
+      0.0024720710520717932,
+      0.047629691155889095,
+      0.949269450838195
+    ],
+    "calibrated_probabilities": [
+      0.05309424776924586,
+      0.36070731842781945,
+      0.2790846700096822,
+      0.3071137637932526
+    ],
+    "temperature_probabilities": [
+      0.07306837518596805,
+      0.1073930181664658,
+      0.24682538236495635,
+      0.5727132242826098
+    ],
+    "train60_probabilities": [
+      0.011487041488709713,
+      0.24688465759072528,
+      0.0428303628393043,
+      0.6987979380812608
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 7,
+    "true_label": 2,
+    "probabilities": [
+      0.022852807575153525,
+      5.2634658900820784e-05,
+      0.775413152357513,
+      0.2016814054084327
+    ],
+    "calibrated_probabilities": [
+      0.1789591541828236,
+      0.04759671246937775,
+      0.6631109272248262,
+      0.11033320612297243
+    ],
+    "temperature_probabilities": [
+      0.17478755016772807,
+      0.03166250215985813,
+      0.4710427030011428,
+      0.32250724467127095
+    ],
+    "train60_probabilities": [
+      0.06044617387064927,
+      0.0017388411048921862,
+      0.8711226588367149,
+      0.06669232618774355
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 8,
+    "true_label": 2,
+    "probabilities": [
+      0.009128724185665104,
+      4.80820863982614e-06,
+      0.3140389035333594,
+      0.6768275640723358
+    ],
+    "calibrated_probabilities": [
+      0.1556426486129949,
+      0.02177561363152455,
+      0.580182226441902,
+      0.24239951131357856
+    ],
+    "temperature_probabilities": [
+      0.13922294356451217,
+      0.016653388999843272,
+      0.3766540841772343,
+      0.4674695832584104
+    ],
+    "train60_probabilities": [
+      0.9278475577275223,
+      0.026386427766284477,
+      0.033185910668032045,
+      0.012580103838161256
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 9,
+    "true_label": 3,
+    "probabilities": [
+      0.014817337484026008,
+      2.4911528033709004e-05,
+      0.001092679073683557,
+      0.9840650719142567
+    ],
+    "calibrated_probabilities": [
+      0.3363462038433293,
+      0.0779992829654289,
+      0.08634286348270265,
+      0.4993116497085393
+    ],
+    "temperature_probabilities": [
+      0.2040237242515617,
+      0.0338268589973832,
+      0.0979886060421947,
+      0.6641608107088603
+    ],
+    "train60_probabilities": [
+      0.3724026731098083,
+      0.005123197974714299,
+      0.000722387608792455,
+      0.621751741306685
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 10,
+    "true_label": 3,
+    "probabilities": [
+      0.007604968209808946,
+      0.00026051072467256716,
+      0.22718499888293767,
+      0.7649495221825808
+    ],
+    "calibrated_probabilities": [
+      0.13994547278558817,
+      0.12056840482783747,
+      0.490579062443931,
+      0.24890705994264348
+    ],
+    "temperature_probabilities": [
+      0.1307920610162461,
+      0.05062981697990183,
+      0.34007312255886346,
+      0.4785049994449885
+    ],
+    "train60_probabilities": [
+      0.07473612258935267,
+      0.010795026925605914,
+      0.7349966720323412,
+      0.17947217845270033
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 11,
+    "true_label": 2,
+    "probabilities": [
+      0.02072505475157668,
+      9.809116714713803e-05,
+      0.9165117185952398,
+      0.06266513548603637
+    ],
+    "calibrated_probabilities": [
+      0.16923243195775078,
+      0.06158827706796982,
+      0.7037317435526864,
+      0.06544754742159291
+    ],
+    "temperature_probabilities": [
+      0.18213638051208755,
+      0.04040372122049001,
+      0.5288216545582641,
+      0.24863824370915835
+    ],
+    "train60_probabilities": [
+      0.07565054210584991,
+      0.00013742895086250417,
+      0.9234552907064056,
+      0.000756738236881951
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 12,
+    "true_label": 3,
+    "probabilities": [
+      0.0004896510561884446,
+      6.492820265266848e-06,
+      0.027624937492055666,
+      0.9718789186314906
+    ],
+    "calibrated_probabilities": [
+      0.07868030167946363,
+      0.04484150817064509,
+      0.3637826195678902,
+      0.512695570582001
+    ],
+    "temperature_probabilities": [
+      0.077694544877868,
+      0.023028757576813243,
+      0.2415774362605248,
+      0.657699261284794
+    ],
+    "train60_probabilities": [
+      0.11697314475066425,
+      0.00014754795259251682,
+      0.2998530402497501,
+      0.5830262670469931
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 13,
+    "true_label": 2,
+    "probabilities": [
+      0.41501862516430504,
+      0.0014867344275356427,
+      0.2544735865175523,
+      0.32902105389060693
+    ],
+    "calibrated_probabilities": [
+      0.4579092939423001,
+      0.1476132228174087,
+      0.2956076815437934,
+      0.09886980169649771
+    ],
+    "temperature_probabilities": [
+      0.3318575259697372,
+      0.06806884986597105,
+      0.2891994169747038,
+      0.310874207189588
+    ],
+    "train60_probabilities": [
+      0.7594772183432899,
+      0.029634286860876075,
+      0.20644747127273877,
+      0.004441023523095383
+    ],
+    "actions": {
+      "raw_argmax": 0,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": 0,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 10,
+    "run": 14,
+    "index": 14,
+    "true_label": 2,
+    "probabilities": [
+      0.0060888013165574205,
+      0.0035470990048191453,
+      0.49373823502583136,
+      0.496625864652792
+    ],
+    "calibrated_probabilities": [
+      0.09093683803926535,
+      0.26903791726164494,
+      0.4923930496094181,
+      0.14763219508967157
+    ],
+    "temperature_probabilities": [
+      0.11426747697486357,
+      0.09815539024751593,
+      0.3934655873636471,
+      0.39411154541397336
+    ],
+    "train60_probabilities": [
+      0.011390370611083927,
+      0.03309735435108154,
+      0.9490342095823556,
+      0.006478065455479118
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 0,
+    "true_label": 0,
+    "probabilities": [
+      0.03244664605398714,
+      0.17385490757299374,
+      0.5302148085495573,
+      0.26348363782346185
+    ],
+    "calibrated_probabilities": [
+      0.17841020325172996,
+      0.36634952838073953,
+      0.21933028325989007,
+      0.23590998510764025
+    ],
+    "temperature_probabilities": [
+      0.14046133699460084,
+      0.24060562549964443,
+      0.3440158321508477,
+      0.27491720535490705
+    ],
+    "train60_probabilities": [
+      0.07774475123185383,
+      0.08510004913230437,
+      0.09465677892000594,
+      0.7424984207158358
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 1,
+    "true_label": 1,
+    "probabilities": [
+      0.3326074979278124,
+      0.005881458917132439,
+      0.2158279566312163,
+      0.44568308652383887
+    ],
+    "calibrated_probabilities": [
+      0.3146842971176556,
+      0.19917143349194402,
+      0.1990483638429699,
+      0.2870959055474304
+    ],
+    "temperature_probabilities": [
+      0.30834561004033884,
+      0.08455524885784806,
+      0.26841981174873714,
+      0.33867932935307593
+    ],
+    "train60_probabilities": [
+      0.20821096714562715,
+      0.47768352302389094,
+      0.010704651278251029,
+      0.30340085855223076
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 2,
+    "true_label": 0,
+    "probabilities": [
+      0.5452238980626284,
+      0.01170163334601616,
+      0.3889676884983344,
+      0.05410678009302112
+    ],
+    "calibrated_probabilities": [
+      0.35243432171050065,
+      0.232143562160925,
+      0.22732141625541583,
+      0.18810069987315847
+    ],
+    "temperature_probabilities": [
+      0.375103802447105,
+      0.10945250163375335,
+      0.336609670053509,
+      0.17883402586563268
+    ],
+    "train60_probabilities": [
+      0.5013492852188285,
+      0.29908441048799494,
+      0.19600581858652782,
+      0.00356048570664878
+    ],
+    "actions": {
+      "raw_argmax": 0,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": 0,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 3,
+    "true_label": 1,
+    "probabilities": [
+      0.0005790958114211047,
+      0.028113844455672853,
+      0.8887481764073677,
+      0.08255888332553833
+    ],
+    "calibrated_probabilities": [
+      0.10253812407558992,
+      0.33152213891609245,
+      0.3212951639871754,
+      0.24464457302114231
+    ],
+    "temperature_probabilities": [
+      0.050285276751631594,
+      0.17461727864389767,
+      0.528439786571984,
+      0.24665765803248674
+    ],
+    "train60_probabilities": [
+      9.37392210415837e-05,
+      0.19068692666665096,
+      0.8084381628295088,
+      0.0007811712827987136
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 4,
+    "true_label": 1,
+    "probabilities": [
+      0.54436251089319,
+      0.0005528791679558804,
+      0.42600627697396265,
+      0.02907833296489141
+    ],
+    "calibrated_probabilities": [
+      0.403456012021026,
+      0.14176529270320185,
+      0.26523838807914385,
+      0.1895403071966282
+    ],
+    "temperature_probabilities": [
+      0.41237116073776403,
+      0.04524209235289492,
+      0.3811970096900547,
+      0.16118973721928648
+    ],
+    "train60_probabilities": [
+      0.9683634660050435,
+      7.71885967777667e-05,
+      0.024953712157967763,
+      0.006605633240210971
+    ],
+    "actions": {
+      "raw_argmax": 0,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": 0,
+      "bias_argmax": 0,
+      "bias_personal": 0,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 5,
+    "true_label": 0,
+    "probabilities": [
+      0.051011746480311634,
+      0.03259438366613059,
+      0.004739604608810331,
+      0.9116542652447475
+    ],
+    "calibrated_probabilities": [
+      0.2323139197133519,
+      0.307838158155786,
+      0.09846752157063966,
+      0.36138040056022247
+    ],
+    "temperature_probabilities": [
+      0.20603612111430125,
+      0.17847233867599144,
+      0.09617679533817299,
+      0.5193147448715344
+    ],
+    "train60_probabilities": [
+      0.00014979744576414398,
+      0.002137547565079622,
+      0.004206316494737222,
+      0.993506338494419
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 6,
+    "true_label": 1,
+    "probabilities": [
+      0.015314407959753756,
+      0.003468613156164771,
+      0.4849259540292141,
+      0.4962910248548673
+    ],
+    "calibrated_probabilities": [
+      0.19093145241996012,
+      0.20433806218071815,
+      0.268987506514601,
+      0.3357429788847207
+    ],
+    "temperature_probabilities": [
+      0.1298786816953685,
+      0.08067623820924291,
+      0.3932565587619992,
+      0.3961885213333894
+    ],
+    "train60_probabilities": [
+      0.00046432006826551406,
+      0.0048128591791404395,
+      0.2800190552934831,
+      0.714703765459111
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 7,
+    "true_label": 0,
+    "probabilities": [
+      0.10413631012144757,
+      0.0004948233592519249,
+      0.7795589827348237,
+      0.11580988378447693
+    ],
+    "calibrated_probabilities": [
+      0.29346519637209706,
+      0.14169567707215833,
+      0.3071865019580855,
+      0.2576526245976591
+    ],
+    "temperature_probabilities": [
+      0.24263416652908773,
+      0.043658248509779216,
+      0.4626651180027063,
+      0.2510424669584268
+    ],
+    "train60_probabilities": [
+      0.18370681401025202,
+      0.007450592107323174,
+      0.35759216522913206,
+      0.4512504286532928
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 8,
+    "true_label": 1,
+    "probabilities": [
+      0.0014232910650549841,
+      0.00028195001664163826,
+      0.6318106896609893,
+      0.366484069257314
+    ],
+    "calibrated_probabilities": [
+      0.13960943947860804,
+      0.14534611058989697,
+      0.33881817308271006,
+      0.3762262768487849
+    ],
+    "temperature_probabilities": [
+      0.06856744764250544,
+      0.04080111603201833,
+      0.48409981254257584,
+      0.40653162378290036
+    ],
+    "train60_probabilities": [
+      0.0010190255277980613,
+      0.0043766414416597675,
+      0.06623514746051866,
+      0.9283691855700235
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": 2,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 9,
+    "true_label": 0,
+    "probabilities": [
+      0.002208126386978944,
+      0.0016068182204304203,
+      0.897481891008028,
+      0.09870316438456259
+    ],
+    "calibrated_probabilities": [
+      0.15098520499741877,
+      0.20550063591936119,
+      0.3598314761722079,
+      0.2836826829110122
+    ],
+    "temperature_probabilities": [
+      0.08231609219448438,
+      0.07433933530376328,
+      0.5649682699160933,
+      0.27837630258565915
+    ],
+    "train60_probabilities": [
+      0.008189179602783609,
+      0.004386504637218484,
+      0.6477841273496666,
+      0.3396401884103313
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 10,
+    "true_label": 0,
+    "probabilities": [
+      0.38570496216360595,
+      0.005617981731573785,
+      0.5117184349882324,
+      0.09695862111658775
+    ],
+    "calibrated_probabilities": [
+      0.33473958845618507,
+      0.20356825622545194,
+      0.24533925351199,
+      0.21635290180637304
+    ],
+    "temperature_probabilities": [
+      0.33390662327349785,
+      0.08604414950523871,
+      0.36558751815979124,
+      0.21446170906147216
+    ],
+    "train60_probabilities": [
+      0.7828297815333825,
+      0.022520793307838835,
+      0.13196091386106779,
+      0.06268851129771083
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 11,
+    "true_label": 1,
+    "probabilities": [
+      0.03597799970846231,
+      0.008894847872669325,
+      0.07391684144425945,
+      0.881210310974609
+    ],
+    "calibrated_probabilities": [
+      0.2197017966005671,
+      0.23940982281675852,
+      0.17620363032229056,
+      0.3646847502603838
+    ],
+    "temperature_probabilities": [
+      0.17583673104681727,
+      0.11233529541781669,
+      0.22150037050004853,
+      0.49032760303531764
+    ],
+    "train60_probabilities": [
+      0.04233605756643964,
+      0.9278279008412388,
+      0.01651738714950377,
+      0.013318654442817754
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 1,
+      "train60_fixed": 1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 12,
+    "true_label": 1,
+    "probabilities": [
+      0.014119064946639816,
+      0.0017138959686319741,
+      0.18455517842329197,
+      0.7996118606614361
+    ],
+    "calibrated_probabilities": [
+      0.196540207874741,
+      0.18498171740775324,
+      0.23075889770120356,
+      0.38771917701630215
+    ],
+    "temperature_probabilities": [
+      0.13446419708109925,
+      0.06838510690336362,
+      0.3065765207292044,
+      0.49057417528633285
+    ],
+    "train60_probabilities": [
+      0.0005325138802098173,
+      0.0015772893532140753,
+      0.27238542114928943,
+      0.7255047756172867
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 13,
+    "true_label": 0,
+    "probabilities": [
+      0.004443667027093163,
+      0.0003853122415322323,
+      0.016433734872530047,
+      0.9787372858588445
+    ],
+    "calibrated_probabilities": [
+      0.1854274132444471,
+      0.1628383306496617,
+      0.16785669212151516,
+      0.4838775639843762
+    ],
+    "temperature_probabilities": [
+      0.11605183091532108,
+      0.05298582009261041,
+      0.17651086406644395,
+      0.6544514849256247
+    ],
+    "train60_probabilities": [
+      0.0002487170195770607,
+      0.0037368577756732497,
+      0.04464894276673191,
+      0.9513654824380178
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 11,
+    "run": 12,
+    "index": 14,
+    "true_label": 0,
+    "probabilities": [
+      0.014080686365534592,
+      0.05017403259650741,
+      0.30101807981777906,
+      0.6347272012201789
+    ],
+    "calibrated_probabilities": [
+      0.16476159180247738,
+      0.3110575011809062,
+      0.21407681933734857,
+      0.3101040876792679
+    ],
+    "temperature_probabilities": [
+      0.11677574303686188,
+      0.17550809624540153,
+      0.3117368959929792,
+      0.3959792647247573
+    ],
+    "train60_probabilities": [
+      0.0004100797915123608,
+      0.24976469173495988,
+      0.040384229369564914,
+      0.7094409991039627
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 0,
+    "true_label": 2,
+    "probabilities": [
+      0.2745461612201955,
+      0.01231045271985796,
+      0.11137535213831636,
+      0.6017680339216301
+    ],
+    "calibrated_probabilities": [
+      0.29846372964470863,
+      0.22881258625153533,
+      0.17137814529035184,
+      0.3013455388134042
+    ],
+    "temperature_probabilities": [
+      0.2937324861842807,
+      0.10854891890869721,
+      0.2199472088686302,
+      0.3777713860383918
+    ],
+    "train60_probabilities": [
+      0.43052020850735473,
+      0.31462981510444166,
+      0.015026821401164698,
+      0.23982315498703888
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 1,
+    "true_label": 3,
+    "probabilities": [
+      0.26726765359422755,
+      0.17646314233953603,
+      0.07716228615276666,
+      0.4791069179134699
+    ],
+    "calibrated_probabilities": [
+      0.2605446054508667,
+      0.34758529107728886,
+      0.13948262025017302,
+      0.25238748322167126
+    ],
+    "temperature_probabilities": [
+      0.26648127524751025,
+      0.23326979432758166,
+      0.17892476216958814,
+      0.3213241682553199
+    ],
+    "train60_probabilities": [
+      0.0186678992210034,
+      0.3352536394099077,
+      0.028698325407267064,
+      0.6173801359618218
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 2,
+    "true_label": 3,
+    "probabilities": [
+      0.06023201121514096,
+      0.17100142882605684,
+      0.040491464554439194,
+      0.7282750954043631
+    ],
+    "calibrated_probabilities": [
+      0.20516866050005653,
+      0.36963182477426426,
+      0.13072494278521957,
+      0.2944745719404596
+    ],
+    "temperature_probabilities": [
+      0.1817686945052875,
+      0.25399336103521547,
+      0.1600372196492234,
+      0.4042007248102736
+    ],
+    "train60_probabilities": [
+      0.005833577897849768,
+      0.46549452029353805,
+      0.02020339830013144,
+      0.5084685035084807
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 3,
+    "true_label": 2,
+    "probabilities": [
+      0.03136261913619692,
+      0.07759453362527674,
+      0.5635245839049693,
+      0.32751826333355705
+    ],
+    "calibrated_probabilities": [
+      0.18527125079700868,
+      0.3244580240244964,
+      0.23226137829314392,
+      0.2580093468853509
+    ],
+    "temperature_probabilities": [
+      0.1431938673920146,
+      0.19145581561414707,
+      0.361544847695579,
+      0.3038054692982594
+    ],
+    "train60_probabilities": [
+      0.0254402594496917,
+      0.035201721124298986,
+      0.5509402155056768,
+      0.3884178039203325
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 4,
+    "true_label": 3,
+    "probabilities": [
+      0.37255157393551824,
+      0.0035718680262854957,
+      0.15187007714783482,
+      0.4720064808903614
+    ],
+    "calibrated_probabilities": [
+      0.32953414637622985,
+      0.183863153367383,
+      0.18940844668891485,
+      0.2971942535674723
+    ],
+    "temperature_probabilities": [
+      0.3274240990883131,
+      0.07378606257076031,
+      0.24555813646346378,
+      0.35323170187746283
+    ],
+    "train60_probabilities": [
+      0.1808248252968085,
+      0.00035363719916911015,
+      0.010582107006556072,
+      0.8082394304974663
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 5,
+    "true_label": 2,
+    "probabilities": [
+      0.3172179433111274,
+      0.016103595936707422,
+      0.404984636271959,
+      0.26169382448020617
+    ],
+    "calibrated_probabilities": [
+      0.2994714375207494,
+      0.2355305447420353,
+      0.21775923378131412,
+      0.24723878395590107
+    ],
+    "temperature_probabilities": [
+      0.2935830357675255,
+      0.11289866889129953,
+      0.317500386092547,
+      0.27601790924862807
+    ],
+    "train60_probabilities": [
+      0.055896864437049866,
+      0.01469472314715375,
+      0.35855242693437006,
+      0.5708559854814264
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 6,
+    "true_label": 2,
+    "probabilities": [
+      0.013832180474959611,
+      0.0012001626119062768,
+      0.8850040041560245,
+      0.09996365275710954
+    ],
+    "calibrated_probabilities": [
+      0.20843469243295054,
+      0.1830669725926069,
+      0.3394269284474147,
+      0.2690714065270279
+    ],
+    "temperature_probabilities": [
+      0.14013465934969221,
+      0.06399446467653369,
+      0.5316566876574447,
+      0.2642141883163294
+    ],
+    "train60_probabilities": [
+      0.0008524243279223029,
+      3.87474370882573e-05,
+      0.5298816394220078,
+      0.46922718881298175
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 7,
+    "true_label": 3,
+    "probabilities": [
+      0.01764390489573473,
+      0.10440593420164232,
+      0.021628113706384355,
+      0.8563220471962385
+    ],
+    "calibrated_probabilities": [
+      0.17458388895602084,
+      0.3658983552824042,
+      0.12588918773323907,
+      0.3336285680283358
+    ],
+    "temperature_probabilities": [
+      0.13683568817742195,
+      0.24197585707026664,
+      0.14606671366394938,
+      0.4751217410883621
+    ],
+    "train60_probabilities": [
+      0.03746037127918536,
+      0.29561871198506207,
+      0.0020318304597990843,
+      0.6648890862759536
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 8,
+    "true_label": 3,
+    "probabilities": [
+      0.007707709388940364,
+      0.008780595086924076,
+      0.7650130499352208,
+      0.21849864558891485
+    ],
+    "calibrated_probabilities": [
+      0.16705797045733384,
+      0.24936790201963335,
+      0.29779745262527263,
+      0.28577667489776015
+    ],
+    "temperature_probabilities": [
+      0.10715290855461364,
+      0.11172529400049229,
+      0.4679843978373649,
+      0.3131373996075291
+    ],
+    "train60_probabilities": [
+      0.00010889648114554781,
+      0.013022873125529372,
+      0.7415561031457214,
+      0.24531212724760376
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 9,
+    "true_label": 2,
+    "probabilities": [
+      0.0066951084424826,
+      0.010290806225876654,
+      0.8145119912236266,
+      0.16850209410801412
+    ],
+    "calibrated_probabilities": [
+      0.16350944918498544,
+      0.25960459589351,
+      0.3039514565954852,
+      0.2729344983260194
+    ],
+    "temperature_probabilities": [
+      0.10392079287822134,
+      0.1192785956815339,
+      0.4844767006637335,
+      0.29232391077651115
+    ],
+    "train60_probabilities": [
+      0.418419710074718,
+      0.32659538092639373,
+      0.1757490734247389,
+      0.07923583557414929
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 10,
+    "true_label": 3,
+    "probabilities": [
+      0.024805220051361623,
+      0.01545554852479403,
+      0.07219094591205531,
+      0.8875482855117891
+    ],
+    "calibrated_probabilities": [
+      0.20102184381761756,
+      0.2649957383097959,
+      0.17321082689482986,
+      0.3607715909777567
+    ],
+    "temperature_probabilities": [
+      0.15584511438587312,
+      0.13391085850313586,
+      0.2195072365673789,
+      0.4907367905436121
+    ],
+    "train60_probabilities": [
+      0.1629730867274569,
+      0.13361940004614734,
+      0.10534057069987926,
+      0.5980669425265165
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 11,
+    "true_label": 2,
+    "probabilities": [
+      0.015043179939364786,
+      0.0007007374370846549,
+      0.9571781961963057,
+      0.027077886427244967
+    ],
+    "calibrated_probabilities": [
+      0.228896020568876,
+      0.1768629857788723,
+      0.37232302068343204,
+      0.22191797296881963
+    ],
+    "temperature_probabilities": [
+      0.15701862770221045,
+      0.05873993641323294,
+      0.5946575102909575,
+      0.18958392559359927
+    ],
+    "train60_probabilities": [
+      0.04916364846512617,
+      0.022226789347201268,
+      0.511093166639066,
+      0.41751639554860664
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 12,
+    "true_label": 3,
+    "probabilities": [
+      0.004845589206159096,
+      0.0005947240733189676,
+      0.03497930905672469,
+      0.9595803776637973
+    ],
+    "calibrated_probabilities": [
+      0.1806599268001035,
+      0.17042210999015406,
+      0.18769668240122717,
+      0.46122128080851515
+    ],
+    "temperature_probabilities": [
+      0.11305354385448015,
+      0.05769989497688361,
+      0.21307802200953244,
+      0.6161685391591039
+    ],
+    "train60_probabilities": [
+      1.2153043425939215e-05,
+      2.808943858825573e-06,
+      3.7978685919835693e-06,
+      0.9999812401441233
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 13,
+    "true_label": 2,
+    "probabilities": [
+      0.00017410150121904434,
+      0.03214453888019036,
+      0.19033946907361837,
+      0.7773418905449723
+    ],
+    "calibrated_probabilities": [
+      0.07675040823663376,
+      0.32673989939490183,
+      0.22426357056062676,
+      0.3722461218078376
+    ],
+    "temperature_probabilities": [
+      0.032727852315538715,
+      0.17441180368535544,
+      0.30849056898323407,
+      0.4843697750158717
+    ],
+    "train60_probabilities": [
+      7.86552025815107e-06,
+      0.02816659867288606,
+      0.18230683069659362,
+      0.7895187051102622
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 11,
+    "run": 14,
+    "index": 14,
+    "true_label": 3,
+    "probabilities": [
+      0.0223207465741511,
+      0.031162950822035216,
+      0.01853745103493451,
+      0.9279788515688792
+    ],
+    "calibrated_probabilities": [
+      0.1971175342104759,
+      0.30682644767719497,
+      0.13118447149830462,
+      0.36487154661402454
+    ],
+    "temperature_probabilities": [
+      0.15725163370150874,
+      0.17501080555629606,
+      0.14816072725322024,
+      0.5195768334889749
+    ],
+    "train60_probabilities": [
+      0.0006579850441336014,
+      0.3507833312712398,
+      0.06887783299934308,
+      0.5796808506852835
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 0,
+    "true_label": 1,
+    "probabilities": [
+      1.456189304428719e-05,
+      0.001208686605024948,
+      0.9847737488731904,
+      0.01400300262874034
+    ],
+    "calibrated_probabilities": [
+      0.051157856281456165,
+      0.24160559545498184,
+      0.658642052184425,
+      0.04859449607913704
+    ],
+    "temperature_probabilities": [
+      0.04938742971741899,
+      0.13230465275924858,
+      0.589839246886284,
+      0.22846867063704854
+    ],
+    "train60_probabilities": [
+      7.466618467246686e-05,
+      0.03154955385310791,
+      0.9681921922211854,
+      0.00018358774103430692
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 1,
+    "true_label": 0,
+    "probabilities": [
+      0.00018328785179325298,
+      0.001681798516633544,
+      0.13864808686189353,
+      0.8594868267696796
+    ],
+    "calibrated_probabilities": [
+      0.14104799468730403,
+      0.28719819634487354,
+      0.3263356742744832,
+      0.2454181346933392
+    ],
+    "temperature_probabilities": [
+      0.07347071576153537,
+      0.12044345670902823,
+      0.3221682404502561,
+      0.4839175870791803
+    ],
+    "train60_probabilities": [
+      0.15789413488122236,
+      0.4414589992402194,
+      0.3182177614659519,
+      0.08242910441260638
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 2,
+    "true_label": 1,
+    "probabilities": [
+      5.457690404025954e-05,
+      0.0006262944252696046,
+      0.001925157860190887,
+      0.9973939708104993
+    ],
+    "calibrated_probabilities": [
+      0.14575749011166758,
+      0.32325890317615485,
+      0.10455480242702556,
+      0.4264288042851521
+    ],
+    "temperature_probabilities": [
+      0.0721640737810084,
+      0.12435116166724189,
+      0.1597365520622816,
+      0.6437482124894681
+    ],
+    "train60_probabilities": [
+      2.280013248090871e-05,
+      0.7402346261141717,
+      0.01945300971817173,
+      0.24028956403517565
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 3,
+    "true_label": 0,
+    "probabilities": [
+      0.00047428489758473245,
+      0.00012993943675704782,
+      0.6385661425661919,
+      0.3608296330994663
+    ],
+    "calibrated_probabilities": [
+      0.189225370118489,
+      0.10075011955593934,
+      0.545667666424325,
+      0.16435684390124675
+    ],
+    "temperature_probabilities": [
+      0.08987632935682842,
+      0.06733683674699227,
+      0.4481774359899431,
+      0.3946093979062362
+    ],
+    "train60_probabilities": [
+      0.07944703708339847,
+      0.04037676187302615,
+      0.8496850731401582,
+      0.030491127903417185
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 4,
+    "true_label": 1,
+    "probabilities": [
+      0.0002550984632223777,
+      0.00043936457722556745,
+      0.059808022632049436,
+      0.9394975143275026
+    ],
+    "calibrated_probabilities": [
+      0.19454521299735306,
+      0.20907062693725365,
+      0.2877242774046959,
+      0.30865988266069744
+    ],
+    "temperature_probabilities": [
+      0.08512872981505767,
+      0.09610153554641025,
+      0.2874736527505403,
+      0.5312960818879917
+    ],
+    "train60_probabilities": [
+      0.0451665925415064,
+      0.537179594763255,
+      0.12145107592910491,
+      0.2962027367661336
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 5,
+    "true_label": 0,
+    "probabilities": [
+      2.475917912423589e-05,
+      1.1698486174988328e-05,
+      0.002685479128751107,
+      0.9972780632059498
+    ],
+    "calibrated_probabilities": [
+      0.14894086603050535,
+      0.0976561834222724,
+      0.16409084811442967,
+      0.5893121024327926
+    ],
+    "temperature_probabilities": [
+      0.06523393735742836,
+      0.0551903658229703,
+      0.18549943862760074,
+      0.6940762581920007
+    ],
+    "train60_probabilities": [
+      0.0036787211252222373,
+      0.008298784295498941,
+      0.03695189879480505,
+      0.9510705957844736
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 6,
+    "true_label": 0,
+    "probabilities": [
+      3.073338789835319e-05,
+      0.0007080598363339887,
+      0.2035988852783,
+      0.7956623214974676
+    ],
+    "calibrated_probabilities": [
+      0.07976631447474196,
+      0.23087188368181352,
+      0.42278713221686315,
+      0.2665746696265814
+    ],
+    "temperature_probabilities": [
+      0.05058648235710764,
+      0.101827053426689,
+      0.3598776617356565,
+      0.4877088024805469
+    ],
+    "train60_probabilities": [
+      0.0021788480132335854,
+      0.06266514087810218,
+      0.7534851947140262,
+      0.181670816394638
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 7,
+    "true_label": 1,
+    "probabilities": [
+      1.127914190650326e-05,
+      6.985992132738543e-05,
+      0.00042002320305020176,
+      0.999498837733716
+    ],
+    "calibrated_probabilities": [
+      0.11322413888661186,
+      0.19840309334809572,
+      0.08291720675235856,
+      0.6054555610129339
+    ],
+    "temperature_probabilities": [
+      0.057381113848045125,
+      0.08617363373884086,
+      0.12855874111737953,
+      0.7278865112957346
+    ],
+    "train60_probabilities": [
+      7.592412554421799e-05,
+      0.3412210404556248,
+      0.48849290489944064,
+      0.17021013051939024
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 8,
+    "true_label": 1,
+    "probabilities": [
+      4.042108192529524e-05,
+      0.0002277142211008299,
+      0.23871613255838955,
+      0.7610157321385843
+    ],
+    "calibrated_probabilities": [
+      0.09326800131133055,
+      0.1576211964499605,
+      0.47312486698024836,
+      0.2759859352584606
+    ],
+    "temperature_probabilities": [
+      0.05439344382870531,
+      0.07997810575688846,
+      0.37717355663693525,
+      0.4884548937774711
+    ],
+    "train60_probabilities": [
+      5.993463574731324e-05,
+      0.3236099974677905,
+      0.6475804280462178,
+      0.028749639850244427
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 9,
+    "true_label": 0,
+    "probabilities": [
+      0.0001633731642467796,
+      0.0016963284350025197,
+      0.47502675060152155,
+      0.5231135477992291
+    ],
+    "calibrated_probabilities": [
+      0.11753119212256499,
+      0.25088684111958515,
+      0.45481675897383755,
+      0.17676520778401233
+    ],
+    "temperature_probabilities": [
+      0.06823537869545541,
+      0.1149876473435437,
+      0.4039977994453543,
+      0.41277917451564655
+    ],
+    "train60_probabilities": [
+      0.04356539849399392,
+      0.41254331546983203,
+      0.17312124991884648,
+      0.3707700361173276
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 10,
+    "true_label": 1,
+    "probabilities": [
+      3.310093760014727e-05,
+      0.01341951370387658,
+      0.046087943249891246,
+      0.940459442108632
+    ],
+    "calibrated_probabilities": [
+      0.06234459340631147,
+      0.5396662217260699,
+      0.18210320635972188,
+      0.21588597850789673
+    ],
+    "temperature_probabilities": [
+      0.05080592074041016,
+      0.19385440207905535,
+      0.2552527486460497,
+      0.5000869285344848
+    ],
+    "train60_probabilities": [
+      0.0025582174687349257,
+      0.28318925778094983,
+      0.6713927842426579,
+      0.04285974050765737
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 11,
+    "true_label": 0,
+    "probabilities": [
+      3.0199341544635444e-06,
+      0.0006299200687591634,
+      0.009044394953810778,
+      0.9903226650432756
+    ],
+    "calibrated_probabilities": [
+      0.04891328101080688,
+      0.3284737069963215,
+      0.19143307426968992,
+      0.4311799377231817
+    ],
+    "temperature_probabilities": [
+      0.03672005127264387,
+      0.12081055372621524,
+      0.2188452084057925,
+      0.6236241865953485
+    ],
+    "train60_probabilities": [
+      0.012123825106211327,
+      0.003528213591686704,
+      0.06915837946927046,
+      0.9151895818328315
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 12,
+    "true_label": 1,
+    "probabilities": [
+      0.000323628733855177,
+      9.747769007751258e-05,
+      0.005681717398109191,
+      0.993897176177958
+    ],
+    "calibrated_probabilities": [
+      0.279193337054743,
+      0.1541322872560021,
+      0.15341162280606954,
+      0.41326275288318537
+    ],
+    "temperature_probabilities": [
+      0.1035937067246569,
+      0.07927178847350341,
+      0.1962646281015696,
+      0.62086987670027
+    ],
+    "train60_probabilities": [
+      0.39587588840175075,
+      0.009277070796136452,
+      0.3167662784484232,
+      0.2780807623536896
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 13,
+    "true_label": 0,
+    "probabilities": [
+      9.52195010485157e-05,
+      0.0005956618503830988,
+      0.09654294073807616,
+      0.9027661779104922
+    ],
+    "calibrated_probabilities": [
+      0.13117441374074468,
+      0.2307329161329789,
+      0.3394255388005622,
+      0.2986671313257144
+    ],
+    "temperature_probabilities": [
+      0.06714897773848377,
+      0.1010668224571409,
+      0.31432338775640284,
+      0.5174608120479726
+    ],
+    "train60_probabilities": [
+      0.011662588832271465,
+      0.009132993024521478,
+      0.6989477153818102,
+      0.2802567027613968
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 12,
+    "index": 14,
+    "true_label": 1,
+    "probabilities": [
+      0.004783100484410828,
+      0.08303403892746578,
+      0.04008799494573716,
+      0.8720948656423863
+    ],
+    "calibrated_probabilities": [
+      0.2214699481594879,
+      0.575323128414018,
+      0.09174715084570274,
+      0.11145977258079143
+    ],
+    "temperature_probabilities": [
+      0.1300530726781963,
+      0.2457761430326091,
+      0.20893815010697267,
+      0.415232634182222
+    ],
+    "train60_probabilities": [
+      0.24244638344983943,
+      0.7538495364553619,
+      0.00142349712443266,
+      0.002280582970366038
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 1,
+      "train60_fixed": 1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 0,
+    "true_label": 2,
+    "probabilities": [
+      3.386118353277542e-05,
+      0.000787870581276796,
+      0.2822131462095766,
+      0.7169651220256139
+    ],
+    "calibrated_probabilities": [
+      0.0782083597917635,
+      0.22721906734899605,
+      0.4525287021601727,
+      0.2420438706990679
+    ],
+    "temperature_probabilities": [
+      0.050700814119943954,
+      0.10228242577873023,
+      0.37963891326261984,
+      0.4673778468387059
+    ],
+    "train60_probabilities": [
+      6.314798652915529e-06,
+      0.002501703686412865,
+      0.9953300722438185,
+      0.002161909271115774
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 1,
+    "true_label": 3,
+    "probabilities": [
+      4.05111542529975e-06,
+      0.0009937907816419784,
+      0.11704794790894943,
+      0.8819542101939832
+    ],
+    "calibrated_probabilities": [
+      0.040021802790191616,
+      0.28594114332704845,
+      0.37234419020484005,
+      0.3016928636779198
+    ],
+    "temperature_probabilities": [
+      0.03356637467238113,
+      0.11450183985066364,
+      0.3316356075525186,
+      0.5202961779244366
+    ],
+    "train60_probabilities": [
+      2.338554231253994e-06,
+      9.983677054176674e-05,
+      0.5118994922488462,
+      0.4879983324263809
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 2,
+    "true_label": 3,
+    "probabilities": [
+      2.409341997064664e-06,
+      1.1439364341667348e-07,
+      8.930973657646033e-05,
+      0.999908166527783
+    ],
+    "calibrated_probabilities": [
+      0.08584666311232801,
+      0.023399193839122093,
+      0.06275758525939017,
+      0.8279965577891598
+    ],
+    "temperature_probabilities": [
+      0.04620225827815597,
+      0.02341656860077213,
+      0.10340714299298948,
+      0.8269740301280825
+    ],
+    "train60_probabilities": [
+      0.015178932872223301,
+      0.0007313322067788348,
+      0.08651905938841174,
+      0.8975706755325861
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 3,
+    "true_label": 2,
+    "probabilities": [
+      3.122774890581926e-05,
+      0.0005891077985178409,
+      0.19008774872714268,
+      0.8092919157254337
+    ],
+    "calibrated_probabilities": [
+      0.08226016461454663,
+      0.22058712759265725,
+      0.4221358154594771,
+      0.27501689233331894
+    ],
+    "temperature_probabilities": [
+      0.051151960926526394,
+      0.09847667082969265,
+      0.35709774167937286,
+      0.49327362656440826
+    ],
+    "train60_probabilities": [
+      0.00032927460437458294,
+      0.23419568094852533,
+      0.7451009619425969,
+      0.020374082504503163
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 4,
+    "true_label": 3,
+    "probabilities": [
+      2.1053303941694905e-05,
+      2.8013714225387247e-06,
+      0.00461425693724414,
+      0.9953618883873917
+    ],
+    "calibrated_probabilities": [
+      0.14180687471204997,
+      0.05729862253468775,
+      0.20439564963705434,
+      0.596498853116208
+    ],
+    "temperature_probabilities": [
+      0.06253463356473506,
+      0.039882622989109655,
+      0.20802487455195448,
+      0.6895578688942008
+    ],
+    "train60_probabilities": [
+      0.000710076048514346,
+      0.0006360064901619115,
+      0.24208139822971902,
+      0.7565725192316046
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 5,
+    "true_label": 2,
+    "probabilities": [
+      3.861018651739574e-05,
+      0.0017489038455140837,
+      0.2278738378625787,
+      0.7703386481053898
+    ],
+    "calibrated_probabilities": [
+      0.07785667953111837,
+      0.29174845452629483,
+      0.3948494465602326,
+      0.23554541938235418
+    ],
+    "temperature_probabilities": [
+      0.05162463506509428,
+      0.12082576241270243,
+      0.35792246060998795,
+      0.4696271419122153
+    ],
+    "train60_probabilities": [
+      0.0005614953583011583,
+      0.03147544230835643,
+      0.9587867045595874,
+      0.009176357773755122
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 6,
+    "true_label": 2,
+    "probabilities": [
+      1.2026105163167447e-05,
+      0.00028727477892010383,
+      0.10399299825733295,
+      0.8957077008585839
+    ],
+    "calibrated_probabilities": [
+      0.06753641044410055,
+      0.1981947194217588,
+      0.3963188089541682,
+      0.3379500611799725
+    ],
+    "temperature_probabilities": [
+      0.043894625203136264,
+      0.08907258123162783,
+      0.33138742720074715,
+      0.5356453663644888
+    ],
+    "train60_probabilities": [
+      0.007421864136301515,
+      0.11781123037224132,
+      0.6684282138270372,
+      0.20633869166441987
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 7,
+    "true_label": 3,
+    "probabilities": [
+      1.1350541657039225e-05,
+      1.219420999728774e-05,
+      0.0006164017382918034,
+      0.999360053510054
+    ],
+    "calibrated_probabilities": [
+      0.12380113588617539,
+      0.11109428943098718,
+      0.1047184854247586,
+      0.660386089258079
+    ],
+    "temperature_probabilities": [
+      0.0584108806206344,
+      0.05935226927219403,
+      0.14235246033818302,
+      0.7398843897689886
+    ],
+    "train60_probabilities": [
+      0.03163236384654694,
+      0.015943121195968527,
+      0.0022375807324026935,
+      0.9501869342250818
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 8,
+    "true_label": 2,
+    "probabilities": [
+      0.001156087350635554,
+      4.307366470773611e-06,
+      0.29045808870048007,
+      0.7083815165824137
+    ],
+    "calibrated_probabilities": [
+      0.29228526766637764,
+      0.030133571003589692,
+      0.44385290497409247,
+      0.23372825635594027
+    ],
+    "temperature_probabilities": [
+      0.1123535047938406,
+      0.032282603342852795,
+      0.38530772503537997,
+      0.4700561668279265
+    ],
+    "train60_probabilities": [
+      0.3753748393176055,
+      0.010331660261271917,
+      0.5564257181809154,
+      0.05786778224020722
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 9,
+    "true_label": 3,
+    "probabilities": [
+      1.082372034237135e-05,
+      2.833676800322325e-05,
+      0.0021127942524009017,
+      0.9978480452592535
+    ],
+    "calibrated_probabilities": [
+      0.11026689499695003,
+      0.13905590957068187,
+      0.15205610047133394,
+      0.5986210949610342
+    ],
+    "temperature_probabilities": [
+      0.05470861364875811,
+      0.06780534413327709,
+      0.17735084701299575,
+      0.7001351952049691
+    ],
+    "train60_probabilities": [
+      0.001966015527960131,
+      0.0003999403434139854,
+      0.07797573849760608,
+      0.9196583056310198
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 10,
+    "true_label": 2,
+    "probabilities": [
+      0.0010105060164122422,
+      8.759838290394763e-05,
+      0.23846413579181874,
+      0.760437759808865
+    ],
+    "calibrated_probabilities": [
+      0.2709540993100164,
+      0.09295062436910714,
+      0.40172953895457597,
+      0.23436573736630043
+    ],
+    "temperature_probabilities": [
+      0.10705027889342755,
+      0.06205147110725188,
+      0.36202733203068643,
+      0.46887091796863406
+    ],
+    "train60_probabilities": [
+      0.03376915100194751,
+      0.04835548600316479,
+      0.9078655388788299,
+      0.010009824116057638
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 11,
+    "true_label": 3,
+    "probabilities": [
+      1.2435398428383103e-06,
+      4.817127157268125e-07,
+      0.0006157664679785476,
+      0.999382508279463
+    ],
+    "calibrated_probabilities": [
+      0.06253654530444626,
+      0.038007147351440965,
+      0.12306420330442698,
+      0.7763921040396858
+    ],
+    "temperature_probabilities": [
+      0.037678822053195275,
+      0.030496491922025065,
+      0.15032403289568064,
+      0.781500653129099
+    ],
+    "train60_probabilities": [
+      0.030881966796675056,
+      4.940506756157251e-05,
+      0.11239262235162348,
+      0.8566760057841399
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": 3,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 12,
+    "true_label": 2,
+    "probabilities": [
+      0.00010087698801547412,
+      3.544049170763492e-05,
+      0.10527764513597494,
+      0.8945860373843019
+    ],
+    "calibrated_probabilities": [
+      0.1557317856004893,
+      0.09118078003141057,
+      0.4074428606141136,
+      0.34564457375398644
+    ],
+    "temperature_probabilities": [
+      0.07094527500729986,
+      0.05618445912415129,
+      0.33424067014237613,
+      0.5386295957261729
+    ],
+    "train60_probabilities": [
+      0.004231352711798,
+      0.003575798845439033,
+      0.9914043929262297,
+      0.0007884555165332368
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 13,
+    "true_label": 3,
+    "probabilities": [
+      1.0347427809949549e-05,
+      8.514923617178317e-06,
+      0.034652679179665496,
+      0.9653284584689074
+    ],
+    "calibrated_probabilities": [
+      0.0881184806399472,
+      0.0714169234656893,
+      0.3599095946103765,
+      0.48055500128398704
+    ],
+    "temperature_probabilities": [
+      0.047848955013827486,
+      0.045813674518711114,
+      0.29236589949050495,
+      0.6139714709769564
+    ],
+    "train60_probabilities": [
+      0.09508523792898527,
+      0.16606489315125003,
+      0.6634473163045393,
+      0.07540255261522527
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": 3,
+      "raw_personal": -1,
+      "temperature_personal": 3,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 12,
+    "run": 14,
+    "index": 14,
+    "true_label": 2,
+    "probabilities": [
+      6.37099327834907e-05,
+      7.185562946632148e-05,
+      0.26920691382039347,
+      0.7306575206173567
+    ],
+    "calibrated_probabilities": [
+      0.1132949362718468,
+      0.10357249540069123,
+      0.505720663608072,
+      0.27741190471939003
+    ],
+    "temperature_probabilities": [
+      0.06059575353907587,
+      0.06224360862437696,
+      0.3899543892543922,
+      0.48720624858215494
+    ],
+    "train60_probabilities": [
+      0.24501143283516227,
+      0.011859562235232978,
+      0.714478981334372,
+      0.028650023595232707
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": 3,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 0,
+    "true_label": 1,
+    "probabilities": [
+      0.00734680774105385,
+      0.06751227230927812,
+      0.9039877390620236,
+      0.02115318088764437
+    ],
+    "calibrated_probabilities": [
+      0.13431266807462802,
+      0.38368506676624986,
+      0.3143902135796234,
+      0.16761205157949882
+    ],
+    "temperature_probabilities": [
+      0.08633317209390404,
+      0.2069910381981867,
+      0.5756830476478823,
+      0.1309927420600271
+    ],
+    "train60_probabilities": [
+      0.009798726844150599,
+      0.7431014781309998,
+      0.23750943297310675,
+      0.009590362051742886
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 1,
+    "true_label": 0,
+    "probabilities": [
+      0.0028228175219827244,
+      0.01523557432598343,
+      0.9786362836059297,
+      0.003305324546104202
+    ],
+    "calibrated_probabilities": [
+      0.12870536702007462,
+      0.29285589115359834,
+      0.46910911448361586,
+      0.10932962734271115
+    ],
+    "temperature_probabilities": [
+      0.07122718716672725,
+      0.13845400208134032,
+      0.7145196849038128,
+      0.07579912584811951
+    ],
+    "train60_probabilities": [
+      0.3921661178236109,
+      0.18113004517927522,
+      0.4177316554365774,
+      0.008972181560536384
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 2,
+    "true_label": 0,
+    "probabilities": [
+      0.0023854962251544753,
+      0.004214768275233429,
+      0.956230648037196,
+      0.037169087462416046
+    ],
+    "calibrated_probabilities": [
+      0.11288714794672522,
+      0.15935597503987523,
+      0.43779838707621505,
+      0.28995848993718437
+    ],
+    "temperature_probabilities": [
+      0.06318533356391358,
+      0.07908109423540441,
+      0.6711819733423119,
+      0.18655159885837003
+    ],
+    "train60_probabilities": [
+      0.0010225470192516144,
+      0.2855858819732123,
+      0.6902819968638302,
+      0.023109574143705902
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 3,
+    "true_label": 1,
+    "probabilities": [
+      0.0001176445157844287,
+      0.0002586603794860276,
+      0.9926558049424511,
+      0.00696789016227849
+    ],
+    "calibrated_probabilities": [
+      0.04681072029178404,
+      0.07255490208291276,
+      0.6678400457978567,
+      0.21279433182744648
+    ],
+    "temperature_probabilities": [
+      0.02343368317547389,
+      0.031969520075110336,
+      0.8274693407917535,
+      0.11712745595766226
+    ],
+    "train60_probabilities": [
+      0.022370702154581472,
+      0.30673584761937234,
+      0.5659175743412448,
+      0.1049758758848014
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 4,
+    "true_label": 1,
+    "probabilities": [
+      0.00019775730465146975,
+      0.059274519128564296,
+      0.9404917186989181,
+      3.6004867866166284e-05
+    ],
+    "calibrated_probabilities": [
+      0.03964866432093726,
+      0.5024578449263701,
+      0.4426945386814798,
+      0.015198952071212862
+    ],
+    "temperature_probabilities": [
+      0.025542673785651105,
+      0.24194521383019443,
+      0.7194620615864641,
+      0.013050050797690378
+    ],
+    "train60_probabilities": [
+      0.0007770306000397511,
+      0.9170523181851006,
+      0.08216439801048711,
+      6.2532043726346774e-06
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 1,
+      "train60_fixed": 1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 5,
+    "true_label": 0,
+    "probabilities": [
+      0.01665255574007142,
+      0.009462766962895976,
+      0.9713220291134574,
+      0.002562648183575145
+    ],
+    "calibrated_probabilities": [
+      0.25463719766608534,
+      0.22132496451089947,
+      0.4331951417229535,
+      0.09084269610006176
+    ],
+    "temperature_probabilities": [
+      0.13799620547702732,
+      0.11043168083683903,
+      0.6855902333602293,
+      0.0659818803259044
+    ],
+    "train60_probabilities": [
+      0.7961704085396061,
+      0.006849312355189607,
+      0.027418254979157224,
+      0.1695620241260471
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 6,
+    "true_label": 0,
+    "probabilities": [
+      0.014601746774183091,
+      0.05022067889435837,
+      0.8438084712750131,
+      0.09136910305644548
+    ],
+    "calibrated_probabilities": [
+      0.1584734932996092,
+      0.2974070759073466,
+      0.26852815580520534,
+      0.27559127498783886
+    ],
+    "temperature_probabilities": [
+      0.10375652943709884,
+      0.16885786703549685,
+      0.5135927176110783,
+      0.21379288591632603
+    ],
+    "train60_probabilities": [
+      0.11471190601481746,
+      0.7018815706281508,
+      0.12945240224592997,
+      0.05395412111110174
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 7,
+    "true_label": 1,
+    "probabilities": [
+      0.10611243969012803,
+      0.2782800640067161,
+      0.4863366485334624,
+      0.1292708477696934
+    ],
+    "calibrated_probabilities": [
+      0.24338663433788754,
+      0.406768358871719,
+      0.13956772283262586,
+      0.21027728395776768
+    ],
+    "temperature_probabilities": [
+      0.1863630045080597,
+      0.27254487360730106,
+      0.33964532294394134,
+      0.20144679894069795
+    ],
+    "train60_probabilities": [
+      0.1686383787673986,
+      0.6736014377331375,
+      0.08157648501205977,
+      0.07618369848740417
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 8,
+    "true_label": 1,
+    "probabilities": [
+      0.018732947139697347,
+      0.012633444700618581,
+      0.9060274746140804,
+      0.06260613354560376
+    ],
+    "calibrated_probabilities": [
+      0.20680189780108557,
+      0.19340178426840124,
+      0.324742921402144,
+      0.2750533965283692
+    ],
+    "temperature_probabilities": [
+      0.12376546243843263,
+      0.10596187453733455,
+      0.5711181136138107,
+      0.19915454941042215
+    ],
+    "train60_probabilities": [
+      0.02803408859141968,
+      0.8787691200242913,
+      0.019917873685776792,
+      0.07327891769851223
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": 1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 9,
+    "true_label": 0,
+    "probabilities": [
+      0.00024826806844962433,
+      0.00022731392795995964,
+      0.9977019905015847,
+      0.0018224275020057412
+    ],
+    "calibrated_probabilities": [
+      0.06984481117202808,
+      0.07444040506760245,
+      0.7256726141447961,
+      0.13004216961557327
+    ],
+    "temperature_probabilities": [
+      0.032767784613662566,
+      0.03164822689218151,
+      0.8636788226395117,
+      0.07190516585464415
+    ],
+    "train60_probabilities": [
+      0.1543874057210278,
+      0.10691740687942164,
+      0.3925530849867965,
+      0.346142102412754
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 10,
+    "true_label": 1,
+    "probabilities": [
+      0.000850116142428442,
+      0.0022834187867602474,
+      0.9965694065487263,
+      0.00029705852208490797
+    ],
+    "calibrated_probabilities": [
+      0.10717219257779577,
+      0.18095684358994257,
+      0.6575822181486011,
+      0.05428874568366061
+    ],
+    "temperature_probabilities": [
+      0.05166988732874271,
+      0.07628034924713711,
+      0.8379140410886818,
+      0.03413572233543831
+    ],
+    "train60_probabilities": [
+      0.19015459758838651,
+      0.02694832931621861,
+      0.7609368604773503,
+      0.0219602126180445
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 11,
+    "true_label": 0,
+    "probabilities": [
+      0.056505098488169495,
+      0.00470147479392689,
+      0.9350419955706344,
+      0.0037514311472692475
+    ],
+    "calibrated_probabilities": [
+      0.3810786317167164,
+      0.14568476008483128,
+      0.37832922500753025,
+      0.09490738319092216
+    ],
+    "temperature_probabilities": [
+      0.2108898811912804,
+      0.07912696179963494,
+      0.6375940128429508,
+      0.07238914416613386
+    ],
+    "train60_probabilities": [
+      0.47013152334667907,
+      0.4908398003533955,
+      0.00973329790573221,
+      0.029295378394193244
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 12,
+    "true_label": 0,
+    "probabilities": [
+      0.152062571939524,
+      0.0005743416131957791,
+      0.8448211661344069,
+      0.002541920312873285
+    ],
+    "calibrated_probabilities": [
+      0.5368730744364413,
+      0.05471772755577886,
+      0.334262391215358,
+      0.07414680679242183
+    ],
+    "temperature_probabilities": [
+      0.30522350808765103,
+      0.03383847670004496,
+      0.6001115732748324,
+      0.060826441937471595
+    ],
+    "train60_probabilities": [
+      0.9511764703135728,
+      0.0006221753214055329,
+      0.04802556187039793,
+      0.00017579249462381462
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 0,
+      "bias_personal": 0,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 13,
+    "true_label": 1,
+    "probabilities": [
+      0.005697385289120569,
+      0.6319586005474372,
+      0.33972113789462055,
+      0.02262287626882166
+    ],
+    "calibrated_probabilities": [
+      0.08042254280393507,
+      0.6663216226769415,
+      0.13811107141590026,
+      0.1151447631032231
+    ],
+    "temperature_probabilities": [
+      0.07074766579230439,
+      0.45285233517792844,
+      0.35455241077,
+      0.12184758825976719
+    ],
+    "train60_probabilities": [
+      0.0001864877563247937,
+      0.9997302716126977,
+      1.815122436210171e-05,
+      6.508940661534556e-05
+    ],
+    "actions": {
+      "raw_argmax": 1,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 1,
+      "train60_fixed": 1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 12,
+    "index": 14,
+    "true_label": 1,
+    "probabilities": [
+      0.0004517888124573843,
+      0.00025294513285504996,
+      0.9899116780217615,
+      0.009383588032925994
+    ],
+    "calibrated_probabilities": [
+      0.07821829588611391,
+      0.06755554774461167,
+      0.6270484695485334,
+      0.22717768682074096
+    ],
+    "temperature_probabilities": [
+      0.03867882162059133,
+      0.030772181645889702,
+      0.8026491112181652,
+      0.12789988551535375
+    ],
+    "train60_probabilities": [
+      0.08299106867985807,
+      0.39951771177792567,
+      0.43943869432359756,
+      0.07805252521861873
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 0,
+    "true_label": 3,
+    "probabilities": [
+      0.12158521652120649,
+      0.011853105383471663,
+      0.4218451952499139,
+      0.444716482845408
+    ],
+    "calibrated_probabilities": [
+      0.30298133675006816,
+      0.12394530259556145,
+      0.1542478373925778,
+      0.41882552326179245
+    ],
+    "temperature_probabilities": [
+      0.21277249429579745,
+      0.08497878165286156,
+      0.34747003026537837,
+      0.3547786937859627
+    ],
+    "train60_probabilities": [
+      0.6206364847348814,
+      0.2953545821151996,
+      0.07987574019509576,
+      0.004133192954823168
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 1,
+    "true_label": 2,
+    "probabilities": [
+      0.03683330699325216,
+      0.00028660077144477614,
+      0.9157662804453746,
+      0.04711381178992862
+    ],
+    "calibrated_probabilities": [
+      0.3122567824402766,
+      0.04334693043626814,
+      0.36893584001880886,
+      0.27546044710464646
+    ],
+    "temperature_probabilities": [
+      0.17244254873019904,
+      0.025420704555728733,
+      0.6121196720375784,
+      0.19001707467649376
+    ],
+    "train60_probabilities": [
+      0.39140634702715327,
+      0.07090216555041323,
+      0.31916834162246477,
+      0.21852314579996868
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 2,
+    "true_label": 2,
+    "probabilities": [
+      0.10614858167565824,
+      0.5660727558599263,
+      0.23279077583334376,
+      0.09498788663107163
+    ],
+    "calibrated_probabilities": [
+      0.22525594836232465,
+      0.50992094486585,
+      0.09425641841494148,
+      0.17056668835688377
+    ],
+    "temperature_probabilities": [
+      0.19030641146343436,
+      0.3681764118205387,
+      0.2593657862222772,
+      0.18215139049374973
+    ],
+    "train60_probabilities": [
+      0.27547530870084064,
+      0.4722093429312261,
+      0.03960541223488667,
+      0.21270993613304662
+    ],
+    "actions": {
+      "raw_argmax": 1,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 3,
+    "true_label": 3,
+    "probabilities": [
+      0.0001244636444573642,
+      0.00018177065784692127,
+      0.9386551056627322,
+      0.06103866003496346
+    ],
+    "calibrated_probabilities": [
+      0.03687082837701061,
+      0.047978420495607355,
+      0.5013756506796645,
+      0.41377510044771754
+    ],
+    "temperature_probabilities": [
+      0.021077237403591926,
+      0.024471482146696085,
+      0.7120329525062058,
+      0.24241832794350623
+    ],
+    "train60_probabilities": [
+      0.0032646682237185225,
+      0.0707391231488407,
+      0.5775309622008814,
+      0.3484652464265595
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 4,
+    "true_label": 3,
+    "probabilities": [
+      0.0013844806155703603,
+      0.00140766784446249,
+      0.9441061807829653,
+      0.053101670757001965
+    ],
+    "calibrated_probabilities": [
+      0.09296264695927832,
+      0.10361870659060218,
+      0.4524657464381446,
+      0.350952900011975
+    ],
+    "temperature_probabilities": [
+      0.05177144722539369,
+      0.052111568662787995,
+      0.6780899293388917,
+      0.21802705477292667
+    ],
+    "train60_probabilities": [
+      0.0022315672774236117,
+      0.44491341530174094,
+      0.3192395184611576,
+      0.23361549895967795
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 5,
+    "true_label": 2,
+    "probabilities": [
+      0.013669377494624955,
+      0.008623283374072687,
+      0.9583232599385847,
+      0.01938407919271772
+    ],
+    "calibrated_probabilities": [
+      0.21407722322666609,
+      0.19457283271258374,
+      0.39398706884797957,
+      0.19736287521277068
+    ],
+    "temperature_probabilities": [
+      0.12014338028751627,
+      0.10018899909483359,
+      0.6417861118297481,
+      0.137881508787902
+    ],
+    "train60_probabilities": [
+      0.061314382908483504,
+      0.44502364872038225,
+      0.48451221883886136,
+      0.00914974953227292
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": -1,
+      "train60_argmax": 2,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 6,
+    "true_label": 2,
+    "probabilities": [
+      0.008327632943387616,
+      5.035340811015135e-05,
+      0.991335457828562,
+      0.00028655581994016955
+    ],
+    "calibrated_probabilities": [
+      0.2762015658135775,
+      0.03442293474533341,
+      0.6374367627875606,
+      0.051938736653528425
+    ],
+    "temperature_probabilities": [
+      0.1253111749777473,
+      0.01672442167317814,
+      0.8247688228769922,
+      0.03319558047208219
+    ],
+    "train60_probabilities": [
+      0.22523861362044195,
+      0.00040731718233585657,
+      0.7742877193317764,
+      6.634986544567339e-05
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 2,
+      "train60_fixed": 2
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 7,
+    "true_label": 3,
+    "probabilities": [
+      0.12994327484146923,
+      0.011604848561551973,
+      0.7545412584203569,
+      0.10391061817662187
+    ],
+    "calibrated_probabilities": [
+      0.36361188774541287,
+      0.14327778591362256,
+      0.2307047057250241,
+      0.26240562061594047
+    ],
+    "temperature_probabilities": [
+      0.23244258187142466,
+      0.08968159796106426,
+      0.46504401978395793,
+      0.21283180038355326
+    ],
+    "train60_probabilities": [
+      0.6325334260454963,
+      0.011607856705216147,
+      0.1377610111132193,
+      0.21809770613606824
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": -1,
+      "bias_argmax": 0,
+      "bias_personal": -1,
+      "train60_argmax": 0,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 8,
+    "true_label": 3,
+    "probabilities": [
+      0.0002469191896533787,
+      0.0009098283310935516,
+      0.6984529114114583,
+      0.3003903410677947
+    ],
+    "calibrated_probabilities": [
+      0.035182758347960336,
+      0.06800150555374501,
+      0.3145882058813436,
+      0.582227530216951
+    ],
+    "temperature_probabilities": [
+      0.023765530629804906,
+      0.039742209605172565,
+      0.5454194678727438,
+      0.3910727918922788
+    ],
+    "train60_probabilities": [
+      0.008437274337345523,
+      0.008755409732818192,
+      0.13704691879208858,
+      0.8457603971377476
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": 2,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": 3
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 9,
+    "true_label": 2,
+    "probabilities": [
+      0.00522140300457668,
+      0.001457426005365475,
+      0.5669779639774446,
+      0.42634320701261325
+    ],
+    "calibrated_probabilities": [
+      0.11019280631818841,
+      0.07067629035529172,
+      0.24451079484861635,
+      0.5746201084779035
+    ],
+    "temperature_probabilities": [
+      0.07339494185545686,
+      0.04437854079276506,
+      0.46587574668421344,
+      0.4163507706675645
+    ],
+    "train60_probabilities": [
+      0.019949801585034687,
+      0.01703147898876984,
+      0.2503249796370248,
+      0.7126937397891706
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 3,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 10,
+    "true_label": 3,
+    "probabilities": [
+      0.0018597057914070262,
+      0.07297415334624294,
+      0.6994034459626547,
+      0.22576269489969536
+    ],
+    "calibrated_probabilities": [
+      0.061479839095769644,
+      0.3266700677305546,
+      0.23201722352651544,
+      0.3798328696471603
+    ],
+    "temperature_probabilities": [
+      0.044962367494775723,
+      0.1910617297845836,
+      0.4657494112289257,
+      0.29822649149171504
+    ],
+    "train60_probabilities": [
+      0.03384101779028821,
+      0.3485287153161984,
+      0.297077851338197,
+      0.32055241555531633
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": -1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 11,
+    "true_label": 2,
+    "probabilities": [
+      0.0012399739229821056,
+      0.24711256082678426,
+      0.7513011664081899,
+      0.0003462988420436737
+    ],
+    "calibrated_probabilities": [
+      0.059768019631631225,
+      0.6361546349176505,
+      0.2765674339615573,
+      0.027509911489160946
+    ],
+    "temperature_probabilities": [
+      0.04510490013728006,
+      0.3637411872773595,
+      0.5638751345191612,
+      0.02727877806619928
+    ],
+    "train60_probabilities": [
+      0.0022751716800562716,
+      0.6901991505006413,
+      0.30709353468882267,
+      0.00043214313047969005
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 1,
+      "bias_personal": 1,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 12,
+    "true_label": 3,
+    "probabilities": [
+      0.04174802645969191,
+      0.008573571051169042,
+      0.4038886932526296,
+      0.5457897092365094
+    ],
+    "calibrated_probabilities": [
+      0.2112082504878737,
+      0.11881078000267122,
+      0.16668878922632405,
+      0.5032921802831309
+    ],
+    "temperature_probabilities": [
+      0.14842195636194155,
+      0.07951738432943317,
+      0.3631451002093176,
+      0.40891555909930766
+    ],
+    "train60_probabilities": [
+      0.9099488953671852,
+      0.013989127315048174,
+      0.005851359842028492,
+      0.07021061747573815
+    ],
+    "actions": {
+      "raw_argmax": 3,
+      "raw_fixed065": -1,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 0,
+      "train60_fixed": 0
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 13,
+    "true_label": 2,
+    "probabilities": [
+      0.0013083709277230504,
+      0.004275990733536166,
+      0.989539460788054,
+      0.004876177550686766
+    ],
+    "calibrated_probabilities": [
+      0.10732922988268258,
+      0.19707612192250465,
+      0.5460338301289809,
+      0.14956081806583196
+    ],
+    "temperature_probabilities": [
+      0.05580887848497584,
+      0.08901596574896524,
+      0.7614282458617158,
+      0.09374690990434326
+    ],
+    "train60_probabilities": [
+      0.0914558359634311,
+      0.7255092471919252,
+      0.16919104465852897,
+      0.013843872186114605
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": 2,
+      "raw_personal": 2,
+      "temperature_personal": 2,
+      "bias_argmax": 2,
+      "bias_personal": 2,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  },
+  {
+    "subject": 13,
+    "run": 14,
+    "index": 14,
+    "true_label": 3,
+    "probabilities": [
+      0.019534895519459687,
+      0.004313182972538124,
+      0.658400196135865,
+      0.3177517253721372
+    ],
+    "calibrated_probabilities": [
+      0.18043765096744907,
+      0.10469404215302229,
+      0.2428034845455268,
+      0.4720648223340018
+    ],
+    "temperature_probabilities": [
+      0.11687318338869077,
+      0.06442913087540723,
+      0.4677360549066266,
+      0.3509616308292754
+    ],
+    "train60_probabilities": [
+      0.14289356510723486,
+      0.397964871498784,
+      0.11275165776286346,
+      0.3463899056311177
+    ],
+    "actions": {
+      "raw_argmax": 2,
+      "raw_fixed065": 2,
+      "raw_fixed_tuned": -1,
+      "raw_personal": -1,
+      "temperature_personal": -1,
+      "bias_argmax": 3,
+      "bias_personal": 3,
+      "train60_argmax": 1,
+      "train60_fixed": -1
+    }
+  }
+]

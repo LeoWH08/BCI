@@ -1,0 +1,187 @@
+pybullet build time: Jan 29 2025 23:16:28
+Physics 1 / 120
+Physics 11 / 120
+Physics 21 / 120
+Physics 31 / 120
+Physics 41 / 120
+Physics 51 / 120
+Physics 61 / 120
+Physics 71 / 120
+Physics 81 / 120
+Physics 91 / 120
+Physics 101 / 120
+Physics 111 / 120
+{
+  "argmax": {
+    "n": 120,
+    "correct_tasks": 47,
+    "correct_target_picks": 30,
+    "intended_picks": 90,
+    "executed_picks": 94,
+    "physical_pick_successes": 94
+  },
+  "fixed_065": {
+    "n": 120,
+    "correct_tasks": 28,
+    "correct_target_picks": 18,
+    "intended_picks": 90,
+    "executed_picks": 63,
+    "physical_pick_successes": 63
+  },
+  "legacy_065": {
+    "n": 120,
+    "correct_tasks": 39,
+    "correct_target_picks": 26,
+    "intended_picks": 90,
+    "executed_picks": 79,
+    "physical_pick_successes": 79
+  },
+  "fixed_tuned": {
+    "n": 120,
+    "correct_tasks": 28,
+    "correct_target_picks": 18,
+    "intended_picks": 90,
+    "executed_picks": 63,
+    "physical_pick_successes": 63
+  },
+  "legacy_tuned": {
+    "n": 120,
+    "correct_tasks": 36,
+    "correct_target_picks": 25,
+    "intended_picks": 90,
+    "executed_picks": 73,
+    "physical_pick_successes": 73
+  },
+  "temporal_tuned": {
+    "n": 120,
+    "correct_tasks": 29,
+    "correct_target_picks": 17,
+    "intended_picks": 90,
+    "executed_picks": 68,
+    "physical_pick_successes": 68
+  }
+}
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=

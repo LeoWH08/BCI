@@ -1,0 +1,40 @@
+{
+  "transitions": {
+    "fixed_tuned": {
+      "correct": {
+        "correct": 24,
+        "wrong": 0,
+        "abstain": 4
+      },
+      "wrong": {
+        "correct": 0,
+        "wrong": 46,
+        "abstain": 3
+      },
+      "abstain": {
+        "correct": 5,
+        "wrong": 9,
+        "abstain": 29
+      }
+    },
+    "legacy_tuned": {
+      "correct": {
+        "correct": 28,
+        "wrong": 1,
+        "abstain": 7
+      },
+      "wrong": {
+        "correct": 0,
+        "wrong": 50,
+        "abstain": 5
+      },
+      "abstain": {
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 24
+      }
+    }
+  },
+  "interpretation": "Stable predictions need not be correct; diagnostics are post-hoc and not an independent new method."
+}
+Stable four-window leaders: 66 correct 22

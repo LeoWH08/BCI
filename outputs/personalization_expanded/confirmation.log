@@ -1,0 +1,149 @@
+Prepared 14 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 15 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 16 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 17 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 18 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 19 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 20 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 21 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 22 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 23 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 24 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 25 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 26 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 27 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 28 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 29 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 30 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 31 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 32 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 33 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 34 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 35 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 36 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 37 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 38 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 39 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 40 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 41 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 42 {'train': 30, 'calibration': 30, 'test': 30}
+Prepared 43 {'train': 30, 'calibration': 30, 'test': 30}
+{
+  "raw_argmax": {
+    "n": 900,
+    "accepted": 900,
+    "correct": 329,
+    "wrong": 571,
+    "coverage": 1.0,
+    "correct_per_trial": 0.3655555555555556,
+    "wrong_per_trial": 0.6344444444444445,
+    "selective_error": 0.6344444444444445,
+    "intended_pick_trials": 678,
+    "correct_picks": 195,
+    "correct_pick_per_intended": 0.28761061946902655
+  },
+  "raw_fixed065": {
+    "n": 900,
+    "accepted": 543,
+    "correct": 224,
+    "wrong": 319,
+    "coverage": 0.6033333333333334,
+    "correct_per_trial": 0.24888888888888888,
+    "wrong_per_trial": 0.35444444444444445,
+    "selective_error": 0.5874769797421732,
+    "intended_pick_trials": 678,
+    "correct_picks": 121,
+    "correct_pick_per_intended": 0.17846607669616518
+  },
+  "raw_fixed_tuned": {
+    "n": 900,
+    "accepted": 222,
+    "correct": 107,
+    "wrong": 115,
+    "coverage": 0.24666666666666667,
+    "correct_per_trial": 0.11888888888888889,
+    "wrong_per_trial": 0.12777777777777777,
+    "selective_error": 0.5180180180180181,
+    "intended_pick_trials": 678,
+    "correct_picks": 46,
+    "correct_pick_per_intended": 0.06784660766961652
+  },
+  "raw_personal": {
+    "n": 900,
+    "accepted": 524,
+    "correct": 215,
+    "wrong": 309,
+    "coverage": 0.5822222222222222,
+    "correct_per_trial": 0.2388888888888889,
+    "wrong_per_trial": 0.3433333333333333,
+    "selective_error": 0.5896946564885496,
+    "intended_pick_trials": 678,
+    "correct_picks": 115,
+    "correct_pick_per_intended": 0.1696165191740413
+  },
+  "temperature_personal": {
+    "n": 900,
+    "accepted": 494,
+    "correct": 213,
+    "wrong": 281,
+    "coverage": 0.5488888888888889,
+    "correct_per_trial": 0.23666666666666666,
+    "wrong_per_trial": 0.31222222222222223,
+    "selective_error": 0.5688259109311741,
+    "intended_pick_trials": 678,
+    "correct_picks": 112,
+    "correct_pick_per_intended": 0.16519174041297935
+  },
+  "bias_argmax": {
+    "n": 900,
+    "accepted": 900,
+    "correct": 328,
+    "wrong": 572,
+    "coverage": 1.0,
+    "correct_per_trial": 0.36444444444444446,
+    "wrong_per_trial": 0.6355555555555555,
+    "selective_error": 0.6355555555555555,
+    "intended_pick_trials": 678,
+    "correct_picks": 204,
+    "correct_pick_per_intended": 0.3008849557522124
+  },
+  "bias_personal": {
+    "n": 900,
+    "accepted": 393,
+    "correct": 176,
+    "wrong": 217,
+    "coverage": 0.43666666666666665,
+    "correct_per_trial": 0.19555555555555557,
+    "wrong_per_trial": 0.2411111111111111,
+    "selective_error": 0.5521628498727735,
+    "intended_pick_trials": 678,
+    "correct_picks": 99,
+    "correct_pick_per_intended": 0.14601769911504425
+  },
+  "train60_argmax": {
+    "n": 900,
+    "accepted": 900,
+    "correct": 354,
+    "wrong": 546,
+    "coverage": 1.0,
+    "correct_per_trial": 0.3933333333333333,
+    "wrong_per_trial": 0.6066666666666667,
+    "selective_error": 0.6066666666666667,
+    "intended_pick_trials": 678,
+    "correct_picks": 226,
+    "correct_pick_per_intended": 0.3333333333333333
+  },
+  "train60_fixed": {
+    "n": 900,
+    "accepted": 351,
+    "correct": 166,
+    "wrong": 185,
+    "coverage": 0.39,
+    "correct_per_trial": 0.18444444444444444,
+    "wrong_per_trial": 0.20555555555555555,
+    "selective_error": 0.5270655270655271,
+    "intended_pick_trials": 678,
+    "correct_picks": 85,
+    "correct_pick_per_intended": 0.12536873156342182
+  }
+}

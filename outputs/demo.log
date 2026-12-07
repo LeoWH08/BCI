@@ -1,0 +1,26 @@
+pybullet build time: Jan 29 2025 23:16:28
+1/6 truth=right_hand command=None intent_success=False
+2/6 truth=left_hand command=red intent_success=True
+3/6 truth=right_hand command=red intent_success=False
+4/6 truth=left_hand command=None intent_success=False
+5/6 truth=left_hand command=None intent_success=False
+6/6 truth=right_hand command=blue intent_success=True
+{
+  "subject": 1,
+  "threshold": 0.65,
+  "seed": 42,
+  "n_trials": 6,
+  "accepted": 3,
+  "accepted_pick_place": 3,
+  "physical_pick_place_successes": 3,
+  "physical_pick_place_success_rate": 1.0,
+  "intent_task_successes": 2,
+  "intent_task_success_rate": 0.3333333333333333,
+  "intended_pick_place_trials": 6,
+  "correct_pick_place_successes": 2,
+  "correct_pick_place_per_intended_trial": 0.3333333333333333,
+  "note": "Fresh randomized scene per trial. Rejections count as unsuccessful. Home is reported separately from physical pick/place."
+}
+argv[0]=
+argv[0]=
+argv[0]=

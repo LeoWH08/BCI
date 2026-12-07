@@ -1,0 +1,15 @@
+{
+  "audit": "post-run data and result consistency; not a preregistration timestamp",
+  "verified_edfs": 30,
+  "physical_trials": 120,
+  "source_sha256": {
+    "src/eegcontrol/__init__.py": "b830e3bb9f4e3b231a43cf5f5f032a712f58e65221c8f61f09b6cbd54c791a72",
+    "src/eegcontrol/cli.py": "a2b7ce4eec7b4ef223361acc3465b64da645eabb1e4f9a2fcd6667e151b04204",
+    "src/eegcontrol/decoders.py": "cd1768f30b6bf21758b4aa278c2ab205f6e9d1bce2f2e5d1a9041a73ab9f8088",
+    "src/eegcontrol/eeg.py": "950b0c7e893ec3aa5faa7de5c66eae98d52f9baf75595cbe412a71a89415e413",
+    "src/eegcontrol/perception.py": "eb8dd87718c7ff83035188d3aeee9de10d6c0c35f436ca816ecf34a44b34f11a",
+    "src/eegcontrol/research.py": "de6cd9c08a1d83d4953daadef97cbced5acc37ffc51b70dd884fffa6d171136a",
+    "src/eegcontrol/robot.py": "7aae86c0d68e9018f579284aef3e44e876e8061580e32ef8b8186d0c14fc1ef3",
+    "src/eegcontrol/uncertainty.py": "948339d93b817f49555eb3e93b6c33a10985262493bd819612919c130aa2972a"
+  }
+}

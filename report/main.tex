@@ -1,0 +1,256 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{float}
+\hypersetup{pdftitle={EEG-Guided Robotic Manipulation: Calibration and Cross-Day Model Updating},pdfauthor={Wenhan Liu, Bingshuo Qian, Yixiang Shen, Jay Wang}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\graphicspath{{figures/}{../outputs/}}
+\title{\textbf{EEG-Guided Robotic Manipulation}\\\large An Engineering Study of Intent Decoding,\\Personal Calibration, and Cross-Day Model Updating}
+\author{Wenhan Liu \quad Bingshuo Qian \quad Yixiang Shen \quad Jay Wang\\\small ML for Brain--Computer Interfaces: Semester Project}
+\date{December 7, 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We implement a complete recorded-EEG-to-robot pipeline in which motor-imagery signals select an object or a return-home action, while an autonomous controller performs grasping and placement. The principal bottleneck is interpreting the intended command, rather than executing a specified grasp. We investigate decoder representations, confidence rejection, causal temporal accumulation, personal output calibration, and retraining with current-session data. Small-cohort gains motivate larger independent evaluations instead of being treated as final evidence. Our main experiment uses the complete 54-user OpenBMI motor-imagery cohort: 36 users for development and 18 for independent confirmation, with 1,800 held-out second-day trials. Each user has a separate decoder and 300 non-test trials available for training or adaptation. Unconditional classification accuracy is 63.50\% for a first-day model, 65.94\% after personal temperature/bias calibration, 68.39\% for a training/calibration combination, and 70.39\% after retraining on all 300 available trials. Confidence gating changes the balance between correct actions, erroneous actions, and abstentions; it does not automatically improve task completion. Physical pick-and-place is demonstrated and evaluated in a rigid-body simulator on earlier cohorts, while the large OpenBMI evaluation measures EEG decisions rather than claiming unexecuted robot trials. The project contributes a reproducible system and a controlled comparison of how to use user-specific data for more dependable manipulation commands.
+\end{abstract}
+
+\section{Problem, objective, and research questions}
+Non-invasive BCIs can provide a high-level command channel for assistive robots. Directly controlling every joint would require a sustained, precise control signal. Our engineering objective is more constrained: infer which object the user intends to manipulate and let a robotic controller complete the selected pick-and-place task. This follows the shared-control principle of dividing responsibility between human intent and robot execution~\cite{cao2021}.
+
+The initial prototype exposed an important distinction: a robot can successfully move a cube while still violating the user's intent by moving the wrong cube. We therefore evaluate both intent correctness and physical manipulation, and ask:
+\begin{enumerate}
+\item Can recorded motor-imagery EEG drive a complete target-selection and pick-and-place pipeline?
+\item Can waiting for stable evidence or rejecting uncertain commands reduce errors without excessively reducing successful tasks?
+\item When the user's EEG differs across recordings or days, is additional labeled data better used for output calibration, decoder retraining, or a combination?
+\end{enumerate}
+
+Our contribution is a tested engineering integration and an empirical investigation. Temperature scaling, bias adaptation, covariance features, and rejection are established ideas; we do not claim a new calibration theory or a solved clinical BCI. The final comparison is intentionally centered on a practical resource-allocation question: what should the system do with the same amount of labeled user data?
+
+\section{System implementation}
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{workflow.pdf}
+\caption{Implemented shared-autonomy architecture. Recorded EEG is replayed causally; a decoded high-level command selects a target, and the controller performs the manipulation. True labels are used only by the evaluator.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Signals, decoder, and command interface}
+The input is a cued motor-imagery trial from a public EEG recording. The PhysioNet prototype uses four intents: left hand, right hand, both hands, and both feet, mapped respectively to red, blue, green, and home. The binary OpenBMI benchmark maps right-hand imagery to red and left-hand imagery to blue. These mappings are arbitrary application choices, not semantic claims about the neural meaning of a color.
+
+Filtering is causal, so a prediction does not depend on samples beyond its decision time. Four overlapping two-second windows end at 2.5, 3.0, 3.5, and 4.0 seconds. Their probabilities are averaged for the fixed-deadline policies. Overlapping windows remain within their parent trial throughout train/calibration/test splitting; they are never treated as independent test observations.
+
+The initial models are channel log-power plus LDA and CSP plus shrinkage LDA. The principal later decoder uses OAS covariance estimation, trace normalization, a matrix logarithm, scaled upper-triangular covariance features, standardization, and logistic regression. Learned transformations are fitted only on the corresponding training split. This is a log-Euclidean covariance representation, not a claim to implement affine-invariant domain adaptation. A filter-bank CSP baseline is also evaluated. All experiments run on CPU.
+
+The PhysioNet implementation selects 15 sensorimotor channels. OpenBMI lacks FCz among those channels, so the external pipeline uses the remaining 14 shared channels. Its continuous signal is causally band-pass filtered and thinned from 1,000 to 200 Hz before window extraction. The class mapping and event indexing are checked against file metadata and the public MOABB loading implementation. The same processing is used across all methods in a comparison.
+
+\subsection{Visual localization and physical execution}
+The manipulation environment contains a Franka Panda arm, three colored cubes, and a marked destination region. The controller executes approach, descend, close, lift, transfer, lower, release, and retreat stages using inverse kinematics and position control. Objects are lifted through finger contact and friction; they are not attached by fixed constraints or teleported during an action.
+
+The initial baseline uses simulator object poses. The improved perception interface localizes a selected colored target from RGB and depth through pixel selection and depth back-projection. It does not use simulator body poses or segmentation identities for grasp localization. Simulator state remains available to the independent evaluator for measuring the physical outcome. A missing or ambiguous target causes rejection rather than substitution of another target.
+
+Physical success requires lifting, releasing within the destination tolerance, settling, and separation from the gripper. Intent success additionally requires that the issued command match the recorded trial's label. A rejected command is an uncompleted task. Home actions are counted separately from object pick-and-place.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.56\linewidth]{research/demo/first_accepted_pick.png}\hfill
+\includegraphics[width=.40\linewidth]{research/demo/camera_detection.png}
+\caption{Representative implementation artifacts: EEG-selected simulated manipulation (left) and RGB-D target localization (right). The video EEG panel summarizes replay completed before robot execution; it is not concurrent live EEG acquisition.}
+\label{fig:robot}
+\end{figure}
+
+\section{Related research and motivation for the methods}
+Individual and session variability motivate adaptation in motor-imagery BCIs. Vidaurre et al. demonstrate coadaptive calibration that evolves toward a user-specific classifier and subsequently tracks drift~\cite{vidaurre2011}. This supports studying user-specific updating, but their online coadaptation should not be conflated with our recorded-data output correction.
+
+Rejection has an explicit cost. Ganeshkumar et al. reduce false motor-imagery predictions through a reject option while documenting a reduction in decoded trials~\cite{ganesh2017}. Accordingly, we always report abstention together with correct and wrong commands. Fewer erroneous actions alone cannot establish a more useful interface.
+
+Probability calibration is also distinct from classification. Guo et al. establish temperature scaling as a simple post-hoc correction~\cite{guo2017}. In motor-imagery BCI specifically, Suurmeijer et al. compare uncertainty estimates across classical and deep models and apply temperature scaling to a Riemannian classifier~\cite{suurmeijer2025}. Their observations also show that miscalibration can involve underconfidence, rather than universal overconfidence. We therefore assess probability quality and task decisions separately. Our added class bias can change class ordering, whereas a positive scalar temperature alone cannot.
+
+\section{Experimental development and data separation}
+Table~\ref{tab:stages} summarizes the evidence accumulated during development. Each row is a separate experiment; its percentage is not directly comparable with another row that changes users, class count, or training budget. Once a confirmation cohort has been observed, it may inform subsequent development but cannot remain an unseen confirmation set for the revised method.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{p{.20\linewidth}p{.22\linewidth}p{.49\linewidth}}\toprule
+Stage & Confirmation data & Purpose and outcome \\\midrule
+Initial integration & PhysioNet S001; 30 trials & Recorded EEG drives physical pick-and-place; decoder errors dominate. \\
+Decoder / rejection & S002--S005; 120 trials & LogCov beats CSP in this small cohort; strict rejection suppresses useful actions. \\
+Temporal accumulation & S006--S009; 120 trials & Decisions become faster, but reliability does not improve. \\
+Personal calibration & S010--S013; 120 trials & Positive small-cohort result motivates larger evaluation. \\
+Frozen extension & S014--S043; 900 trials & Joint calibration reduces errors but also correct decisions; small-cohort benefit does not replicate as dominance. \\
+External pilot & OpenBMI 01--06 development; 07--18 confirmation & Binary cross-day evaluation with a 60/30 training/calibration budget. \\
+Main full-data study & OpenBMI 01--36 development; 37--54 confirmation & Complete 54-user cohort; 200 first-day training + 100 second-day adaptation + 100 target-test trials per user. \\\bottomrule
+\end{tabular}
+\caption{Project stages and their roles. PhysioNet tests are across runs, not demonstrated cross-day sessions. The OpenBMI pilot is development history, not additional independent evidence for the full-data study.}
+\label{tab:stages}
+\end{table}
+
+\subsection{PhysioNet: early system and failure analysis}
+PhysioNet EEGMMIDB provides recordings from 109 volunteers, including executed movement and motor imagery~\cite{physionet}. We select imagery runs only. Left/right-hand imagery and both-hands/both-feet imagery occur in different run types, so the four-class setup has a potential run-condition confound. This motivates a separate, uniform binary paradigm for cross-day verification.
+
+On S001, CSP--LDA reaches 50.0\% four-class accuracy. The streaming gate accepts 14 of 30 trials, yielding 11 correct intent tasks, including home. Eight accepted pick actions all succeed physically, but only five move the intended target. This establishes integration, not a 100\% brain-control success rate.
+
+On S002--S005, the fixed split uses R04/06 for training, R08/10 for calibration, and R12/14 for testing. LogCov achieves 37.5\% versus 25.0\% for CSP and 24.2\% for filter-bank CSP. These are paired comparisons within that cohort; the 37.5\% is not a decline from S001's 50\% because subjects and training budgets differ.
+
+Using LogCov, always executing produces 45 correct and 75 wrong commands. A 0.65 threshold produces 28 correct, 35 wrong, and 57 abstentions. Split-conformal singleton execution at $\alpha=0.2$ produces only 7 correct, 5 wrong, and 108 abstentions. We retain this negative result: a large reduction in errors is accompanied by a major reduction in useful actions. Conformal set coverage is not a bound on error conditional on executing a singleton, especially under distribution shift.
+
+\subsection{Temporal hypothesis and its failure}
+We hypothesize that accumulating evidence can rescue commands that a fixed-deadline gate rejects. The implementation averages only already-observed probability vectors, requires two stable aggregate leaders, and checks agreement with the current window. It never multiplies overlapping-window probabilities as independent observations. The method is a causal smoothing heuristic, not a sequential probability-ratio test.
+
+Parameters are chosen on S002--S005 and frozen before S006--S009. On the 120 new trials, the fixed gate gives 28 correct and 49 wrong commands; temporal accumulation gives 29 correct and 55 wrong. Mean decision-or-timeout decreases from 4.00 to 3.31 seconds, but intent reliability does not improve. A fairly tuned consecutive-window baseline gives 36 correct and 55 wrong, outperforming the new accumulation rule on correct decisions.
+
+Post-hoc diagnosis identifies 66 trials whose raw winning class remains unchanged across all four windows; 44 of those trials are still wrong. Temporal consistency therefore does not reliably identify correctness in this setting. This observation motivates correcting user-specific scores or updating the underlying decoder.
+
+\subsection{Personal-calibration pilot and larger extension}
+On S010--S013, personal temperature/bias calibration plus a user threshold gives 35 correct and 38 wrong commands, compared with 27 correct and 41 wrong for a personal threshold alone. Actual RGB-D physics yields 19 correct target picks out of 90 intended picks, versus 10/90 for the baseline. These positive small-cohort results are not treated as sufficient evidence.
+
+With exactly the same rules extended to S014--S043, the main joint-calibration policy gives 176 correct, 217 wrong, and 507 abstentions; the threshold-only baseline gives 215 correct, 309 wrong, and 376 abstentions. Thus errors decrease, but so do useful actions. NLL and Brier score improve while unconditional accuracy remains approximately 36.5\%. This distinguishes improved probability quality from improved discrimination or task completion, and exposes the limitations of the low-data setting.
+
+\section{Main study: complete OpenBMI cohort}
+\subsection{Data and two levels of separation}
+OpenBMI contains 54 participants measured on two different days~\cite{lee2019}. We obtain the motor-imagery files for all 54, verify all 108 file-derived caches, and retain all valid trials without selecting users by performance. Each day contains separate train and test structures of 100 trials each, balanced between left and right imagery.
+
+There are two distinct split levels:
+\begin{itemize}
+\item \textbf{User-level development/confirmation:} users 01--36 select global hyperparameters; users 37--54 provide independent confirmation. Previously observed pilot users 01--18 are entirely inside development.
+\item \textbf{Within-user train/adaptation/test:} all 200 first-day trials train that user's decoder; all 100 second-day train trials are available for adaptation; the 100 second-day test trials remain held out.
+\end{itemize}
+Confirmation users still have their own training data. This is user-specific supervised decoding, not zero-shot transfer from the development users. The development/confirmation user ratio is not the fraction of each decoder's samples used for training.
+
+The first-day file field named \texttt{test} is explicitly repurposed as source-day training data. It is not our target evaluation set. Only the second-day \texttt{test} field is the held-out target. All 400 trials per participant thus have a declared role, with 300 labeled non-target-test trials available for training or adaptation. The final confirmation contains $18\times100=1{,}800$ target trials; all 54 users participate in the study, but only those 18 contribute to the final confirmation statistics.
+
+\subsection{Methods and matched data budgets}
+All methods share the covariance/logistic decoder and the four-second decision deadline. We compare:
+\begin{enumerate}
+\item \textbf{Day 1 model:} train on all 200 first-day trials.
+\item \textbf{Personal output calibration:} retain the Day 1 model; use all 100 second-day adaptation trials for temperature, optional class bias, and a personal gate.
+\item \textbf{Retrain all:} fit a new decoder on the union of 200 first-day and 100 second-day adaptation trials.
+\item \textbf{Update + calibration:} train on the 200 first-day trials plus the first 25 adaptation trials per class (50 total); calibrate using the remaining 50 adaptation trials. Training and calibration are disjoint, with the same total 300 labels.
+\item \textbf{Recent-day baseline:} train only on the 100 second-day adaptation trials, to expose the role of recency.
+\end{enumerate}
+Retraining always recomputes the feature standardization and logistic weights. It is not the evaluation of an old small-cohort model on new users. Neither test EEG nor test labels enter fitting, threshold selection, or adaptation.
+
+\subsection{Calibration and threshold estimation}
+For class probabilities $p_k$, the calibrated prediction is
+\begin{equation}
+q_k=\frac{\exp(\log(\max(p_k,\epsilon))/T+b_k)}{\sum_j\exp(\log(\max(p_j,\epsilon))/T+b_j)},\qquad T>0,\quad \sum_k b_k=0.
+\end{equation}
+Temperature scaling fixes $b_k=0$ and preserves the predicted class. The binary bias implementation uses symmetric offsets. Parameters minimize calibration negative log-likelihood plus a penalty on $\log T$ and the bias; bounded optimization prevents extreme small-sample fits.
+
+Five-fold stratified cross-fitting occurs at trial level within the adaptation data. Each calibration trial receives a transformed score from a calibrator fitted without its label; these out-of-fold scores select the personal threshold. The final calibrator is then fitted on all its designated calibration trials. This reduces in-sample fitting bias but does not guarantee performance on another run.
+
+The gate issues $\arg\max_k q_k$ if $\max_k q_k\ge\tau$ and otherwise abstains. A threshold grid selects the largest number of correct calibration decisions subject to an empirical wrong/all ratio at most 30\%; ties prefer fewer wrong decisions and then a higher threshold. Complete abstention is an available fallback. The 30\% criterion is a selection rule, not a test-time safety guarantee.
+
+Regularization candidates are 0.01, 0.1, and 1.0. Only development users choose them; the frozen full-data choices are 1.0 for temperature, 0.1 for temperature/bias, and 1.0 for the update/calibration arm. Development also chooses global thresholds: 0.60 for the Day 1 decoder, 0.50 for retraining, and 0.525 for the recent-day model. A binary threshold of 0.50 accepts every prediction, which is why the retraining policy has zero abstentions.
+
+\subsection{Metrics and uncertainty}
+For $N$ held-out trials, every decision belongs to exactly one category: correct command $C$, wrong command $W$, or abstention $A$, with $C+W+A=N$. We report $C/N$, $W/N$, coverage $(C+W)/N$, and accepted-action error $W/(C+W)$. Without rejection, $C/N$ is ordinary classification accuracy. With rejection, $C/N$ is correct-command yield, not conditional accuracy.
+
+Probability quality is evaluated separately using NLL and multiclass Brier score in the earlier calibration studies. Physical manipulation success and correct-target physical success are separately defined whenever robot execution has actually been measured. No simulation success is imputed to the 1,800 OpenBMI trials merely because a command was correct.
+
+Uncertainty intervals resample paired users, not overlapping windows. The report's accuracy differences use 20,000 paired user bootstrap draws; the experiment's gate comparisons use 10,000. These are descriptive intervals for a small cohort, not family-wise corrected confirmatory significance tests. Descriptive risk--coverage curves do not select a new deployed threshold from test results.
+
+\section{Results}
+\subsection{Unconditional cross-day decoding}
+\begin{table}[htbp]\centering\small
+\input{accuracy_table.tex}
+\caption{Main confirmation: 18 users held out from method development, 1,800 held-out target-day trials. All methods in this table always issue their highest-scoring class; accuracy differences are therefore not caused by abstention.}
+\label{tab:accuracy}
+\end{table}
+
+The strongest unconditional result is retraining on all 300 available non-test trials: 70.39\%, versus 63.50\% for the Day 1 model, an increase of 6.89 percentage points. Personal calibration reaches 65.94\% (+2.44 pp), and splitting the additional labels between updating and calibration reaches 68.39\% (+4.89 pp). Retraining improves accuracy for 14 of the 18 confirmation users; calibration improves 9 and the combination improves 13. Table~\ref{tab:subjects} reports all users, including regressions.
+
+Descriptive paired-user bootstrap intervals for the accuracy gain are $[-0.50,+6.28]$ pp for calibration, $[+1.94,+8.50]$ pp for the combination, and $[+3.00,+11.33]$ pp for retraining. These intervals are not adjusted for multiple comparisons; calibration alone does not show a clear nonzero gain in this cohort.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{final_accuracy.pdf}
+\caption{Main classification result and paired user changes. Every user has a separately fitted decoder. All 18 confirmation users are included.}
+\label{fig:accuracy}
+\end{figure}
+
+The comparison supports updating the decoder with labeled target-day data as the most effective of the tested uses of the full budget. It does not establish that temporal drift is the sole cause: retraining changes both sample count and recency. We have not independently varied those factors enough to attribute the gain entirely to either one.
+
+\subsection{Execution decisions with rejection}
+\begin{table}[htbp]\centering\small
+\input{decision_table.tex}
+\caption{Frozen decision policies on the same 1,800 trials. Thresholds are selected before confirmation. Correct-command yield includes abstentions in the denominator.}
+\label{tab:decisions}
+\end{table}
+
+Relative to the personal-threshold baseline, output calibration produces 51 more correct and 27 fewer wrong commands. However, user-level bootstrap intervals for the changes in correct/all and wrong/all both include zero: approximately $[-0.94,+7.50]$ and $[-3.94,+1.17]$ percentage points, respectively. This is a modest aggregate positive observation, not established uniform benefit.
+
+The update/calibration gate produces 1,080 correct, 449 wrong, and 271 abstained decisions. Retraining with its frozen global threshold produces 1,267 correct and 533 wrong decisions with no abstention. Thus it maximizes correct commands among these frozen policies but executes more erroneous commands than the gated combination. There is no universal winner without specifying the application cost of wrong actions versus unfinished tasks.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.94\linewidth]{final_decisions.pdf}
+\caption{All outcomes are retained. Rejection can reduce erroneous commands by also reducing useful execution. This view prevents conditional accepted accuracy from hiding abstentions.}
+\end{figure}
+
+\subsection{Measured robot performance}
+Earlier RGB-D evaluations execute all 120 PhysioNet confirmation trials in their chronological cohort. For the unfiltered policy, 75 issued object pick-and-place actions all meet physical criteria, while only 27 of 90 intended-pick trials manipulate the correct target. Independent randomized-position checks obtain 30/30 physical successes with clean RGB-D and 30/30 with added depth noise. Missing selected targets are rejected in 3/3 tests. These results validate the simple manipulation interface and show why correct object selection is the main bottleneck.
+
+On the later four-user personalization cohort, the personal gate achieves 10/90 correct-target physical tasks; joint output calibration achieves 19/90. The subsequent 30-user extension and OpenBMI studies primarily evaluate decisions, and we do not extend that small physical success rate to unexecuted trials. The simulator contains known-size colored cubes on an unobstructed surface, not arbitrary objects or an operational assistive environment.
+
+\section{Discussion and limitations}
+\textbf{What changed during the project.} Initial integration suggested confidence gating as a safeguard. Strict rejection and temporal smoothing then exposed the cost of refusing commands and the existence of stable wrong predictions. Personal calibration improved one small cohort, but a larger frozen extension changed that conclusion. The final full-data study shifted the question toward how best to use the same labeled target-day data, and favored full retraining for unconditional accuracy. This sequence is a hypothesis-driven investigation, including unsuccessful hypotheses, rather than a claim that every added module improves the system.
+
+\textbf{User-specific models and evaluation scope.} The final study includes the complete 54-user cohort, but the final independent score comes from 18 confirmation users, not all 54. Each confirmation user supplies first-day training and second-day adaptation data. The system therefore does not solve calibration-free deployment or zero-shot cross-user transfer.
+
+\textbf{Comparability.} PhysioNet is a four-class, across-run engineering benchmark with a run-condition confound; OpenBMI is binary and cross-day. Their accuracy values are not a longitudinal improvement curve. The early 18-user OpenBMI pilot and the full 54-user study also use different user splits and budgets. The directly comparable final gain is 63.50\% to 70.39\% within the same 1,800 trials.
+
+\textbf{Mechanism and calibration limits.} More data and target-day information change together in retraining. Probability correction cannot restore discriminative signal that was never learned. Small calibration sets, within-run cross-fitting, and a change from fold-specific to full-fit calibrators can affect threshold transport. An empirical error budget is not a safety guarantee, and the report does not claim clinical reliability.
+
+\textbf{Replay and embodiment.} EEG is recorded and cued. There is no new acquisition, genuine interactive user feedback, asynchronous idle-intent detector, or EEG cancellation during a moving grasp. Robot execution is in PyBullet using hand-designed stages and inverse kinematics. ROS~2, Gazebo, MoveIt~2, learned action generation, and real-arm validation are not implemented. They must not be inferred from an earlier proposal. The OpenBMI binary intent interface is defined, but this benchmark has not been physically executed end to end for every trial.
+
+\textbf{Next useful experiment.} A subsequent study should compare fixed data budgets and recency separately, and evaluate a chosen operating point in an actual task sequence with error recovery and latency. An automatic calibration fallback should only be added if calibration-only evidence can predict future degradation; it should not be designed around a known test user's failure.
+
+\section{Reproducibility and deliverables}
+The repository contains Python source, fixed experiment protocols, trial-level predictions, aggregate results, tests, example videos, and this report's LaTeX source and PDF. Raw EEG and local model files are not redistributed; downloaders reconstruct them from public sources. Source URLs, official MD5 or SHA256 checks, cache hashes, split specifications, selected parameters, and core-code hashes are recorded in experiment outputs.
+
+The full OpenBMI processing verifies 108 caches derived from 64,847,432,285 source bytes. Files are handled one at a time, and only task-owned downloaded raw files are deleted after checksum verification and cache read-back. The resulting complete cache is approximately 764 MB. Four HTTP range requests accelerate a single-file transfer without retaining a large raw archive. The code includes resume support and requires no GPU.
+
+The current regression suite has 28 passing tests, including causal filtering/replay, rejection, probability validation, class mapping, calibration cross-fitting, test-signal exclusion, and the exact 200/100/100 and 250/50 split budgets. These tests supplement rather than replace the independent cohort evaluations. The original experimental scripts record the hashes used at freezing; publication packaging preserves their source bytes.
+
+In the publication checkout without raw recordings, 26 tests pass and two data-dependent PhysioNet checks are explicitly skipped; all 28 pass in the original data-equipped workspace.
+
+To rebuild the report, run the asset generator \path{report/build_assets.py}, then run \texttt{pdflatex} twice in \texttt{report/}. To reproduce the final experiment after checking available storage, invoke \path{scripts/run_openbmi_full.sh} with Bash. The README distinguishes this substantial download from analysis of the checked-in results. Test with \texttt{python -m pytest -q} in the repository root.
+
+\section{Conclusion}
+We implement EEG-selected robotic pick-and-place and identify intent decoding as the limiting component in the tested scenes. Confidence rejection and temporal consistency cannot by themselves resolve persistent wrong predictions. Personal calibration improves aggregate decisions in some cohorts but is not uniformly effective. In the complete OpenBMI study with a fixed user-specific data budget, retraining with target-day data gives the highest unconditional accuracy, 70.39\%, compared with 63.50\% for the first-day model. The project demonstrates a complete engineering pathway and evidence-based method selection while keeping decoded intent, rejected commands, and actual physical task outcomes distinct.
+
+\begin{thebibliography}{9}
+\bibitem{cao2021} L. Cao, G. Li, Y. Xu, H. Zhang, X. Shu, and D. Zhang. A brain-actuated robotic arm system using non-invasive hybrid brain--computer interface and shared control strategy. \emph{Journal of Neural Engineering}, 18, 2021. \href{https://doi.org/10.1088/1741-2552/abf8cb}{doi:10.1088/1741-2552/abf8cb}.
+\bibitem{physionet} PhysioNet. \emph{EEG Motor Movement/Imagery Dataset}, version 1.0.0. \url{https://physionet.org/content/eegmmidb/1.0.0/}.
+\bibitem{lee2019} M.-H. Lee et al. EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. \emph{GigaScience}, 8(5):giz002, 2019. \href{https://doi.org/10.1093/gigascience/giz002}{doi:10.1093/gigascience/giz002}.
+\bibitem{vidaurre2011} C. Vidaurre, C. Sannelli, K.-R. Müller, and B. Blankertz. Machine-learning-based coadaptive calibration for brain-computer interfaces. \emph{Neural Computation}, 23(3):791--816, 2011. \href{https://doi.org/10.1162/NECO_a_00089}{doi:10.1162/NECO\_a\_00089}.
+\bibitem{ganesh2017} M. Ganeshkumar, K. K. Ang, and R. Q. So. Reject option to reduce false prediction rates for EEG-motor imagery based BCI. \emph{IEEE EMBC}, pp. 2964--2967, 2017. \href{https://doi.org/10.1109/EMBC.2017.8037479}{doi:10.1109/EMBC.2017.8037479}.
+\bibitem{guo2017} C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger. On calibration of modern neural networks. \emph{ICML}, PMLR 70:1321--1330, 2017. \url{https://proceedings.mlr.press/v70/guo17a.html}.
+\bibitem{suurmeijer2025} J. Suurmeijer, I. P. de Jong, M. Valdenegro-Toro, and A. I. Sburlea. Uncertainty quantification for motor imagery BCI---machine learning vs. deep learning. 2025. \url{https://arxiv.org/abs/2507.07511}.
+\end{thebibliography}
+
+\appendix
+\section{All confirmation users: unconditional accuracy}
+\begin{table}[H]\centering\small
+\input{subject_table.tex}
+\caption{All 18 confirmation users, each with 100 held-out trials. Calibration and Joint denote unconditional argmax predictions after calibration; gate outcomes are reported separately in the main text.}
+\label{tab:subjects}
+\end{table}
+
+\section{Evidence map}
+\small
+\begin{tabular}{p{.27\linewidth}p{.65\linewidth}}\toprule
+Evidence & Repository path \\\midrule
+Main frozen protocol & \texttt{outputs/openbmi\_full/frozen\_protocol.json} \\
+Main trial decisions & \texttt{outputs/openbmi\_full/confirmation\_trials.json} \\
+All-user source predictions & \texttt{outputs/openbmi\_full/Sxxx\_inputs.json} \\
+Personal fitted parameters & \texttt{outputs/openbmi\_full/personal\_parameters.json} \\
+Main integrity audit & \texttt{outputs/openbmi\_full/audit.json} \\
+Early RGB-D physics & \texttt{outputs/research/physics\_trials.json} \\
+Personalization physics & \texttt{outputs/personalization/physics\_trials.json} \\
+Temporal replay audit & \texttt{outputs/temporal/causal\_replay\_audit.json} \\
+30-user extension & \texttt{outputs/personalization\_expanded/RESULTS.md} \\
+Report-generated intervals & \texttt{report/paired\_accuracy\_differences.json} \\\bottomrule
+\end{tabular}
+\end{document}

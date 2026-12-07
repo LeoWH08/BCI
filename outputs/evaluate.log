@@ -1,0 +1,61 @@
+pybullet build time: Jan 29 2025 23:16:28
+1/30 truth=right_hand command=None intent_success=False
+2/30 truth=left_hand command=red intent_success=True
+3/30 truth=right_hand command=red intent_success=False
+4/30 truth=left_hand command=None intent_success=False
+5/30 truth=left_hand command=None intent_success=False
+6/30 truth=right_hand command=blue intent_success=True
+7/30 truth=right_hand command=None intent_success=False
+8/30 truth=left_hand command=red intent_success=True
+9/30 truth=left_hand command=red intent_success=True
+10/30 truth=right_hand command=None intent_success=False
+11/30 truth=right_hand command=None intent_success=False
+12/30 truth=left_hand command=red intent_success=True
+13/30 truth=right_hand command=None intent_success=False
+14/30 truth=left_hand command=None intent_success=False
+15/30 truth=right_hand command=None intent_success=False
+16/30 truth=both_feet command=None intent_success=False
+17/30 truth=both_hands command=None intent_success=False
+18/30 truth=both_feet command=home intent_success=True
+19/30 truth=both_hands command=None intent_success=False
+20/30 truth=both_hands command=None intent_success=False
+21/30 truth=both_feet command=home intent_success=True
+22/30 truth=both_hands command=None intent_success=False
+23/30 truth=both_feet command=home intent_success=True
+24/30 truth=both_hands command=red intent_success=False
+25/30 truth=both_feet command=red intent_success=False
+26/30 truth=both_feet command=home intent_success=True
+27/30 truth=both_hands command=None intent_success=False
+28/30 truth=both_feet command=home intent_success=True
+29/30 truth=both_hands command=None intent_success=False
+30/30 truth=both_feet command=home intent_success=True
+{
+  "subject": 1,
+  "threshold": 0.65,
+  "seed": 42,
+  "n_trials": 30,
+  "accepted": 14,
+  "accepted_pick_place": 8,
+  "physical_pick_place_successes": 8,
+  "physical_pick_place_success_rate": 1.0,
+  "intent_task_successes": 11,
+  "intent_task_success_rate": 0.36666666666666664,
+  "intended_pick_place_trials": 22,
+  "correct_pick_place_successes": 5,
+  "correct_pick_place_per_intended_trial": 0.22727272727272727,
+  "note": "Fresh randomized scene per trial. Rejections count as unsuccessful. Home is reported separately from physical pick/place."
+}
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=

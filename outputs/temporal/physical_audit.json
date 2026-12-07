@@ -1,0 +1,5 @@
+{
+  "verified_trials": 120,
+  "verified_policies": 6,
+  "description": "All decisions and intent-success flags match measured robot outcomes; shared outcomes are paired, not independent samples."
+}

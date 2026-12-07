@@ -1,0 +1,130 @@
+{
+  "selection": "First accepted pick in chronological order, no label-based filtering",
+  "subject": 10,
+  "run": 12,
+  "index": 0,
+  "command": "green",
+  "true_label": 0,
+  "intent_success": false,
+  "robot": {
+    "command": "green",
+    "kind": "pick_place",
+    "success": true,
+    "executed": true,
+    "perception": {
+      "source": "rgbd",
+      "estimated_xyz": [
+        0.4634349002257937,
+        0.1797383728828683,
+        0.024831971270352818
+      ],
+      "pixels": 396,
+      "spread": 0.049298994559980436
+    },
+    "action_simulation_s": 12.9,
+    "lifted": true,
+    "lift_z": 0.2779768178408556,
+    "finger_contacts": [
+      1,
+      1
+    ],
+    "final_xyz": [
+      0.3783139460057604,
+      0.37401980911953586,
+      0.02498968101059558
+    ],
+    "target_xyz": [
+      0.38,
+      0.36,
+      0.025
+    ],
+    "final_speed": 8.652800698172987e-15,
+    "remaining_robot_contacts": 0,
+    "simulation_s": 13.525,
+    "trace": [
+      {
+        "stage": "approach",
+        "simulation_s": 0.625,
+        "object_xyz": [
+          0.46148831676928515,
+          0.17915708880069195,
+          0.024989606382492615
+        ]
+      },
+      {
+        "stage": "descend",
+        "simulation_s": 2.075,
+        "object_xyz": [
+          0.46148831076889374,
+          0.17915708573288738,
+          0.024989601810259283
+        ]
+      },
+      {
+        "stage": "close",
+        "simulation_s": 3.325,
+        "object_xyz": [
+          0.46148830948924313,
+          0.17915708541545403,
+          0.024989600776387236
+        ]
+      },
+      {
+        "stage": "lift",
+        "simulation_s": 4.325,
+        "object_xyz": [
+          0.46148709487664036,
+          0.17911614858564948,
+          0.02498939556710861
+        ]
+      },
+      {
+        "stage": "transfer",
+        "simulation_s": 6.075,
+        "object_xyz": [
+          0.46148301168848743,
+          0.178914198692586,
+          0.2779768178408556
+        ]
+      },
+      {
+        "stage": "lower",
+        "simulation_s": 8.325,
+        "object_xyz": [
+          0.37805299575244516,
+          0.3750336259443854,
+          0.2779824231508313
+        ]
+      },
+      {
+        "stage": "release",
+        "simulation_s": 10.075,
+        "object_xyz": [
+          0.3780574477492089,
+          0.37503666932931196,
+          0.03298882472689675
+        ]
+      },
+      {
+        "stage": "retreat",
+        "simulation_s": 10.825,
+        "object_xyz": [
+          0.37835505769699024,
+          0.3738630890321991,
+          0.025188055401080246
+        ]
+      },
+      {
+        "stage": "success",
+        "simulation_s": 13.275,
+        "object_xyz": [
+          0.3783139460057604,
+          0.37401980911953586,
+          0.02498968101059558
+        ]
+      }
+    ]
+  },
+  "video": "outputs/personalization/demo/S010_first_accepted_pick.mp4",
+  "caveat": "EEG is replayed before robot execution; video panel is a static summary, not concurrent live EEG."
+}

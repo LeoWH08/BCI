@@ -1,0 +1,134 @@
+[
+  {
+    "name": "temperature",
+    "regularization": 0.01,
+    "metrics": {
+      "n": 120,
+      "accepted": 51,
+      "correct": 21,
+      "wrong": 30,
+      "coverage": 0.425,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.25,
+      "selective_error": 0.5882352941176471,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443
+    },
+    "probability_metrics": {
+      "accuracy": 0.39166666666666666,
+      "nll": 1.3198739292783506,
+      "brier": 0.707766571580531
+    }
+  },
+  {
+    "name": "temperature",
+    "regularization": 0.1,
+    "metrics": {
+      "n": 120,
+      "accepted": 58,
+      "correct": 22,
+      "wrong": 36,
+      "coverage": 0.48333333333333334,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.6206896551724138,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443
+    },
+    "probability_metrics": {
+      "accuracy": 0.39166666666666666,
+      "nll": 1.4019939875640473,
+      "brier": 0.7416993455690161
+    }
+  },
+  {
+    "name": "temperature",
+    "regularization": 1.0,
+    "metrics": {
+      "n": 120,
+      "accepted": 54,
+      "correct": 21,
+      "wrong": 33,
+      "coverage": 0.45,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.275,
+      "selective_error": 0.6111111111111112,
+      "intended_pick_trials": 90,
+      "correct_picks": 12,
+      "correct_pick_per_intended": 0.13333333333333333
+    },
+    "probability_metrics": {
+      "accuracy": 0.39166666666666666,
+      "nll": 1.9448532242260308,
+      "brier": 0.8805070148873652
+    }
+  },
+  {
+    "name": "bias",
+    "regularization": 0.01,
+    "metrics": {
+      "n": 120,
+      "accepted": 47,
+      "correct": 22,
+      "wrong": 25,
+      "coverage": 0.39166666666666666,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.20833333333333334,
+      "selective_error": 0.5319148936170213,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443
+    },
+    "probability_metrics": {
+      "accuracy": 0.39166666666666666,
+      "nll": 1.3248269025115023,
+      "brier": 0.7095606916153879
+    }
+  },
+  {
+    "name": "bias",
+    "regularization": 0.1,
+    "metrics": {
+      "n": 120,
+      "accepted": 74,
+      "correct": 29,
+      "wrong": 45,
+      "coverage": 0.6166666666666667,
+      "correct_per_trial": 0.24166666666666667,
+      "wrong_per_trial": 0.375,
+      "selective_error": 0.6081081081081081,
+      "intended_pick_trials": 90,
+      "correct_picks": 19,
+      "correct_pick_per_intended": 0.2111111111111111
+    },
+    "probability_metrics": {
+      "accuracy": 0.36666666666666664,
+      "nll": 1.3961265202221333,
+      "brier": 0.7395332671107588
+    }
+  },
+  {
+    "name": "bias",
+    "regularization": 1.0,
+    "metrics": {
+      "n": 120,
+      "accepted": 76,
+      "correct": 28,
+      "wrong": 48,
+      "coverage": 0.6333333333333333,
+      "correct_per_trial": 0.23333333333333334,
+      "wrong_per_trial": 0.4,
+      "selective_error": 0.631578947368421,
+      "intended_pick_trials": 90,
+      "correct_picks": 18,
+      "correct_pick_per_intended": 0.2
+    },
+    "probability_metrics": {
+      "accuracy": 0.4083333333333333,
+      "nll": 1.9010359255316114,
+      "brier": 0.8748652494856896
+    }
+  }
+]

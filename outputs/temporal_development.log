@@ -1,0 +1,163 @@
+{
+  "development_subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "confirmation_subjects": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "decoder": "logcov",
+  "train_runs": [
+    4,
+    6
+  ],
+  "reserved_unused_runs": [
+    8,
+    10
+  ],
+  "test_runs": [
+    12,
+    14
+  ],
+  "per_subject_training": true,
+  "risk_target_development": 0.3,
+  "selection": "Max correct under risk cap; ties: lower mean decision-or-timeout, fewer wrong, higher threshold.",
+  "primary": "temporal_tuned vs fixed_tuned; also compare legacy_tuned and original .65 gates",
+  "success": "Look for more correct tasks without more wrong actions; otherwise report tradeoff or failure.",
+  "data_limit": "Four-class cued replay; no online user feedback, no continuous idle-state detection.",
+  "policies": {
+    "argmax": {
+      "kind": "argmax"
+    },
+    "fixed_065": {
+      "kind": "fixed",
+      "threshold": 0.65
+    },
+    "legacy_065": {
+      "kind": "legacy",
+      "threshold": 0.65
+    },
+    "fixed_tuned": {
+      "kind": "fixed",
+      "threshold": 0.65,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "legacy_tuned": {
+      "kind": "legacy",
+      "threshold": 0.75,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "temporal_tuned": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.0,
+      "confirmations": 2
+    }
+  },
+  "code_sha256": "e562eec95e82bb837255506b6ea96e98c89454e9cf73d3afd7895a555f7af001"
+}
+{
+  "argmax": {
+    "n": 120,
+    "accepted": 120,
+    "correct": 45,
+    "wrong": 75,
+    "coverage": 1.0,
+    "correct_per_trial": 0.375,
+    "wrong_per_trial": 0.625,
+    "selective_error": 0.625,
+    "intended_pick_trials": 90,
+    "correct_picks": 27,
+    "correct_pick_per_intended": 0.3,
+    "mean_decision_or_timeout_s": 4.0,
+    "mean_accepted_decision_s": 4.0,
+    "timeouts": 0
+  },
+  "fixed_065": {
+    "n": 120,
+    "accepted": 63,
+    "correct": 28,
+    "wrong": 35,
+    "coverage": 0.525,
+    "correct_per_trial": 0.23333333333333334,
+    "wrong_per_trial": 0.2916666666666667,
+    "selective_error": 0.5555555555555556,
+    "intended_pick_trials": 90,
+    "correct_picks": 17,
+    "correct_pick_per_intended": 0.18888888888888888,
+    "mean_decision_or_timeout_s": 4.0,
+    "mean_accepted_decision_s": 4.0,
+    "timeouts": 57
+  },
+  "legacy_065": {
+    "n": 120,
+    "accepted": 86,
+    "correct": 37,
+    "wrong": 49,
+    "coverage": 0.7166666666666667,
+    "correct_per_trial": 0.30833333333333335,
+    "wrong_per_trial": 0.4083333333333333,
+    "selective_error": 0.5697674418604651,
+    "intended_pick_trials": 90,
+    "correct_picks": 26,
+    "correct_pick_per_intended": 0.28888888888888886,
+    "mean_decision_or_timeout_s": 3.466666666666667,
+    "mean_accepted_decision_s": 3.255813953488372,
+    "timeouts": 34
+  },
+  "fixed_tuned": {
+    "n": 120,
+    "accepted": 63,
+    "correct": 28,
+    "wrong": 35,
+    "coverage": 0.525,
+    "correct_per_trial": 0.23333333333333334,
+    "wrong_per_trial": 0.2916666666666667,
+    "selective_error": 0.5555555555555556,
+    "intended_pick_trials": 90,
+    "correct_picks": 17,
+    "correct_pick_per_intended": 0.18888888888888888,
+    "mean_decision_or_timeout_s": 4.0,
+    "mean_accepted_decision_s": 4.0,
+    "timeouts": 57
+  },
+  "legacy_tuned": {
+    "n": 120,
+    "accepted": 63,
+    "correct": 27,
+    "wrong": 36,
+    "coverage": 0.525,
+    "correct_per_trial": 0.225,
+    "wrong_per_trial": 0.3,
+    "selective_error": 0.5714285714285714,
+    "intended_pick_trials": 90,
+    "correct_picks": 17,
+    "correct_pick_per_intended": 0.18888888888888888,
+    "mean_decision_or_timeout_s": 3.6375,
+    "mean_accepted_decision_s": 3.3095238095238093,
+    "timeouts": 57
+  },
+  "temporal_tuned": {
+    "n": 120,
+    "accepted": 63,
+    "correct": 27,
+    "wrong": 36,
+    "coverage": 0.525,
+    "correct_per_trial": 0.225,
+    "wrong_per_trial": 0.3,
+    "selective_error": 0.5714285714285714,
+    "intended_pick_trials": 90,
+    "correct_picks": 17,
+    "correct_pick_per_intended": 0.18888888888888888,
+    "mean_decision_or_timeout_s": 3.5375,
+    "mean_accepted_decision_s": 3.119047619047619,
+    "timeouts": 57
+  }
+}

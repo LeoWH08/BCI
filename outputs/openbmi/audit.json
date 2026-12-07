@@ -1,0 +1,11 @@
+{
+  "verified_caches": 36,
+  "confirmation_subjects": 12,
+  "confirmation_trials": 1200,
+  "raw_source_bytes": 21870505735,
+  "source_md5_verified": true,
+  "algorithms_hash_verified": true,
+  "test_label_used_for_parameter_selection": false,
+  "physical_outcomes_measured": false,
+  "raw_cleanup": "Only task-owned downloaded files deleted after cache readback/checksum validation"
+}

@@ -1,0 +1,148 @@
+[
+  {
+    "selection_rule": "first_accepted_pick",
+    "subject": 2,
+    "run": 12,
+    "index": 4,
+    "true_label": 1,
+    "members": [
+      "right_hand"
+    ],
+    "command": "blue",
+    "result": {
+      "command": "blue",
+      "kind": "pick_place",
+      "success": true,
+      "executed": true,
+      "perception": {
+        "source": "rgbd",
+        "estimated_xyz": [
+          0.4789439639337335,
+          0.01781420294910383,
+          0.024832659623325343
+        ],
+        "pixels": 378,
+        "spread": 0.049433074906015874
+      },
+      "action_simulation_s": 12.9,
+      "lifted": true,
+      "lift_z": 0.27797791015524936,
+      "finger_contacts": [
+        2,
+        1
+      ],
+      "final_xyz": [
+        0.37750738556244207,
+        0.3740434075911116,
+        0.024989483291965032
+      ],
+      "target_xyz": [
+        0.38,
+        0.36,
+        0.025
+      ],
+      "final_speed": 6.89639445489915e-07,
+      "remaining_robot_contacts": 0,
+      "simulation_s": 13.525,
+      "trace": [
+        {
+          "stage": "approach",
+          "simulation_s": 0.625,
+          "object_xyz": [
+            0.4770913061913237,
+            0.016684771584107052,
+            0.02498960638249261
+          ]
+        },
+        {
+          "stage": "descend",
+          "simulation_s": 2.075,
+          "object_xyz": [
+            0.4770913001909323,
+            0.016684768516302597,
+            0.024989601810259277
+          ]
+        },
+        {
+          "stage": "close",
+          "simulation_s": 3.325,
+          "object_xyz": [
+            0.4770912989112817,
+            0.01668476819886924,
+            0.024989600776387236
+          ]
+        },
+        {
+          "stage": "lift",
+          "simulation_s": 4.325,
+          "object_xyz": [
+            0.4766795012925758,
+            0.021630557553580034,
+            0.02498913982391111
+          ]
+        },
+        {
+          "stage": "transfer",
+          "simulation_s": 6.075,
+          "object_xyz": [
+            0.4766789257523329,
+            0.02481040413797433,
+            0.27797791015524936
+          ]
+        },
+        {
+          "stage": "lower",
+          "simulation_s": 8.325,
+          "object_xyz": [
+            0.37773673073182473,
+            0.37496218888692007,
+            0.2779838471285627
+          ]
+        },
+        {
+          "stage": "release",
+          "simulation_s": 10.075,
+          "object_xyz": [
+            0.3777413916374744,
+            0.37480304550667914,
+            0.03299136021078445
+          ]
+        },
+        {
+          "stage": "retreat",
+          "simulation_s": 10.825,
+          "object_xyz": [
+            0.37756568196092827,
+            0.373878833774302,
+            0.025213789944871043
+          ]
+        },
+        {
+          "stage": "success",
+          "simulation_s": 13.275,
+          "object_xyz": [
+            0.37750738556244207,
+            0.3740434075911116,
+            0.024989483291965032
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "selection_rule": "first_abstention",
+    "subject": 2,
+    "run": 12,
+    "index": 0,
+    "true_label": 0,
+    "members": [
+      "left_hand",
+      "both_hands"
+    ],
+    "command": "ABSTAIN",
+    "result": {
+      "executed": false,
+      "reason": "ambiguous_or_empty_intent_set"
+    }
+  }
+]

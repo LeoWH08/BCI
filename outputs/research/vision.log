@@ -1,0 +1,155 @@
+pybullet build time: Jan 29 2025 23:16:28
+argv[0]=
+0 0 red 0.002058282843737292 True
+argv[0]=
+0 0 blue 0.0027519516066416357 True
+argv[0]=
+0 0 green 0.00014127947189666407 True
+argv[0]=
+0 1 red 0.0028419012162634737 True
+argv[0]=
+0 1 blue 0.0015423701812930094 True
+argv[0]=
+0 1 green 0.002034926523426745 True
+argv[0]=
+0 2 red 0.0025726404474738307 True
+argv[0]=
+0 2 blue 0.002814496750802225 True
+argv[0]=
+0 2 green 0.0023963737172531517 True
+argv[0]=
+0 3 red 0.0023067961518529394 True
+argv[0]=
+0 3 blue 0.002685449608752073 True
+argv[0]=
+0 3 green 0.0021372278111366364 True
+argv[0]=
+0 4 red 0.0024859052534729155 True
+argv[0]=
+0 4 blue 0.0030835897680816303 True
+argv[0]=
+0 4 green 0.000992328522832189 True
+argv[0]=
+0 5 red 0.0032281610461497964 True
+argv[0]=
+0 5 blue 0.0027251275635351057 True
+argv[0]=
+0 5 green 0.0014734595833691398 True
+argv[0]=
+0 6 red 0.002172032874126507 True
+argv[0]=
+0 6 blue 0.003154460851809445 True
+argv[0]=
+0 6 green 0.0019417975171171962 True
+argv[0]=
+0 7 red 0.0020920785575634184 True
+argv[0]=
+0 7 blue 0.0025083536025338454 True
+argv[0]=
+0 7 green 0.0025676608597853864 True
+argv[0]=
+0 8 red 0.002371014281459574 True
+argv[0]=
+0 8 blue 0.0024620583074477778 True
+argv[0]=
+0 8 green 0.0039531586161201705 True
+argv[0]=
+0 9 red 0.003281528751644955 True
+argv[0]=
+0 9 blue 0.002250116491008868 True
+argv[0]=
+0 9 green 0.0024739000739469716 True
+argv[0]=
+0.003 0 red 0.0019951926110474342 True
+argv[0]=
+0.003 0 blue 0.0017318107057665978 True
+argv[0]=
+0.003 0 green 0.0005876771841226524 True
+argv[0]=
+0.003 1 red 0.0027978288278121374 True
+argv[0]=
+0.003 1 blue 0.001284264874958478 True
+argv[0]=
+0.003 1 green 0.0027640693100086555 True
+argv[0]=
+0.003 2 red 0.0025974676087704373 True
+argv[0]=
+0.003 2 blue 0.002123794527035823 True
+argv[0]=
+0.003 2 green 0.0033046360874343346 True
+argv[0]=
+0.003 3 red 0.001644795161867627 True
+argv[0]=
+0.003 3 blue 0.0030233709050583608 True
+argv[0]=
+0.003 3 green 0.001419019398820675 True
+argv[0]=
+0.003 4 red 0.0025022080118055788 True
+argv[0]=
+0.003 4 blue 0.0030797139813831804 True
+argv[0]=
+0.003 4 green 0.0006524216012439864 True
+argv[0]=
+0.003 5 red 0.0032312765332167532 True
+argv[0]=
+0.003 5 blue 0.00437658174925409 True
+argv[0]=
+0.003 5 green 0.0016044135885530588 True
+argv[0]=
+0.003 6 red 0.0026974979486501954 True
+argv[0]=
+0.003 6 blue 0.004630970783462674 True
+argv[0]=
+0.003 6 green 0.002793741764538614 True
+argv[0]=
+0.003 7 red 0.0018675008927934184 True
+argv[0]=
+0.003 7 blue 0.0036527374190575158 True
+argv[0]=
+0.003 7 green 0.002627940080173995 True
+argv[0]=
+0.003 8 red 0.0020881665991902953 True
+argv[0]=
+0.003 8 blue 0.0017322267243112316 True
+argv[0]=
+0.003 8 green 0.003688074488968481 True
+argv[0]=
+0.003 9 red 0.0032075054417673695 True
+argv[0]=
+0.003 9 blue 0.002893247824393501 True
+argv[0]=
+0.003 9 green 0.002276261853311541 True
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+{'oracle': {'n': 30, 'successes': 30}, 'vision': {'0': {'n': 30, 'successes': 30, 'mean_xy_error': 0.002383347628417819}, '0.003': {'n': 30, 'successes': 30, 'mean_xy_error': 0.0024958804829592895}}, 'missing_target_rejections': 3}

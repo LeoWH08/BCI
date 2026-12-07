@@ -1,0 +1,62 @@
+[
+  {
+    "method": "temperature",
+    "regularization": 0.01,
+    "n": 600,
+    "correct": 270,
+    "wrong": 85,
+    "abstain": 245,
+    "correct_rate": 0.45,
+    "wrong_rate": 0.14166666666666666
+  },
+  {
+    "method": "temperature",
+    "regularization": 0.1,
+    "n": 600,
+    "correct": 282,
+    "wrong": 106,
+    "abstain": 212,
+    "correct_rate": 0.47,
+    "wrong_rate": 0.17666666666666667
+  },
+  {
+    "method": "temperature",
+    "regularization": 1.0,
+    "n": 600,
+    "correct": 282,
+    "wrong": 107,
+    "abstain": 211,
+    "correct_rate": 0.47,
+    "wrong_rate": 0.17833333333333334
+  },
+  {
+    "method": "bias",
+    "regularization": 0.01,
+    "n": 600,
+    "correct": 364,
+    "wrong": 148,
+    "abstain": 88,
+    "correct_rate": 0.6066666666666667,
+    "wrong_rate": 0.24666666666666667
+  },
+  {
+    "method": "bias",
+    "regularization": 0.1,
+    "n": 600,
+    "correct": 334,
+    "wrong": 136,
+    "abstain": 130,
+    "correct_rate": 0.5566666666666666,
+    "wrong_rate": 0.22666666666666666
+  },
+  {
+    "method": "bias",
+    "regularization": 1.0,
+    "n": 600,
+    "correct": 297,
+    "wrong": 115,
+    "abstain": 188,
+    "correct_rate": 0.495,
+    "wrong_rate": 0.19166666666666668
+  }
+]

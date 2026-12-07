@@ -1,0 +1,60 @@
+{
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "development": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "confirmation": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "train": "day1 train first30 per class",
+  "calibration": "day2 train first15 per class",
+  "test": "day2 test all",
+  "thresholds": "Binary .5:.025:1 plus 1.01; max correct at <=30% calibration wrong/all; ties fewer wrong then larger threshold",
+  "hyperparameters": "Regularization .01/.1/1 on development users; choose maximum correct at <=30% wrong, otherwise minimum wrong; ties fewer wrong then larger regularization",
+  "decision_seconds": 4.0,
+  "primary": "bias_personal vs raw_personal; all baselines reported",
+  "code_sha256": {
+    "src/eegcontrol/binary_calibration.py": "975df56222deb85b4f5c6bde10444c79e331ffca3583fbd4d4eb00dd5e3cce53",
+    "scripts/openbmi_experiment.py": "07ed90dee15d2ea491a76e0ea148e9ac6d292f7db282245204569a3620c3a441",
+    "scripts/openbmi_data.py": "f392c7ca17750c81fb2ee7b9fe4e5ac3439029d05cb74cdf71094f57c8f6b041"
+  },
+  "transport_amendment": {
+    "reason": "Four HTTP range workers in one raw file; same EEG extraction and no observed development scores",
+    "previous_loader_sha256": "93874f7fe1d735707c16b29eba56b32e93f76863e11a0c37335c9d31a4a5a150"
+  }
+}

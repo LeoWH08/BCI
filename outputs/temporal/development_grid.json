@@ -1,0 +1,5210 @@
+[
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.25,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 120,
+      "correct": 45,
+      "wrong": 75,
+      "coverage": 1.0,
+      "correct_per_trial": 0.375,
+      "wrong_per_trial": 0.625,
+      "selective_error": 0.625,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 0
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.275,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 120,
+      "correct": 45,
+      "wrong": 75,
+      "coverage": 1.0,
+      "correct_per_trial": 0.375,
+      "wrong_per_trial": 0.625,
+      "selective_error": 0.625,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 0
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.3,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 120,
+      "correct": 45,
+      "wrong": 75,
+      "coverage": 1.0,
+      "correct_per_trial": 0.375,
+      "wrong_per_trial": 0.625,
+      "selective_error": 0.625,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 0
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.325,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 119,
+      "correct": 45,
+      "wrong": 74,
+      "coverage": 0.9916666666666667,
+      "correct_per_trial": 0.375,
+      "wrong_per_trial": 0.6166666666666667,
+      "selective_error": 0.6218487394957983,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 1
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.35,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 117,
+      "correct": 44,
+      "wrong": 73,
+      "coverage": 0.975,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.6083333333333333,
+      "selective_error": 0.6239316239316239,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 3
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.375,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 114,
+      "correct": 44,
+      "wrong": 70,
+      "coverage": 0.95,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5833333333333334,
+      "selective_error": 0.6140350877192983,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 6
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.4,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 111,
+      "correct": 43,
+      "wrong": 68,
+      "coverage": 0.925,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6126126126126126,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 9
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.425,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 109,
+      "correct": 43,
+      "wrong": 66,
+      "coverage": 0.9083333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.55,
+      "selective_error": 0.6055045871559633,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 11
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.45,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 102,
+      "correct": 41,
+      "wrong": 61,
+      "coverage": 0.85,
+      "correct_per_trial": 0.3416666666666667,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.5980392156862745,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 18
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.475,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 41,
+      "wrong": 58,
+      "coverage": 0.825,
+      "correct_per_trial": 0.3416666666666667,
+      "wrong_per_trial": 0.48333333333333334,
+      "selective_error": 0.5858585858585859,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.5,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 94,
+      "correct": 39,
+      "wrong": 55,
+      "coverage": 0.7833333333333333,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5851063829787234,
+      "intended_pick_trials": 90,
+      "correct_picks": 24,
+      "correct_pick_per_intended": 0.26666666666666666,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 26
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.525,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 88,
+      "correct": 36,
+      "wrong": 52,
+      "coverage": 0.7333333333333333,
+      "correct_per_trial": 0.3,
+      "wrong_per_trial": 0.43333333333333335,
+      "selective_error": 0.5909090909090909,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 32
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.55,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 82,
+      "correct": 35,
+      "wrong": 47,
+      "coverage": 0.6833333333333333,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.573170731707317,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 38
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.575,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 75,
+      "correct": 32,
+      "wrong": 43,
+      "coverage": 0.625,
+      "correct_per_trial": 0.26666666666666666,
+      "wrong_per_trial": 0.35833333333333334,
+      "selective_error": 0.5733333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 45
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.6,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 71,
+      "correct": 32,
+      "wrong": 39,
+      "coverage": 0.5916666666666667,
+      "correct_per_trial": 0.26666666666666666,
+      "wrong_per_trial": 0.325,
+      "selective_error": 0.5492957746478874,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 49
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.625,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 69,
+      "correct": 31,
+      "wrong": 38,
+      "coverage": 0.575,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.31666666666666665,
+      "selective_error": 0.5507246376811594,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 51
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.65,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 28,
+      "wrong": 35,
+      "coverage": 0.525,
+      "correct_per_trial": 0.23333333333333334,
+      "wrong_per_trial": 0.2916666666666667,
+      "selective_error": 0.5555555555555556,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.675,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 55,
+      "correct": 24,
+      "wrong": 31,
+      "coverage": 0.4583333333333333,
+      "correct_per_trial": 0.2,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5636363636363636,
+      "intended_pick_trials": 90,
+      "correct_picks": 14,
+      "correct_pick_per_intended": 0.15555555555555556,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 65
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.7,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 47,
+      "correct": 19,
+      "wrong": 28,
+      "coverage": 0.39166666666666666,
+      "correct_per_trial": 0.15833333333333333,
+      "wrong_per_trial": 0.23333333333333334,
+      "selective_error": 0.5957446808510638,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 73
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.725,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 45,
+      "correct": 18,
+      "wrong": 27,
+      "coverage": 0.375,
+      "correct_per_trial": 0.15,
+      "wrong_per_trial": 0.225,
+      "selective_error": 0.6,
+      "intended_pick_trials": 90,
+      "correct_picks": 9,
+      "correct_pick_per_intended": 0.1,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 75
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.75,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 41,
+      "correct": 18,
+      "wrong": 23,
+      "coverage": 0.3416666666666667,
+      "correct_per_trial": 0.15,
+      "wrong_per_trial": 0.19166666666666668,
+      "selective_error": 0.5609756097560976,
+      "intended_pick_trials": 90,
+      "correct_picks": 9,
+      "correct_pick_per_intended": 0.1,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 79
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.775,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 35,
+      "correct": 14,
+      "wrong": 21,
+      "coverage": 0.2916666666666667,
+      "correct_per_trial": 0.11666666666666667,
+      "wrong_per_trial": 0.175,
+      "selective_error": 0.6,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 85
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.8,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 24,
+      "correct": 10,
+      "wrong": 14,
+      "coverage": 0.2,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.5833333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 96
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.825,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 23,
+      "correct": 10,
+      "wrong": 13,
+      "coverage": 0.19166666666666668,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.10833333333333334,
+      "selective_error": 0.5652173913043478,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 97
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.85,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 19,
+      "correct": 9,
+      "wrong": 10,
+      "coverage": 0.15833333333333333,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.08333333333333333,
+      "selective_error": 0.5263157894736842,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 101
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.875,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 16,
+      "correct": 7,
+      "wrong": 9,
+      "coverage": 0.13333333333333333,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.075,
+      "selective_error": 0.5625,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 104
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.9,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 12,
+      "correct": 6,
+      "wrong": 6,
+      "coverage": 0.1,
+      "correct_per_trial": 0.05,
+      "wrong_per_trial": 0.05,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 5,
+      "correct_pick_per_intended": 0.05555555555555555,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 108
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.925,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 9,
+      "correct": 6,
+      "wrong": 3,
+      "coverage": 0.075,
+      "correct_per_trial": 0.05,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.3333333333333333,
+      "intended_pick_trials": 90,
+      "correct_picks": 5,
+      "correct_pick_per_intended": 0.05555555555555555,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 111
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.95,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 8,
+      "correct": 5,
+      "wrong": 3,
+      "coverage": 0.06666666666666667,
+      "correct_per_trial": 0.041666666666666664,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.375,
+      "intended_pick_trials": 90,
+      "correct_picks": 4,
+      "correct_pick_per_intended": 0.044444444444444446,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 112
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 0.975,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 5,
+      "correct": 3,
+      "wrong": 2,
+      "coverage": 0.041666666666666664,
+      "correct_per_trial": 0.025,
+      "wrong_per_trial": 0.016666666666666666,
+      "selective_error": 0.4,
+      "intended_pick_trials": 90,
+      "correct_picks": 2,
+      "correct_pick_per_intended": 0.022222222222222223,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": 4.0,
+      "timeouts": 115
+    }
+  },
+  {
+    "config": {
+      "kind": "fixed",
+      "threshold": 1.0,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.25,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 112,
+      "correct": 44,
+      "wrong": 68,
+      "coverage": 0.9333333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6071428571428571,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 8
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.275,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 112,
+      "correct": 44,
+      "wrong": 68,
+      "coverage": 0.9333333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6071428571428571,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 8
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.3,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 112,
+      "correct": 44,
+      "wrong": 68,
+      "coverage": 0.9333333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6071428571428571,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 8
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.325,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 112,
+      "correct": 44,
+      "wrong": 68,
+      "coverage": 0.9333333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6071428571428571,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 8
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.35,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 112,
+      "correct": 44,
+      "wrong": 68,
+      "coverage": 0.9333333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6071428571428571,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 8
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.375,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 112,
+      "correct": 44,
+      "wrong": 68,
+      "coverage": 0.9333333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6071428571428571,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2041666666666666,
+      "mean_accepted_decision_s": 3.1473214285714284,
+      "timeouts": 8
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.4,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 111,
+      "correct": 43,
+      "wrong": 68,
+      "coverage": 0.925,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6126126126126126,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.220833333333333,
+      "mean_accepted_decision_s": 3.1576576576576576,
+      "timeouts": 9
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.425,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 111,
+      "correct": 43,
+      "wrong": 68,
+      "coverage": 0.925,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5666666666666667,
+      "selective_error": 0.6126126126126126,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2291666666666665,
+      "mean_accepted_decision_s": 3.1666666666666665,
+      "timeouts": 9
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.45,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 110,
+      "correct": 43,
+      "wrong": 67,
+      "coverage": 0.9166666666666666,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5583333333333333,
+      "selective_error": 0.6090909090909091,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2291666666666665,
+      "mean_accepted_decision_s": 3.159090909090909,
+      "timeouts": 10
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.475,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 109,
+      "correct": 44,
+      "wrong": 65,
+      "coverage": 0.9083333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5416666666666666,
+      "selective_error": 0.5963302752293578,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.165137614678899,
+      "timeouts": 11
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.5,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 107,
+      "correct": 42,
+      "wrong": 65,
+      "coverage": 0.8916666666666667,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.5416666666666666,
+      "selective_error": 0.6074766355140186,
+      "intended_pick_trials": 90,
+      "correct_picks": 26,
+      "correct_pick_per_intended": 0.28888888888888886,
+      "mean_decision_or_timeout_s": 3.2583333333333333,
+      "mean_accepted_decision_s": 3.1682242990654204,
+      "timeouts": 13
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.525,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 42,
+      "wrong": 63,
+      "coverage": 0.875,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.525,
+      "selective_error": 0.6,
+      "intended_pick_trials": 90,
+      "correct_picks": 26,
+      "correct_pick_per_intended": 0.28888888888888886,
+      "mean_decision_or_timeout_s": 3.2875,
+      "mean_accepted_decision_s": 3.1857142857142855,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.55,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 40,
+      "wrong": 59,
+      "coverage": 0.825,
+      "correct_per_trial": 0.3333333333333333,
+      "wrong_per_trial": 0.49166666666666664,
+      "selective_error": 0.5959595959595959,
+      "intended_pick_trials": 90,
+      "correct_picks": 26,
+      "correct_pick_per_intended": 0.28888888888888886,
+      "mean_decision_or_timeout_s": 3.3291666666666666,
+      "mean_accepted_decision_s": 3.186868686868687,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.575,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 39,
+      "wrong": 57,
+      "coverage": 0.8,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.475,
+      "selective_error": 0.59375,
+      "intended_pick_trials": 90,
+      "correct_picks": 26,
+      "correct_pick_per_intended": 0.28888888888888886,
+      "mean_decision_or_timeout_s": 3.3666666666666667,
+      "mean_accepted_decision_s": 3.2083333333333335,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.6,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 90,
+      "correct": 36,
+      "wrong": 54,
+      "coverage": 0.75,
+      "correct_per_trial": 0.3,
+      "wrong_per_trial": 0.45,
+      "selective_error": 0.6,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.4125,
+      "mean_accepted_decision_s": 3.216666666666667,
+      "timeouts": 30
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.625,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 88,
+      "correct": 37,
+      "wrong": 51,
+      "coverage": 0.7333333333333333,
+      "correct_per_trial": 0.30833333333333335,
+      "wrong_per_trial": 0.425,
+      "selective_error": 0.5795454545454546,
+      "intended_pick_trials": 90,
+      "correct_picks": 26,
+      "correct_pick_per_intended": 0.28888888888888886,
+      "mean_decision_or_timeout_s": 3.441666666666667,
+      "mean_accepted_decision_s": 3.2386363636363638,
+      "timeouts": 32
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.65,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 86,
+      "correct": 37,
+      "wrong": 49,
+      "coverage": 0.7166666666666667,
+      "correct_per_trial": 0.30833333333333335,
+      "wrong_per_trial": 0.4083333333333333,
+      "selective_error": 0.5697674418604651,
+      "intended_pick_trials": 90,
+      "correct_picks": 26,
+      "correct_pick_per_intended": 0.28888888888888886,
+      "mean_decision_or_timeout_s": 3.466666666666667,
+      "mean_accepted_decision_s": 3.255813953488372,
+      "timeouts": 34
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.675,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 83,
+      "correct": 36,
+      "wrong": 47,
+      "coverage": 0.6916666666666667,
+      "correct_per_trial": 0.3,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.5662650602409639,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.4875,
+      "mean_accepted_decision_s": 3.2590361445783134,
+      "timeouts": 37
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.7,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 76,
+      "correct": 31,
+      "wrong": 45,
+      "coverage": 0.6333333333333333,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.375,
+      "selective_error": 0.5921052631578947,
+      "intended_pick_trials": 90,
+      "correct_picks": 21,
+      "correct_pick_per_intended": 0.23333333333333334,
+      "mean_decision_or_timeout_s": 3.529166666666667,
+      "mean_accepted_decision_s": 3.2565789473684212,
+      "timeouts": 44
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.725,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 69,
+      "correct": 28,
+      "wrong": 41,
+      "coverage": 0.575,
+      "correct_per_trial": 0.23333333333333334,
+      "wrong_per_trial": 0.3416666666666667,
+      "selective_error": 0.5942028985507246,
+      "intended_pick_trials": 90,
+      "correct_picks": 18,
+      "correct_pick_per_intended": 0.2,
+      "mean_decision_or_timeout_s": 3.595833333333333,
+      "mean_accepted_decision_s": 3.2971014492753623,
+      "timeouts": 51
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.75,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 27,
+      "wrong": 36,
+      "coverage": 0.525,
+      "correct_per_trial": 0.225,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 3.6375,
+      "mean_accepted_decision_s": 3.3095238095238093,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.775,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 56,
+      "correct": 23,
+      "wrong": 33,
+      "coverage": 0.4666666666666667,
+      "correct_per_trial": 0.19166666666666668,
+      "wrong_per_trial": 0.275,
+      "selective_error": 0.5892857142857143,
+      "intended_pick_trials": 90,
+      "correct_picks": 15,
+      "correct_pick_per_intended": 0.16666666666666666,
+      "mean_decision_or_timeout_s": 3.675,
+      "mean_accepted_decision_s": 3.3035714285714284,
+      "timeouts": 64
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.8,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 53,
+      "correct": 22,
+      "wrong": 31,
+      "coverage": 0.44166666666666665,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5849056603773585,
+      "intended_pick_trials": 90,
+      "correct_picks": 15,
+      "correct_pick_per_intended": 0.16666666666666666,
+      "mean_decision_or_timeout_s": 3.6958333333333333,
+      "mean_accepted_decision_s": 3.311320754716981,
+      "timeouts": 67
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.825,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 46,
+      "correct": 18,
+      "wrong": 28,
+      "coverage": 0.38333333333333336,
+      "correct_per_trial": 0.15,
+      "wrong_per_trial": 0.23333333333333334,
+      "selective_error": 0.6086956521739131,
+      "intended_pick_trials": 90,
+      "correct_picks": 12,
+      "correct_pick_per_intended": 0.13333333333333333,
+      "mean_decision_or_timeout_s": 3.754166666666667,
+      "mean_accepted_decision_s": 3.358695652173913,
+      "timeouts": 74
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.85,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 43,
+      "correct": 15,
+      "wrong": 28,
+      "coverage": 0.35833333333333334,
+      "correct_per_trial": 0.125,
+      "wrong_per_trial": 0.23333333333333334,
+      "selective_error": 0.6511627906976745,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 3.775,
+      "mean_accepted_decision_s": 3.372093023255814,
+      "timeouts": 77
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.875,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 39,
+      "correct": 13,
+      "wrong": 26,
+      "coverage": 0.325,
+      "correct_per_trial": 0.10833333333333334,
+      "wrong_per_trial": 0.21666666666666667,
+      "selective_error": 0.6666666666666666,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8,
+      "mean_accepted_decision_s": 3.3846153846153846,
+      "timeouts": 81
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.9,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 36,
+      "correct": 13,
+      "wrong": 23,
+      "coverage": 0.3,
+      "correct_per_trial": 0.10833333333333334,
+      "wrong_per_trial": 0.19166666666666668,
+      "selective_error": 0.6388888888888888,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8208333333333333,
+      "mean_accepted_decision_s": 3.4027777777777777,
+      "timeouts": 84
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.925,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 27,
+      "correct": 13,
+      "wrong": 14,
+      "coverage": 0.225,
+      "correct_per_trial": 0.10833333333333334,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.5185185185185185,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8625,
+      "mean_accepted_decision_s": 3.388888888888889,
+      "timeouts": 93
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.95,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 19,
+      "correct": 9,
+      "wrong": 10,
+      "coverage": 0.15833333333333333,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.08333333333333333,
+      "selective_error": 0.5263157894736842,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8916666666666666,
+      "mean_accepted_decision_s": 3.3157894736842106,
+      "timeouts": 101
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 0.975,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 8,
+      "correct": 4,
+      "wrong": 4,
+      "coverage": 0.06666666666666667,
+      "correct_per_trial": 0.03333333333333333,
+      "wrong_per_trial": 0.03333333333333333,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 3,
+      "correct_pick_per_intended": 0.03333333333333333,
+      "mean_decision_or_timeout_s": 3.95,
+      "mean_accepted_decision_s": 3.25,
+      "timeouts": 112
+    }
+  },
+  {
+    "config": {
+      "kind": "legacy",
+      "threshold": 1.0,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.25,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 109,
+      "correct": 44,
+      "wrong": 65,
+      "coverage": 0.9083333333333333,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5416666666666666,
+      "selective_error": 0.5963302752293578,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.220833333333333,
+      "mean_accepted_decision_s": 3.1422018348623855,
+      "timeouts": 11
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.25,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 44,
+      "wrong": 61,
+      "coverage": 0.875,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.580952380952381,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.1333333333333333,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.25,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.25,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.25,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.275,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 108,
+      "correct": 44,
+      "wrong": 64,
+      "coverage": 0.9,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5333333333333333,
+      "selective_error": 0.5925925925925926,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.225,
+      "mean_accepted_decision_s": 3.138888888888889,
+      "timeouts": 12
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.275,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 44,
+      "wrong": 61,
+      "coverage": 0.875,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.580952380952381,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.1333333333333333,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.275,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.275,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.275,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.3,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 108,
+      "correct": 44,
+      "wrong": 64,
+      "coverage": 0.9,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5333333333333333,
+      "selective_error": 0.5925925925925926,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.225,
+      "mean_accepted_decision_s": 3.138888888888889,
+      "timeouts": 12
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.3,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 44,
+      "wrong": 61,
+      "coverage": 0.875,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.580952380952381,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.1333333333333333,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.3,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.3,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.3,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.325,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 108,
+      "correct": 44,
+      "wrong": 64,
+      "coverage": 0.9,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5333333333333333,
+      "selective_error": 0.5925925925925926,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.225,
+      "mean_accepted_decision_s": 3.138888888888889,
+      "timeouts": 12
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.325,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 44,
+      "wrong": 61,
+      "coverage": 0.875,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.580952380952381,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.1333333333333333,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.325,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.325,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.325,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.35,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 107,
+      "correct": 44,
+      "wrong": 63,
+      "coverage": 0.8916666666666667,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.525,
+      "selective_error": 0.5887850467289719,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.225,
+      "mean_accepted_decision_s": 3.130841121495327,
+      "timeouts": 13
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.35,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 44,
+      "wrong": 61,
+      "coverage": 0.875,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.580952380952381,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.1333333333333333,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.35,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.35,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.35,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.375,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 107,
+      "correct": 44,
+      "wrong": 63,
+      "coverage": 0.8916666666666667,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.525,
+      "selective_error": 0.5887850467289719,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.2291666666666665,
+      "mean_accepted_decision_s": 3.135514018691589,
+      "timeouts": 13
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.375,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 105,
+      "correct": 44,
+      "wrong": 61,
+      "coverage": 0.875,
+      "correct_per_trial": 0.36666666666666664,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.580952380952381,
+      "intended_pick_trials": 90,
+      "correct_picks": 28,
+      "correct_pick_per_intended": 0.3111111111111111,
+      "mean_decision_or_timeout_s": 3.245833333333333,
+      "mean_accepted_decision_s": 3.138095238095238,
+      "timeouts": 15
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.375,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.375,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.375,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.4,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 106,
+      "correct": 43,
+      "wrong": 63,
+      "coverage": 0.8833333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.525,
+      "selective_error": 0.5943396226415094,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2416666666666667,
+      "mean_accepted_decision_s": 3.141509433962264,
+      "timeouts": 14
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.4,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 104,
+      "correct": 43,
+      "wrong": 61,
+      "coverage": 0.8666666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.5865384615384616,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.254166666666667,
+      "mean_accepted_decision_s": 3.139423076923077,
+      "timeouts": 16
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.4,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2708333333333335,
+      "mean_accepted_decision_s": 3.150485436893204,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.4,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.4,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.425,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 104,
+      "correct": 43,
+      "wrong": 61,
+      "coverage": 0.8666666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5083333333333333,
+      "selective_error": 0.5865384615384616,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.254166666666667,
+      "mean_accepted_decision_s": 3.139423076923077,
+      "timeouts": 16
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.425,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2583333333333333,
+      "mean_accepted_decision_s": 3.1359223300970873,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.425,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 102,
+      "correct": 43,
+      "wrong": 59,
+      "coverage": 0.85,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.49166666666666664,
+      "selective_error": 0.5784313725490197,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.275,
+      "mean_accepted_decision_s": 3.1470588235294117,
+      "timeouts": 18
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.425,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.425,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.45,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2625,
+      "mean_accepted_decision_s": 3.1407766990291264,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.45,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 103,
+      "correct": 43,
+      "wrong": 60,
+      "coverage": 0.8583333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.5,
+      "selective_error": 0.5825242718446602,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2625,
+      "mean_accepted_decision_s": 3.1407766990291264,
+      "timeouts": 17
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.45,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 102,
+      "correct": 43,
+      "wrong": 59,
+      "coverage": 0.85,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.49166666666666664,
+      "selective_error": 0.5784313725490197,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.275,
+      "mean_accepted_decision_s": 3.1470588235294117,
+      "timeouts": 18
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.45,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.1414141414141414,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.45,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.475,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 100,
+      "correct": 43,
+      "wrong": 57,
+      "coverage": 0.8333333333333334,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.475,
+      "selective_error": 0.57,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2875,
+      "mean_accepted_decision_s": 3.145,
+      "timeouts": 20
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.475,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 100,
+      "correct": 43,
+      "wrong": 57,
+      "coverage": 0.8333333333333334,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.475,
+      "selective_error": 0.57,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2875,
+      "mean_accepted_decision_s": 3.145,
+      "timeouts": 20
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.475,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 99,
+      "correct": 43,
+      "wrong": 56,
+      "coverage": 0.825,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4666666666666667,
+      "selective_error": 0.5656565656565656,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2958333333333334,
+      "mean_accepted_decision_s": 3.1464646464646466,
+      "timeouts": 21
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.475,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 97,
+      "correct": 43,
+      "wrong": 54,
+      "coverage": 0.8083333333333333,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.45,
+      "selective_error": 0.5567010309278351,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3041666666666667,
+      "mean_accepted_decision_s": 3.1391752577319587,
+      "timeouts": 23
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.475,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.5,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 98,
+      "correct": 43,
+      "wrong": 55,
+      "coverage": 0.8166666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5612244897959183,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2875,
+      "mean_accepted_decision_s": 3.127551020408163,
+      "timeouts": 22
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.5,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 98,
+      "correct": 43,
+      "wrong": 55,
+      "coverage": 0.8166666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5612244897959183,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2875,
+      "mean_accepted_decision_s": 3.127551020408163,
+      "timeouts": 22
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.5,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 98,
+      "correct": 43,
+      "wrong": 55,
+      "coverage": 0.8166666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5612244897959183,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2958333333333334,
+      "mean_accepted_decision_s": 3.1377551020408165,
+      "timeouts": 22
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.5,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3041666666666667,
+      "mean_accepted_decision_s": 3.1302083333333335,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.5,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.525,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 98,
+      "correct": 43,
+      "wrong": 55,
+      "coverage": 0.8166666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5612244897959183,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.13265306122449,
+      "timeouts": 22
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.525,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 98,
+      "correct": 43,
+      "wrong": 55,
+      "coverage": 0.8166666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5612244897959183,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2916666666666665,
+      "mean_accepted_decision_s": 3.13265306122449,
+      "timeouts": 22
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.525,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 98,
+      "correct": 43,
+      "wrong": 55,
+      "coverage": 0.8166666666666667,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.4583333333333333,
+      "selective_error": 0.5612244897959183,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.2958333333333334,
+      "mean_accepted_decision_s": 3.1377551020408165,
+      "timeouts": 22
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.525,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3041666666666667,
+      "mean_accepted_decision_s": 3.1302083333333335,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.525,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 96,
+      "correct": 43,
+      "wrong": 53,
+      "coverage": 0.8,
+      "correct_per_trial": 0.35833333333333334,
+      "wrong_per_trial": 0.44166666666666665,
+      "selective_error": 0.5520833333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.308333333333333,
+      "mean_accepted_decision_s": 3.1354166666666665,
+      "timeouts": 24
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.55,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 92,
+      "correct": 42,
+      "wrong": 50,
+      "coverage": 0.7666666666666667,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5434782608695652,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3333333333333335,
+      "mean_accepted_decision_s": 3.130434782608696,
+      "timeouts": 28
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.55,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 92,
+      "correct": 42,
+      "wrong": 50,
+      "coverage": 0.7666666666666667,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5434782608695652,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3333333333333335,
+      "mean_accepted_decision_s": 3.130434782608696,
+      "timeouts": 28
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.55,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 92,
+      "correct": 42,
+      "wrong": 50,
+      "coverage": 0.7666666666666667,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5434782608695652,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3333333333333335,
+      "mean_accepted_decision_s": 3.130434782608696,
+      "timeouts": 28
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.55,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 92,
+      "correct": 42,
+      "wrong": 50,
+      "coverage": 0.7666666666666667,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5434782608695652,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.3375,
+      "mean_accepted_decision_s": 3.135869565217391,
+      "timeouts": 28
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.55,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 92,
+      "correct": 42,
+      "wrong": 50,
+      "coverage": 0.7666666666666667,
+      "correct_per_trial": 0.35,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5434782608695652,
+      "intended_pick_trials": 90,
+      "correct_picks": 27,
+      "correct_pick_per_intended": 0.3,
+      "mean_decision_or_timeout_s": 3.341666666666667,
+      "mean_accepted_decision_s": 3.141304347826087,
+      "timeouts": 28
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.575,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 89,
+      "correct": 39,
+      "wrong": 50,
+      "coverage": 0.7416666666666667,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5617977528089888,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.3541666666666665,
+      "mean_accepted_decision_s": 3.1292134831460676,
+      "timeouts": 31
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.575,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 89,
+      "correct": 39,
+      "wrong": 50,
+      "coverage": 0.7416666666666667,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5617977528089888,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.3541666666666665,
+      "mean_accepted_decision_s": 3.1292134831460676,
+      "timeouts": 31
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.575,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 89,
+      "correct": 39,
+      "wrong": 50,
+      "coverage": 0.7416666666666667,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5617977528089888,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.3541666666666665,
+      "mean_accepted_decision_s": 3.1292134831460676,
+      "timeouts": 31
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.575,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 89,
+      "correct": 39,
+      "wrong": 50,
+      "coverage": 0.7416666666666667,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5617977528089888,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.3541666666666665,
+      "mean_accepted_decision_s": 3.1292134831460676,
+      "timeouts": 31
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.575,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 89,
+      "correct": 39,
+      "wrong": 50,
+      "coverage": 0.7416666666666667,
+      "correct_per_trial": 0.325,
+      "wrong_per_trial": 0.4166666666666667,
+      "selective_error": 0.5617977528089888,
+      "intended_pick_trials": 90,
+      "correct_picks": 25,
+      "correct_pick_per_intended": 0.2777777777777778,
+      "mean_decision_or_timeout_s": 3.3583333333333334,
+      "mean_accepted_decision_s": 3.134831460674157,
+      "timeouts": 31
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.6,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 84,
+      "correct": 35,
+      "wrong": 49,
+      "coverage": 0.7,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.4083333333333333,
+      "selective_error": 0.5833333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 36
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.6,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 84,
+      "correct": 35,
+      "wrong": 49,
+      "coverage": 0.7,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.4083333333333333,
+      "selective_error": 0.5833333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 36
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.6,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 84,
+      "correct": 35,
+      "wrong": 49,
+      "coverage": 0.7,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.4083333333333333,
+      "selective_error": 0.5833333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 36
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.6,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 84,
+      "correct": 35,
+      "wrong": 49,
+      "coverage": 0.7,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.4083333333333333,
+      "selective_error": 0.5833333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 36
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.6,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 84,
+      "correct": 35,
+      "wrong": 49,
+      "coverage": 0.7,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.4083333333333333,
+      "selective_error": 0.5833333333333334,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4,
+      "mean_accepted_decision_s": 3.142857142857143,
+      "timeouts": 36
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.625,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 82,
+      "correct": 35,
+      "wrong": 47,
+      "coverage": 0.6833333333333333,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.573170731707317,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4166666666666665,
+      "mean_accepted_decision_s": 3.1463414634146343,
+      "timeouts": 38
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.625,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 82,
+      "correct": 35,
+      "wrong": 47,
+      "coverage": 0.6833333333333333,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.573170731707317,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4166666666666665,
+      "mean_accepted_decision_s": 3.1463414634146343,
+      "timeouts": 38
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.625,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 82,
+      "correct": 35,
+      "wrong": 47,
+      "coverage": 0.6833333333333333,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.573170731707317,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4166666666666665,
+      "mean_accepted_decision_s": 3.1463414634146343,
+      "timeouts": 38
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.625,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 82,
+      "correct": 35,
+      "wrong": 47,
+      "coverage": 0.6833333333333333,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.573170731707317,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4166666666666665,
+      "mean_accepted_decision_s": 3.1463414634146343,
+      "timeouts": 38
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.625,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 82,
+      "correct": 35,
+      "wrong": 47,
+      "coverage": 0.6833333333333333,
+      "correct_per_trial": 0.2916666666666667,
+      "wrong_per_trial": 0.39166666666666666,
+      "selective_error": 0.573170731707317,
+      "intended_pick_trials": 90,
+      "correct_picks": 23,
+      "correct_pick_per_intended": 0.25555555555555554,
+      "mean_decision_or_timeout_s": 3.4166666666666665,
+      "mean_accepted_decision_s": 3.1463414634146343,
+      "timeouts": 38
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.65,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 80,
+      "correct": 34,
+      "wrong": 46,
+      "coverage": 0.6666666666666666,
+      "correct_per_trial": 0.2833333333333333,
+      "wrong_per_trial": 0.38333333333333336,
+      "selective_error": 0.575,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 3.4375,
+      "mean_accepted_decision_s": 3.15625,
+      "timeouts": 40
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.65,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 80,
+      "correct": 34,
+      "wrong": 46,
+      "coverage": 0.6666666666666666,
+      "correct_per_trial": 0.2833333333333333,
+      "wrong_per_trial": 0.38333333333333336,
+      "selective_error": 0.575,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 3.4375,
+      "mean_accepted_decision_s": 3.15625,
+      "timeouts": 40
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.65,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 80,
+      "correct": 34,
+      "wrong": 46,
+      "coverage": 0.6666666666666666,
+      "correct_per_trial": 0.2833333333333333,
+      "wrong_per_trial": 0.38333333333333336,
+      "selective_error": 0.575,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 3.4375,
+      "mean_accepted_decision_s": 3.15625,
+      "timeouts": 40
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.65,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 80,
+      "correct": 34,
+      "wrong": 46,
+      "coverage": 0.6666666666666666,
+      "correct_per_trial": 0.2833333333333333,
+      "wrong_per_trial": 0.38333333333333336,
+      "selective_error": 0.575,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 3.4375,
+      "mean_accepted_decision_s": 3.15625,
+      "timeouts": 40
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.65,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 80,
+      "correct": 34,
+      "wrong": 46,
+      "coverage": 0.6666666666666666,
+      "correct_per_trial": 0.2833333333333333,
+      "wrong_per_trial": 0.38333333333333336,
+      "selective_error": 0.575,
+      "intended_pick_trials": 90,
+      "correct_picks": 22,
+      "correct_pick_per_intended": 0.24444444444444444,
+      "mean_decision_or_timeout_s": 3.4375,
+      "mean_accepted_decision_s": 3.15625,
+      "timeouts": 40
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.675,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 74,
+      "correct": 31,
+      "wrong": 43,
+      "coverage": 0.6166666666666667,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.35833333333333334,
+      "selective_error": 0.581081081081081,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.466666666666667,
+      "mean_accepted_decision_s": 3.135135135135135,
+      "timeouts": 46
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.675,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 74,
+      "correct": 31,
+      "wrong": 43,
+      "coverage": 0.6166666666666667,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.35833333333333334,
+      "selective_error": 0.581081081081081,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.466666666666667,
+      "mean_accepted_decision_s": 3.135135135135135,
+      "timeouts": 46
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.675,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 74,
+      "correct": 31,
+      "wrong": 43,
+      "coverage": 0.6166666666666667,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.35833333333333334,
+      "selective_error": 0.581081081081081,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.466666666666667,
+      "mean_accepted_decision_s": 3.135135135135135,
+      "timeouts": 46
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.675,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 74,
+      "correct": 31,
+      "wrong": 43,
+      "coverage": 0.6166666666666667,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.35833333333333334,
+      "selective_error": 0.581081081081081,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.466666666666667,
+      "mean_accepted_decision_s": 3.135135135135135,
+      "timeouts": 46
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.675,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 74,
+      "correct": 31,
+      "wrong": 43,
+      "coverage": 0.6166666666666667,
+      "correct_per_trial": 0.25833333333333336,
+      "wrong_per_trial": 0.35833333333333334,
+      "selective_error": 0.581081081081081,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.466666666666667,
+      "mean_accepted_decision_s": 3.135135135135135,
+      "timeouts": 46
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.7,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 70,
+      "correct": 30,
+      "wrong": 40,
+      "coverage": 0.5833333333333334,
+      "correct_per_trial": 0.25,
+      "wrong_per_trial": 0.3333333333333333,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.4875,
+      "mean_accepted_decision_s": 3.1214285714285714,
+      "timeouts": 50
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.7,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 70,
+      "correct": 30,
+      "wrong": 40,
+      "coverage": 0.5833333333333334,
+      "correct_per_trial": 0.25,
+      "wrong_per_trial": 0.3333333333333333,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.4875,
+      "mean_accepted_decision_s": 3.1214285714285714,
+      "timeouts": 50
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.7,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 70,
+      "correct": 30,
+      "wrong": 40,
+      "coverage": 0.5833333333333334,
+      "correct_per_trial": 0.25,
+      "wrong_per_trial": 0.3333333333333333,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.4875,
+      "mean_accepted_decision_s": 3.1214285714285714,
+      "timeouts": 50
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.7,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 70,
+      "correct": 30,
+      "wrong": 40,
+      "coverage": 0.5833333333333334,
+      "correct_per_trial": 0.25,
+      "wrong_per_trial": 0.3333333333333333,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.4875,
+      "mean_accepted_decision_s": 3.1214285714285714,
+      "timeouts": 50
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.7,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 70,
+      "correct": 30,
+      "wrong": 40,
+      "coverage": 0.5833333333333334,
+      "correct_per_trial": 0.25,
+      "wrong_per_trial": 0.3333333333333333,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 20,
+      "correct_pick_per_intended": 0.2222222222222222,
+      "mean_decision_or_timeout_s": 3.4875,
+      "mean_accepted_decision_s": 3.1214285714285714,
+      "timeouts": 50
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 27,
+      "wrong": 36,
+      "coverage": 0.525,
+      "correct_per_trial": 0.225,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 3.5375,
+      "mean_accepted_decision_s": 3.119047619047619,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 27,
+      "wrong": 36,
+      "coverage": 0.525,
+      "correct_per_trial": 0.225,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 3.5375,
+      "mean_accepted_decision_s": 3.119047619047619,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 27,
+      "wrong": 36,
+      "coverage": 0.525,
+      "correct_per_trial": 0.225,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 3.5375,
+      "mean_accepted_decision_s": 3.119047619047619,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 27,
+      "wrong": 36,
+      "coverage": 0.525,
+      "correct_per_trial": 0.225,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 3.5375,
+      "mean_accepted_decision_s": 3.119047619047619,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.725,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 63,
+      "correct": 27,
+      "wrong": 36,
+      "coverage": 0.525,
+      "correct_per_trial": 0.225,
+      "wrong_per_trial": 0.3,
+      "selective_error": 0.5714285714285714,
+      "intended_pick_trials": 90,
+      "correct_picks": 17,
+      "correct_pick_per_intended": 0.18888888888888888,
+      "mean_decision_or_timeout_s": 3.5375,
+      "mean_accepted_decision_s": 3.119047619047619,
+      "timeouts": 57
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.75,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 53,
+      "correct": 22,
+      "wrong": 31,
+      "coverage": 0.44166666666666665,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5849056603773585,
+      "intended_pick_trials": 90,
+      "correct_picks": 14,
+      "correct_pick_per_intended": 0.15555555555555556,
+      "mean_decision_or_timeout_s": 3.595833333333333,
+      "mean_accepted_decision_s": 3.0849056603773586,
+      "timeouts": 67
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.75,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 53,
+      "correct": 22,
+      "wrong": 31,
+      "coverage": 0.44166666666666665,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5849056603773585,
+      "intended_pick_trials": 90,
+      "correct_picks": 14,
+      "correct_pick_per_intended": 0.15555555555555556,
+      "mean_decision_or_timeout_s": 3.595833333333333,
+      "mean_accepted_decision_s": 3.0849056603773586,
+      "timeouts": 67
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.75,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 53,
+      "correct": 22,
+      "wrong": 31,
+      "coverage": 0.44166666666666665,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5849056603773585,
+      "intended_pick_trials": 90,
+      "correct_picks": 14,
+      "correct_pick_per_intended": 0.15555555555555556,
+      "mean_decision_or_timeout_s": 3.595833333333333,
+      "mean_accepted_decision_s": 3.0849056603773586,
+      "timeouts": 67
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.75,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 53,
+      "correct": 22,
+      "wrong": 31,
+      "coverage": 0.44166666666666665,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5849056603773585,
+      "intended_pick_trials": 90,
+      "correct_picks": 14,
+      "correct_pick_per_intended": 0.15555555555555556,
+      "mean_decision_or_timeout_s": 3.595833333333333,
+      "mean_accepted_decision_s": 3.0849056603773586,
+      "timeouts": 67
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.75,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 53,
+      "correct": 22,
+      "wrong": 31,
+      "coverage": 0.44166666666666665,
+      "correct_per_trial": 0.18333333333333332,
+      "wrong_per_trial": 0.25833333333333336,
+      "selective_error": 0.5849056603773585,
+      "intended_pick_trials": 90,
+      "correct_picks": 14,
+      "correct_pick_per_intended": 0.15555555555555556,
+      "mean_decision_or_timeout_s": 3.595833333333333,
+      "mean_accepted_decision_s": 3.0849056603773586,
+      "timeouts": 67
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.775,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 51,
+      "correct": 21,
+      "wrong": 30,
+      "coverage": 0.425,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.25,
+      "selective_error": 0.5882352941176471,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443,
+      "mean_decision_or_timeout_s": 3.625,
+      "mean_accepted_decision_s": 3.1176470588235294,
+      "timeouts": 69
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.775,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 51,
+      "correct": 21,
+      "wrong": 30,
+      "coverage": 0.425,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.25,
+      "selective_error": 0.5882352941176471,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443,
+      "mean_decision_or_timeout_s": 3.625,
+      "mean_accepted_decision_s": 3.1176470588235294,
+      "timeouts": 69
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.775,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 51,
+      "correct": 21,
+      "wrong": 30,
+      "coverage": 0.425,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.25,
+      "selective_error": 0.5882352941176471,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443,
+      "mean_decision_or_timeout_s": 3.625,
+      "mean_accepted_decision_s": 3.1176470588235294,
+      "timeouts": 69
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.775,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 51,
+      "correct": 21,
+      "wrong": 30,
+      "coverage": 0.425,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.25,
+      "selective_error": 0.5882352941176471,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443,
+      "mean_decision_or_timeout_s": 3.625,
+      "mean_accepted_decision_s": 3.1176470588235294,
+      "timeouts": 69
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.775,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 51,
+      "correct": 21,
+      "wrong": 30,
+      "coverage": 0.425,
+      "correct_per_trial": 0.175,
+      "wrong_per_trial": 0.25,
+      "selective_error": 0.5882352941176471,
+      "intended_pick_trials": 90,
+      "correct_picks": 13,
+      "correct_pick_per_intended": 0.14444444444444443,
+      "mean_decision_or_timeout_s": 3.625,
+      "mean_accepted_decision_s": 3.1176470588235294,
+      "timeouts": 69
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.8,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 41,
+      "correct": 15,
+      "wrong": 26,
+      "coverage": 0.3416666666666667,
+      "correct_per_trial": 0.125,
+      "wrong_per_trial": 0.21666666666666667,
+      "selective_error": 0.6341463414634146,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 3.6875,
+      "mean_accepted_decision_s": 3.0853658536585367,
+      "timeouts": 79
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.8,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 41,
+      "correct": 15,
+      "wrong": 26,
+      "coverage": 0.3416666666666667,
+      "correct_per_trial": 0.125,
+      "wrong_per_trial": 0.21666666666666667,
+      "selective_error": 0.6341463414634146,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 3.6875,
+      "mean_accepted_decision_s": 3.0853658536585367,
+      "timeouts": 79
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.8,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 41,
+      "correct": 15,
+      "wrong": 26,
+      "coverage": 0.3416666666666667,
+      "correct_per_trial": 0.125,
+      "wrong_per_trial": 0.21666666666666667,
+      "selective_error": 0.6341463414634146,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 3.6875,
+      "mean_accepted_decision_s": 3.0853658536585367,
+      "timeouts": 79
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.8,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 41,
+      "correct": 15,
+      "wrong": 26,
+      "coverage": 0.3416666666666667,
+      "correct_per_trial": 0.125,
+      "wrong_per_trial": 0.21666666666666667,
+      "selective_error": 0.6341463414634146,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 3.6875,
+      "mean_accepted_decision_s": 3.0853658536585367,
+      "timeouts": 79
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.8,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 41,
+      "correct": 15,
+      "wrong": 26,
+      "coverage": 0.3416666666666667,
+      "correct_per_trial": 0.125,
+      "wrong_per_trial": 0.21666666666666667,
+      "selective_error": 0.6341463414634146,
+      "intended_pick_trials": 90,
+      "correct_picks": 10,
+      "correct_pick_per_intended": 0.1111111111111111,
+      "mean_decision_or_timeout_s": 3.6875,
+      "mean_accepted_decision_s": 3.0853658536585367,
+      "timeouts": 79
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.825,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 31,
+      "correct": 11,
+      "wrong": 20,
+      "coverage": 0.25833333333333336,
+      "correct_per_trial": 0.09166666666666666,
+      "wrong_per_trial": 0.16666666666666666,
+      "selective_error": 0.6451612903225806,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.7666666666666666,
+      "mean_accepted_decision_s": 3.096774193548387,
+      "timeouts": 89
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.825,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 31,
+      "correct": 11,
+      "wrong": 20,
+      "coverage": 0.25833333333333336,
+      "correct_per_trial": 0.09166666666666666,
+      "wrong_per_trial": 0.16666666666666666,
+      "selective_error": 0.6451612903225806,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.7666666666666666,
+      "mean_accepted_decision_s": 3.096774193548387,
+      "timeouts": 89
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.825,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 31,
+      "correct": 11,
+      "wrong": 20,
+      "coverage": 0.25833333333333336,
+      "correct_per_trial": 0.09166666666666666,
+      "wrong_per_trial": 0.16666666666666666,
+      "selective_error": 0.6451612903225806,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.7666666666666666,
+      "mean_accepted_decision_s": 3.096774193548387,
+      "timeouts": 89
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.825,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 31,
+      "correct": 11,
+      "wrong": 20,
+      "coverage": 0.25833333333333336,
+      "correct_per_trial": 0.09166666666666666,
+      "wrong_per_trial": 0.16666666666666666,
+      "selective_error": 0.6451612903225806,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.7666666666666666,
+      "mean_accepted_decision_s": 3.096774193548387,
+      "timeouts": 89
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.825,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 31,
+      "correct": 11,
+      "wrong": 20,
+      "coverage": 0.25833333333333336,
+      "correct_per_trial": 0.09166666666666666,
+      "wrong_per_trial": 0.16666666666666666,
+      "selective_error": 0.6451612903225806,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.7666666666666666,
+      "mean_accepted_decision_s": 3.096774193548387,
+      "timeouts": 89
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.85,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 28,
+      "correct": 10,
+      "wrong": 18,
+      "coverage": 0.23333333333333334,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.15,
+      "selective_error": 0.6428571428571429,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.783333333333333,
+      "mean_accepted_decision_s": 3.0714285714285716,
+      "timeouts": 92
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.85,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 28,
+      "correct": 10,
+      "wrong": 18,
+      "coverage": 0.23333333333333334,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.15,
+      "selective_error": 0.6428571428571429,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.783333333333333,
+      "mean_accepted_decision_s": 3.0714285714285716,
+      "timeouts": 92
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.85,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 28,
+      "correct": 10,
+      "wrong": 18,
+      "coverage": 0.23333333333333334,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.15,
+      "selective_error": 0.6428571428571429,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.783333333333333,
+      "mean_accepted_decision_s": 3.0714285714285716,
+      "timeouts": 92
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.85,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 28,
+      "correct": 10,
+      "wrong": 18,
+      "coverage": 0.23333333333333334,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.15,
+      "selective_error": 0.6428571428571429,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.783333333333333,
+      "mean_accepted_decision_s": 3.0714285714285716,
+      "timeouts": 92
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.85,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 28,
+      "correct": 10,
+      "wrong": 18,
+      "coverage": 0.23333333333333334,
+      "correct_per_trial": 0.08333333333333333,
+      "wrong_per_trial": 0.15,
+      "selective_error": 0.6428571428571429,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.783333333333333,
+      "mean_accepted_decision_s": 3.0714285714285716,
+      "timeouts": 92
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.875,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 25,
+      "correct": 9,
+      "wrong": 16,
+      "coverage": 0.20833333333333334,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.13333333333333333,
+      "selective_error": 0.64,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8125,
+      "mean_accepted_decision_s": 3.1,
+      "timeouts": 95
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.875,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 25,
+      "correct": 9,
+      "wrong": 16,
+      "coverage": 0.20833333333333334,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.13333333333333333,
+      "selective_error": 0.64,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8125,
+      "mean_accepted_decision_s": 3.1,
+      "timeouts": 95
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.875,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 25,
+      "correct": 9,
+      "wrong": 16,
+      "coverage": 0.20833333333333334,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.13333333333333333,
+      "selective_error": 0.64,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8125,
+      "mean_accepted_decision_s": 3.1,
+      "timeouts": 95
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.875,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 25,
+      "correct": 9,
+      "wrong": 16,
+      "coverage": 0.20833333333333334,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.13333333333333333,
+      "selective_error": 0.64,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8125,
+      "mean_accepted_decision_s": 3.1,
+      "timeouts": 95
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.875,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 25,
+      "correct": 9,
+      "wrong": 16,
+      "coverage": 0.20833333333333334,
+      "correct_per_trial": 0.075,
+      "wrong_per_trial": 0.13333333333333333,
+      "selective_error": 0.64,
+      "intended_pick_trials": 90,
+      "correct_picks": 8,
+      "correct_pick_per_intended": 0.08888888888888889,
+      "mean_decision_or_timeout_s": 3.8125,
+      "mean_accepted_decision_s": 3.1,
+      "timeouts": 95
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.9,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 21,
+      "correct": 7,
+      "wrong": 14,
+      "coverage": 0.175,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.6666666666666666,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8333333333333335,
+      "mean_accepted_decision_s": 3.0476190476190474,
+      "timeouts": 99
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.9,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 21,
+      "correct": 7,
+      "wrong": 14,
+      "coverage": 0.175,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.6666666666666666,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8333333333333335,
+      "mean_accepted_decision_s": 3.0476190476190474,
+      "timeouts": 99
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.9,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 21,
+      "correct": 7,
+      "wrong": 14,
+      "coverage": 0.175,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.6666666666666666,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8333333333333335,
+      "mean_accepted_decision_s": 3.0476190476190474,
+      "timeouts": 99
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.9,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 21,
+      "correct": 7,
+      "wrong": 14,
+      "coverage": 0.175,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.6666666666666666,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8333333333333335,
+      "mean_accepted_decision_s": 3.0476190476190474,
+      "timeouts": 99
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.9,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 21,
+      "correct": 7,
+      "wrong": 14,
+      "coverage": 0.175,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.11666666666666667,
+      "selective_error": 0.6666666666666666,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8333333333333335,
+      "mean_accepted_decision_s": 3.0476190476190474,
+      "timeouts": 99
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.925,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 20,
+      "correct": 7,
+      "wrong": 13,
+      "coverage": 0.16666666666666666,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.10833333333333334,
+      "selective_error": 0.65,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8541666666666665,
+      "mean_accepted_decision_s": 3.125,
+      "timeouts": 100
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.925,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 20,
+      "correct": 7,
+      "wrong": 13,
+      "coverage": 0.16666666666666666,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.10833333333333334,
+      "selective_error": 0.65,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8541666666666665,
+      "mean_accepted_decision_s": 3.125,
+      "timeouts": 100
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.925,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 20,
+      "correct": 7,
+      "wrong": 13,
+      "coverage": 0.16666666666666666,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.10833333333333334,
+      "selective_error": 0.65,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8541666666666665,
+      "mean_accepted_decision_s": 3.125,
+      "timeouts": 100
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.925,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 20,
+      "correct": 7,
+      "wrong": 13,
+      "coverage": 0.16666666666666666,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.10833333333333334,
+      "selective_error": 0.65,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8541666666666665,
+      "mean_accepted_decision_s": 3.125,
+      "timeouts": 100
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.925,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 20,
+      "correct": 7,
+      "wrong": 13,
+      "coverage": 0.16666666666666666,
+      "correct_per_trial": 0.058333333333333334,
+      "wrong_per_trial": 0.10833333333333334,
+      "selective_error": 0.65,
+      "intended_pick_trials": 90,
+      "correct_picks": 6,
+      "correct_pick_per_intended": 0.06666666666666667,
+      "mean_decision_or_timeout_s": 3.8541666666666665,
+      "mean_accepted_decision_s": 3.125,
+      "timeouts": 100
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.95,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 11,
+      "correct": 4,
+      "wrong": 7,
+      "coverage": 0.09166666666666666,
+      "correct_per_trial": 0.03333333333333333,
+      "wrong_per_trial": 0.058333333333333334,
+      "selective_error": 0.6363636363636364,
+      "intended_pick_trials": 90,
+      "correct_picks": 3,
+      "correct_pick_per_intended": 0.03333333333333333,
+      "mean_decision_or_timeout_s": 3.908333333333333,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 109
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.95,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 11,
+      "correct": 4,
+      "wrong": 7,
+      "coverage": 0.09166666666666666,
+      "correct_per_trial": 0.03333333333333333,
+      "wrong_per_trial": 0.058333333333333334,
+      "selective_error": 0.6363636363636364,
+      "intended_pick_trials": 90,
+      "correct_picks": 3,
+      "correct_pick_per_intended": 0.03333333333333333,
+      "mean_decision_or_timeout_s": 3.908333333333333,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 109
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.95,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 11,
+      "correct": 4,
+      "wrong": 7,
+      "coverage": 0.09166666666666666,
+      "correct_per_trial": 0.03333333333333333,
+      "wrong_per_trial": 0.058333333333333334,
+      "selective_error": 0.6363636363636364,
+      "intended_pick_trials": 90,
+      "correct_picks": 3,
+      "correct_pick_per_intended": 0.03333333333333333,
+      "mean_decision_or_timeout_s": 3.908333333333333,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 109
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.95,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 11,
+      "correct": 4,
+      "wrong": 7,
+      "coverage": 0.09166666666666666,
+      "correct_per_trial": 0.03333333333333333,
+      "wrong_per_trial": 0.058333333333333334,
+      "selective_error": 0.6363636363636364,
+      "intended_pick_trials": 90,
+      "correct_picks": 3,
+      "correct_pick_per_intended": 0.03333333333333333,
+      "mean_decision_or_timeout_s": 3.908333333333333,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 109
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.95,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 11,
+      "correct": 4,
+      "wrong": 7,
+      "coverage": 0.09166666666666666,
+      "correct_per_trial": 0.03333333333333333,
+      "wrong_per_trial": 0.058333333333333334,
+      "selective_error": 0.6363636363636364,
+      "intended_pick_trials": 90,
+      "correct_picks": 3,
+      "correct_pick_per_intended": 0.03333333333333333,
+      "mean_decision_or_timeout_s": 3.908333333333333,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 109
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.975,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 6,
+      "correct": 3,
+      "wrong": 3,
+      "coverage": 0.05,
+      "correct_per_trial": 0.025,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 2,
+      "correct_pick_per_intended": 0.022222222222222223,
+      "mean_decision_or_timeout_s": 3.95,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 114
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.975,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 6,
+      "correct": 3,
+      "wrong": 3,
+      "coverage": 0.05,
+      "correct_per_trial": 0.025,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 2,
+      "correct_pick_per_intended": 0.022222222222222223,
+      "mean_decision_or_timeout_s": 3.95,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 114
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.975,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 6,
+      "correct": 3,
+      "wrong": 3,
+      "coverage": 0.05,
+      "correct_per_trial": 0.025,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 2,
+      "correct_pick_per_intended": 0.022222222222222223,
+      "mean_decision_or_timeout_s": 3.95,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 114
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.975,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 6,
+      "correct": 3,
+      "wrong": 3,
+      "coverage": 0.05,
+      "correct_per_trial": 0.025,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 2,
+      "correct_pick_per_intended": 0.022222222222222223,
+      "mean_decision_or_timeout_s": 3.95,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 114
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 0.975,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 6,
+      "correct": 3,
+      "wrong": 3,
+      "coverage": 0.05,
+      "correct_per_trial": 0.025,
+      "wrong_per_trial": 0.025,
+      "selective_error": 0.5,
+      "intended_pick_trials": 90,
+      "correct_picks": 2,
+      "correct_pick_per_intended": 0.022222222222222223,
+      "mean_decision_or_timeout_s": 3.95,
+      "mean_accepted_decision_s": 3.0,
+      "timeouts": 114
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 1.0,
+      "margin": 0.0,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 1.0,
+      "margin": 0.05,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 1.0,
+      "margin": 0.1,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 1.0,
+      "margin": 0.15,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  },
+  {
+    "config": {
+      "kind": "temporal",
+      "threshold": 1.0,
+      "margin": 0.2,
+      "confirmations": 2
+    },
+    "metrics": {
+      "n": 120,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "coverage": 0.0,
+      "correct_per_trial": 0.0,
+      "wrong_per_trial": 0.0,
+      "selective_error": null,
+      "intended_pick_trials": 90,
+      "correct_picks": 0,
+      "correct_pick_per_intended": 0.0,
+      "mean_decision_or_timeout_s": 4.0,
+      "mean_accepted_decision_s": null,
+      "timeouts": 120
+    }
+  }
+]

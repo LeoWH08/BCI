@@ -1,0 +1,12 @@
+pybullet build time: Jan 29 2025 23:16:28
+{'oracle': {'n': 30, 'successes': 30}, 'vision': {'0': {'n': 30, 'successes': 30, 'diagnostic_mean_xy_error': 0.002383347628417819, 'executed_mean_xy_error': 0.002383347628417819, 'executed_max_xy_error': 0.0039531586161201705}, '0.003': {'n': 30, 'successes': 30, 'diagnostic_mean_xy_error': 0.0024958804829592895, 'executed_mean_xy_error': 0.0024539231085346927, 'executed_max_xy_error': 0.004918667111008818}}, 'missing_target_rejections': 3}
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
+argv[0]=
