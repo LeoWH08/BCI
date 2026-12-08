@@ -4,6 +4,24 @@ A BCI semester engineering project: recorded motor-imagery EEG selects an object
 
 **[Read the complete project report (PDF)](report/main.pdf)** · [LaTeX source](report/main.tex) · [Final experiment protocol](docs/research/PROTOCOL_OPENBMI_FULL.md) · [Final results](outputs/openbmi_full/RESULTS.md)
 
+## Report organization and presentation
+
+The report follows the course grading rubric. The presentation outline is deliberately separate from the detailed report: **[one-page presentation takeaways](report/presentation_takeaways.pdf)** ([LaTeX](report/presentation_takeaways.tex)). It covers the problem and motivation, brief prior work, brief approach, main results, and closing takeaways. No fixed presentation duration was provided.
+
+| Report criterion | Points | Where to find it |
+|---|---:|---|
+| Problem definition and motivation | 10 | Section 1 |
+| Literature review | 10 | Section 2 |
+| Data and signal-processing approach | 10 | Section 3 |
+| Machine-learning approach | 10 | Section 4 |
+| Experimental design | 10 | Section 5 |
+| Validation / data-leakage strategy | 10 | Section 6 |
+| Results | 20 | Section 7 |
+| Discussion | 15 | Section 8 |
+| Technical writing and organization | 5 | Consistent definitions, captions, references, evidence appendices, and Section 9 takeaways |
+
+Development-stage details, reproducibility instructions, per-user scores, and the evidence map are in the appendices. The main results distinguish EEG classification, correct/wrong/abstained decisions, and measured robot execution.
+
 ## Main result: complete 54-user OpenBMI cohort
 
 Users 01–36 select methods/hyperparameters; users 37–54 provide independent confirmation. Each user has a separately trained decoder. All 200 first-day trials are used for initial training, all 100 second-day training trials are available for adaptation, and all 100 second-day test trials remain held out. The final score is on **18 users / 1,800 trials**, not on all 54 users.

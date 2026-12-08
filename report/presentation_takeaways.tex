@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,booktabs}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}
+{\large\bfseries EEG-Guided Robotic Manipulation}\par
+\small Presentation takeaways and short speaking outline
+\end{center}
+
+\textbf{1. Problem and why it matters.}
+We want a user to select a target through motor-imagery EEG and let a robotic arm perform the grasp and placement. The key difficulty is selecting the right target: a perfectly executed grasp can still be the wrong action if the EEG intent was decoded incorrectly.
+
+\textbf{2. Very brief prior work.}
+Shared-control BCIs let a robot handle motion execution. BCI adaptation addresses differences across users and sessions, while confidence rejection reduces uncertain commands. These ideas motivate our system; our question is how to use the same user's labeled data most effectively for cross-day intent recognition.
+
+\textbf{3. How we tackled it.}
+We built a recorded-EEG replay, intent-decoding, RGB-D localization, and Panda pick-and-place pipeline. Early tests showed that temporal stability can still produce wrong predictions. We then compared personal output calibration, full decoder retraining, and their combination. All 54 OpenBMI users were included: 36 for development and 18 for independent confirmation. Each confirmation user had separate training/adaptation data and 100 held-out second-day trials.
+
+\textbf{4. Main result: same 1,800 held-out trials, without rejection.}
+\begin{center}\small
+\begin{tabular}{lr}\toprule
+Method & EEG classification accuracy \\\midrule
+First-day model & 63.50\% \\
+Personal output calibration & 65.94\% \\
+Updating plus calibration & 68.39\% \\
+Full retraining with target-day data & \textbf{70.39\%} \\\bottomrule
+\end{tabular}
+\end{center}
+Retraining gives a \textbf{6.89 percentage-point gain}. It changes both data amount and recency, so we cannot attribute the gain entirely to one factor. Rejection can reduce wrong actions, but it also leaves tasks unfinished. Earlier robot experiments demonstrate the working chain; the 1,800-trial result measures EEG decisions, not 1,800 physical robot tasks.
+
+\textbf{5. Takeaways and closing sentence.}
+\begin{itemize}
+\setlength{\itemsep}{0pt}
+\item Measure correct intent separately from physical grasp success.
+\item Stable or calibrated confidence does not automatically fix a wrong class.
+\item With labeled target-day data available, retraining is the strongest tested choice for recognition accuracy.
+\end{itemize}
+\emph{We built the full EEG-to-robot pathway and found that improving the decoder with current-day user data mattered more than output calibration alone.}
+
+\vfill
+{\footnotesize Delivery: focus the largest share of time on the results and these takeaways. Keep historical experiments, parameter details, all-user tables, and extended limitations as backup material. No presentation duration was specified, so this outline does not assume a fixed number of minutes.}
+\end{document}
