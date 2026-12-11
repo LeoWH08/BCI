@@ -13,7 +13,7 @@
 \graphicspath{{figures/}{../outputs/}}
 \title{\textbf{EEG-Guided Robotic Manipulation}\\\large An Engineering Study of Intent Decoding,\\Personal Calibration, and Cross-Day Model Updating}
 \author{Wenhan Liu \quad Bingshuo Qian \quad Yixiang Shen \quad Jay Wang\\\small ML for Brain--Computer Interfaces: Semester Project}
-\date{December 8, 2026}
+\date{December 10, 2026}
 
 \begin{document}
 \maketitle
@@ -285,10 +285,12 @@ For the tested full-label-budget setting, retraining is the strongest default fo
 
 The contribution is a complete BCI-to-manipulation prototype, a separation of intent errors from execution errors, and a reproducible evaluation of user-data allocation. Individual calibration is an established technique applied here, not a claimed new algorithm. The observed retraining gain is useful for this course project, while the absent online user feedback and limited robot scenes restrict broader conclusions.
 
-\section{Conclusion and takeaways}
-We implement EEG-selected robotic pick-and-place and identify intent decoding as the limiting component in the tested scenes. Confidence rejection and temporal consistency cannot by themselves resolve persistent wrong predictions. Personal calibration improves aggregate decisions in some cohorts but is not uniformly effective. In the complete OpenBMI study with a fixed user-specific data budget, retraining with target-day data gives the highest unconditional accuracy, 70.39\%, compared with 63.50\% for the first-day model. The project demonstrates a complete engineering pathway and evidence-based method selection while keeping decoded intent, rejected commands, and actual physical task outcomes distinct.
+\section{Conclusion}\label{sec:conclusion}
+We built an end-to-end recorded-EEG-to-robot prototype in which motor-imagery signals select a target and an autonomous controller carries out RGB-D-guided pick-and-place. Measured manipulation experiments show that completing a grasp is insufficient: the robot must also act on the user's intended target. Intent decoding is the principal bottleneck in the tested scenes.
 
-Three takeaways follow: a robot can execute the wrong decoded goal perfectly; confidence consistency is insufficient to repair that goal; and updating with target-day labels improves unconditional accuracy more than output calibration alone in our controlled comparison. The 70.39\% figure is EEG accuracy, not robot task success.
+Our experiments show why confidence safeguards alone do not solve this problem. Rejection reduces erroneous commands but can leave many correct tasks unfinished, and a temporally stable prediction can still be wrong. Personal calibration provides limited, cohort-dependent gains. In the complete 54-user OpenBMI study, 36 users support development and 18 provide independent confirmation on 1,800 second-day trials. The first-day decoder achieves 63.50\% unconditional accuracy, personal output calibration reaches 65.94\%, updating plus calibration reaches 68.39\%, and full retraining reaches 70.39\%. Thus, using labeled target-day data to retrain the decoder is the strongest tested choice for recognition accuracy, improving it by 6.89 percentage points over the first-day model.
+
+These results support user-specific decoder updating as a practical direction for EEG-guided manipulation, while preserving the distinction between classification, command acceptance, and measured physical task success. The main OpenBMI result evaluates EEG decisions rather than 1,800 executed grasps; increased data amount and target-day relevance also change together. Future work should isolate these effects and test a fixed operating policy in closed-loop task sequences with error recovery. The project establishes a reproducible engineering baseline and a documented comparison of adaptation strategies, rather than a claim of universally reliable online brain control.
 
 \begin{thebibliography}{9}
 \bibitem{cao2021} L. Cao, G. Li, Y. Xu, H. Zhang, X. Shu, and D. Zhang. A brain-actuated robotic arm system using non-invasive hybrid brain--computer interface and shared control strategy. \emph{Journal of Neural Engineering}, 18, 2021. \href{https://doi.org/10.1088/1741-2552/abf8cb}{doi:10.1088/1741-2552/abf8cb}.

@@ -18,7 +18,7 @@ The report follows the course grading rubric. The presentation outline is delibe
 | Validation / data-leakage strategy | 10 | Section 6 |
 | Results | 20 | Section 7 |
 | Discussion | 15 | Section 8 |
-| Technical writing and organization | 5 | Consistent definitions, captions, references, evidence appendices, and Section 9 takeaways |
+| Technical writing and organization | 5 | Consistent definitions, captions, references, evidence appendices, and Section 9 Conclusion |
 
 Development-stage details, reproducibility instructions, per-user scores, and the evidence map are in the appendices. The main results distinguish EEG classification, correct/wrong/abstained decisions, and measured robot execution.
 
