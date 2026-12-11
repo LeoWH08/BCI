@@ -1,0 +1,71 @@
+{
+  "original_spoken_words": 845,
+  "revised_spoken_words": 1154,
+  "planned_finish": "9:40",
+  "timeline": [
+    {
+      "slide": 1,
+      "speaker": 1,
+      "start": "0:00",
+      "end": "0:30",
+      "seconds": 30,
+      "spoken_words": 56
+    },
+    {
+      "slide": 2,
+      "speaker": 1,
+      "start": "0:30",
+      "end": "1:35",
+      "seconds": 65,
+      "spoken_words": 128
+    },
+    {
+      "slide": 3,
+      "speaker": 1,
+      "start": "1:35",
+      "end": "2:20",
+      "seconds": 45,
+      "spoken_words": 96
+    },
+    {
+      "slide": 4,
+      "speaker": 2,
+      "start": "2:20",
+      "end": "4:00",
+      "seconds": 100,
+      "spoken_words": 196
+    },
+    {
+      "slide": 5,
+      "speaker": 3,
+      "start": "4:00",
+      "end": "5:40",
+      "seconds": 100,
+      "spoken_words": 200
+    },
+    {
+      "slide": 6,
+      "speaker": 3,
+      "start": "5:40",
+      "end": "7:00",
+      "seconds": 80,
+      "spoken_words": 150
+    },
+    {
+      "slide": 7,
+      "speaker": 4,
+      "start": "7:00",
+      "end": "8:45",
+      "seconds": 105,
+      "spoken_words": 208
+    },
+    {
+      "slide": 8,
+      "speaker": 4,
+      "start": "8:45",
+      "end": "9:40",
+      "seconds": 55,
+      "spoken_words": 120
+    }
+  ]
+}
