@@ -6,7 +6,9 @@ A BCI semester engineering project: recorded motor-imagery EEG selects an object
 
 ## Report organization and presentation
 
-The report follows the course grading rubric. The presentation outline is deliberately separate from the detailed report: **[one-page presentation takeaways](report/presentation_takeaways.pdf)** ([LaTeX](report/presentation_takeaways.tex)). It covers the problem and motivation, brief prior work, brief approach, main results, and closing takeaways. No fixed presentation duration was provided.
+The report follows the course grading rubric. The presentation outline is deliberately separate from the detailed report: **[one-page presentation takeaways](report/presentation_takeaways.pdf)** ([LaTeX](report/presentation_takeaways.tex)). It covers the problem and motivation, brief prior work, brief approach, main results, and closing takeaways. This is a compact summary; the timed ten-minute deck is linked below.
+
+**Full ten-minute presentation:** [revised editable PPT](presentation/BCI_presentation_revised_10min.pptx), [PDF preview](presentation/BCI_presentation_revised_10min.pdf), and [speaker script](presentation/Speaker_Script_revised_10min.md). This version has 11 main slides and 3 backup slides, explains the algorithms and failed hypotheses, and includes about 1,200 spoken words with a rehearsal target of 9:40. Original and earlier concise versions are retained. Build with `python presentation/build_revised.py` using python-pptx; embedded notes include slide times and four-speaker assignments.
 
 | Report criterion | Points | Where to find it |
 |---|---:|---|
