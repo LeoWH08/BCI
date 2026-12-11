@@ -1,7 +1,7 @@
 # Revised ten-minute presentation
 
 11 main slides + 3 backup slides. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.
-Timings require rehearsal; Sources and delivery instructions are not spoken.
+Each main-slide section below contains the spoken script.
 Main spoken text: 1201 words. Planned finish: 9:40. Data budget and complete-policy comparisons are explained explicitly.
 
 ## Slide 1 — 0:00–0:20 — Speaker 1

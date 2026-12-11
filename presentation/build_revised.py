@@ -286,17 +286,17 @@ for i,r in enumerate(refs):text(s,r,.8,2.12+i*.87,11.8,.75,17)
 
 elapsed=0;timeline=[];markdown=['# Revised ten-minute presentation','',
     '11 main slides + 3 backup slides. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.',
-    'Timings require rehearsal; Sources and delivery instructions are not spoken.','']
+    'Each main-slide section below contains the spoken script.','']
 def stamp(t):return f'{t//60}:{t%60:02d}'
 for i,s in enumerate(P.slides):
     if i<11:
         count=len(re.findall(r"\b\w+(?:[’'-]\w+)*\b",SPEECH[i]));timing=f'{stamp(elapsed)}–{stamp(elapsed+TIMES[i])}'
         timeline.append(dict(slide=i+1,start=stamp(elapsed),end=stamp(elapsed+TIMES[i]),seconds=TIMES[i],speaker=SPEAKERS[i],words=count))
-        note=f'Slide {i+1} | Speaker {SPEAKERS[i]} | {timing}\n\n{SPEECH[i]}\n\nDELIVERY: Explain the diagram instead of reading every line. Timing includes visual pauses and handoffs.\nSOURCES: See the slide footer and project report.'
+        note=f'Slide {i+1} | Speaker {SPEAKERS[i]} | {timing}\n\n{SPEECH[i]}'
         markdown+=[f'## Slide {i+1} — {timing} — Speaker {SPEAKERS[i]}','',SPEECH[i],'']
         elapsed+=TIMES[i]
     else:
-        note='BACKUP ONLY — outside the ten-minute talk.\nUse for questions about validation, individual results, or algorithm references.\nSources: project report and checked-in experiment records.'
+        note='Backup slide — Q&A only.'
     notes(s,note)
 out=HERE/'BCI_presentation_revised_10min.pptx';P.save(out)
 words=sum(r['words'] for r in timeline)
