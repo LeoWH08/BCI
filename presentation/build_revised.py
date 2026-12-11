@@ -20,11 +20,11 @@ TIMES=[20,40,45,55,50,60,40,60,60,45,55,50]
 SPEAKERS=[1,1,1,1,2,2,2,3,3,4,4,4]
 SPEECH=[
 """Hi everyone. We built a system where a person uses EEG to select an object, and a robotic arm picks it up. We then asked how to recognize their intention more accurately when they come back on another day.""",
-"""Let me start with how the system works. We play a recorded EEG trial through our decoder, predict an intention, and decide whether to send that command. The arm then finds and moves the selected cube.
+"""Let me show you the system running. Here we use the first held-out EEG trial from our first confirmation user. Our decoder selects blue, and the arm locates the cube, closes its fingers, lifts it, and places it in the yellow region.
 
-Imagine the person meant red, and we chose blue. The arm could move blue correctly, and we would still count that as a failure because it was the wrong object.
+We have a separate controller for those movements. The EEG model only chooses the target.
 
-We saw this in our experiments. So we focused on improving the decision about which target the person wanted.""",
+So we check two things: did the arm move the cube successfully, and did it choose the object the person wanted? This example gets both right. Across users, recognizing the intended target was our main difficulty.""",
 """To work on that, we looked at three ideas from earlier research.
 
 First, we have methods like CSP. We combine signals from different electrodes and look for patterns whose variation helps distinguish imagined movements. We also considered covariance features, which describe how signals from different electrodes change together.
@@ -145,14 +145,20 @@ text(s,'How should we use a returning user’s\n100 new labeled EEG trials?',.73
 picture(s,Path('outputs/research/demo/camera_detection.png'),9.0,2.25,3.55)
 
 # 2: implemented embodiment, not just a classifier benchmark.
-s=slide('System and motivation','The arm can grasp correctly—and still act on the wrong goal',source='PhysioNet RGB-D implementation; report §§1, 3.3, 7.4')
+s=slide('System and motivation','From recorded EEG to an executed pick-and-place',source='Demo: OpenBMI S037, Day 2, first held-out trial; actual model inference + Panda physics rollout')
 for x,title,detail in [( .7,'EEG replay','Recorded motor imagery'),(3.75,'Intent decoder','Predict the intended class'),(6.8,'Decision policy','Execute or abstain'),(9.85,'Robot controller','Locate → grasp → place')]:
     box(s,title,detail,x,2.25,2.7,1.3)
     if x<9.8:arrow(s,x+2.73,2.64,.3)
-picture(s,Path('outputs/research/demo/first_accepted_pick.png'),.8,3.95,4.4)
+movie=HERE/'media/eeg_to_robot_demo.mp4'
+if movie.exists():
+    s.shapes.add_movie(str(movie),Inches(.8),Inches(3.70),Inches(4.4),Inches(2.475),
+        poster_frame_image=str(HERE/'media/eeg_poster.png'),mime_type='video/mp4')
+    text(s,'Click video to play · recorded EEG replay',.85,6.21,5.35,.25,12,MUTED)
+else:
+    picture(s,Path('outputs/research/demo/first_accepted_pick.png'),.8,3.95,4.4)
 text(s,'Two different outcomes',6.45,4.0,5.7,.5,24,BLUE,True)
 text(s,'Physical success: the cube reaches the destination.\nIntent success: it is the cube the user meant.',6.45,4.75,5.7,1.35,22)
-tag(s,'Main bottleneck in our scenes: target selection, not the motion routine.')
+tag(s,'The EEG decoder chooses the target; the autonomous controller executes the movement.',y=6.50)
 
 # 3: actual related algorithms, their scope and limits.
 s=slide('What has already been done?','Three established ideas motivated our choices',source='Vidaurre et al., 2011; Guo et al., 2017; Suurmeijer et al., 2025; report §2')

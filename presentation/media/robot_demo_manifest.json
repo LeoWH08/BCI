@@ -1,0 +1,290 @@
+[
+  {
+    "mode": "scripted",
+    "video": "robot_pick_place.mp4",
+    "command": "red",
+    "evidence": {
+      "input": "Scripted red target; no EEG",
+      "selection_rule": "Fixed command, independent of EEG"
+    },
+    "robot": {
+      "command": "red",
+      "kind": "pick_place",
+      "success": true,
+      "executed": true,
+      "perception": {
+        "source": "rgbd",
+        "estimated_xyz": [
+          0.47065459262999393,
+          -0.1795738184427501,
+          0.024832190274924032
+        ],
+        "pixels": 407,
+        "spread": 0.04988158720673738
+      },
+      "action_simulation_s": 12.9,
+      "lifted": true,
+      "lift_z": 0.2779778285546775,
+      "finger_contacts": [
+        2,
+        1
+      ],
+      "final_xyz": [
+        0.37557678721709414,
+        0.37391106280130765,
+        0.024989563808485216
+      ],
+      "target_xyz": [
+        0.38,
+        0.36,
+        0.025
+      ],
+      "final_speed": 4.361209501733172e-15,
+      "remaining_robot_contacts": 0,
+      "simulation_s": 14.025,
+      "trace": [
+        {
+          "stage": "approach",
+          "simulation_s": 1.125,
+          "object_xyz": [
+            0.46705365423639394,
+            -0.18092915452051797,
+            0.024989605330935343
+          ]
+        },
+        {
+          "stage": "descend",
+          "simulation_s": 2.575,
+          "object_xyz": [
+            0.4670536489767276,
+            -0.18092915724588093,
+            0.024989601319051688
+          ]
+        },
+        {
+          "stage": "close",
+          "simulation_s": 3.825,
+          "object_xyz": [
+            0.4670536479519781,
+            -0.18092915747679097,
+            0.024989600485105307
+          ]
+        },
+        {
+          "stage": "lift",
+          "simulation_s": 4.825,
+          "object_xyz": [
+            0.46652726905241665,
+            -0.1760688634977423,
+            0.024989152113987265
+          ]
+        },
+        {
+          "stage": "transfer",
+          "simulation_s": 6.575,
+          "object_xyz": [
+            0.46652290926358364,
+            -0.17377200109398053,
+            0.2779778285546775
+          ]
+        },
+        {
+          "stage": "lower",
+          "simulation_s": 8.825,
+          "object_xyz": [
+            0.3758704486982462,
+            0.37487961424070526,
+            0.27798316245889476
+          ]
+        },
+        {
+          "stage": "release",
+          "simulation_s": 10.575,
+          "object_xyz": [
+            0.3758752183011644,
+            0.3747145290583085,
+            0.03299106099339533
+          ]
+        },
+        {
+          "stage": "retreat",
+          "simulation_s": 11.325,
+          "object_xyz": [
+            0.3757598397582016,
+            0.3737161039894011,
+            0.025352071732085514
+          ]
+        },
+        {
+          "stage": "success",
+          "simulation_s": 13.775,
+          "object_xyz": [
+            0.37557678721709414,
+            0.37391106280130765,
+            0.024989563808485216
+          ]
+        }
+      ]
+    },
+    "rendering": "Custom presentation camera/labels; unchanged PandaWorld execution and physics."
+  },
+  {
+    "mode": "eeg",
+    "video": "eeg_to_robot_demo.mp4",
+    "command": "blue",
+    "evidence": {
+      "input": "Actual OpenBMI EEG windows and saved 300-trial decoder",
+      "subject": 37,
+      "day": 2,
+      "index": 0,
+      "selection_rule": "First confirmation user, first test trial. No correctness filtering.",
+      "window_probabilities": [
+        [
+          0.0003470223296170305,
+          0.999652977670383
+        ],
+        [
+          0.009584877748617715,
+          0.9904151222513823
+        ],
+        [
+          0.0005934339405456734,
+          0.9994065660594543
+        ],
+        [
+          0.0042391527796327155,
+          0.9957608472203673
+        ]
+      ],
+      "final_probabilities": [
+        0.0036911216996032836,
+        0.9963088783003967
+      ],
+      "prediction": 1,
+      "model_sha256": "14ed74c035afeda6dc6b9a33a2906587e5930da3e0963f323f78868d76b6c034",
+      "caveat": "Recorded window replay before robot motion; not live EEG or feedback control.",
+      "true_label": 1,
+      "intent_correct": true
+    },
+    "robot": {
+      "command": "blue",
+      "kind": "pick_place",
+      "success": true,
+      "executed": true,
+      "perception": {
+        "source": "rgbd",
+        "estimated_xyz": [
+          0.46373887825973437,
+          -0.021950143987746702,
+          0.024832152379678195
+        ],
+        "pixels": 359,
+        "spread": 0.04705518401562181
+      },
+      "action_simulation_s": 12.9,
+      "lifted": true,
+      "lift_z": 0.27797630657779276,
+      "finger_contacts": [
+        1,
+        1
+      ],
+      "final_xyz": [
+        0.37794489574214235,
+        0.3740199907970704,
+        0.024989681690098818
+      ],
+      "target_xyz": [
+        0.38,
+        0.36,
+        0.025
+      ],
+      "final_speed": 9.20097331658177e-15,
+      "remaining_robot_contacts": 0,
+      "simulation_s": 16.025,
+      "trace": [
+        {
+          "stage": "approach",
+          "simulation_s": 3.125,
+          "object_xyz": [
+            0.46143557594094087,
+            -0.022321729673302416,
+            0.02498960089320222
+          ]
+        },
+        {
+          "stage": "descend",
+          "simulation_s": 4.575,
+          "object_xyz": [
+            0.461435573700702,
+            -0.022321730729576328,
+            0.02498959918829331
+          ]
+        },
+        {
+          "stage": "close",
+          "simulation_s": 5.825,
+          "object_xyz": [
+            0.4614355728496044,
+            -0.022321730907231142,
+            0.024989598495499355
+          ]
+        },
+        {
+          "stage": "lift",
+          "simulation_s": 6.825,
+          "object_xyz": [
+            0.4614355703054365,
+            -0.02223874742407172,
+            0.024989603312064276
+          ]
+        },
+        {
+          "stage": "transfer",
+          "simulation_s": 8.575,
+          "object_xyz": [
+            0.46143585819203775,
+            -0.022364089780011333,
+            0.27797630657779276
+          ]
+        },
+        {
+          "stage": "lower",
+          "simulation_s": 10.825,
+          "object_xyz": [
+            0.3776988598700668,
+            0.3750337896197274,
+            0.2779829429182852
+          ]
+        },
+        {
+          "stage": "release",
+          "simulation_s": 12.575,
+          "object_xyz": [
+            0.3777044505690531,
+            0.375030025224551,
+            0.03298943504137778
+          ]
+        },
+        {
+          "stage": "retreat",
+          "simulation_s": 13.325,
+          "object_xyz": [
+            0.3779879812179327,
+            0.37386270915003134,
+            0.02518931968770435
+          ]
+        },
+        {
+          "stage": "success",
+          "simulation_s": 15.775,
+          "object_xyz": [
+            0.37794489574214235,
+            0.3740199907970704,
+            0.024989681690098818
+          ]
+        }
+      ]
+    },
+    "rendering": "Custom presentation camera/labels; unchanged PandaWorld execution and physics."
+  }
+]

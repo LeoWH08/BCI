@@ -37,7 +37,16 @@ Users 01–36 select methods/hyperparameters; users 37–54 provide independent 
 
 Retraining improves unconditional accuracy by 6.89 percentage points. This changes both sample count and recency, so the experiment does not isolate their causal contributions. Gated policies trade correct commands against wrong commands and abstentions; they should not be compared using accepted accuracy alone. Earlier four-user gains did not consistently survive a 30-user extension; the report includes those negative results.
 
-The 1,800 OpenBMI trials are **EEG decision evaluations**, not 1,800 measured robot executions. Earlier PhysioNet cohorts have measured simulated physical outcomes. The implementation is cued recorded-EEG replay, with static post-replay EEG panels in videos; it is not live acquisition or concurrent interactive EEG control.
+The 1,800 OpenBMI trials are **EEG decision evaluations**, not 1,800 measured robot executions. Earlier PhysioNet cohorts have measured simulated physical outcomes. The implementation uses cued recorded-EEG replay. The new demonstration below also connects an actual held-out OpenBMI prediction to a measured robot rollout; it does not use live acquisition or concurrent interactive EEG control.
+
+## Watch the robot execute
+
+- **[Robot pick-and-place video](presentation/media/robot_pick_place.mp4):** a fixed red target command, independent of EEG, demonstrates the autonomous motion controller.
+- **[Recorded EEG → robot video](presentation/media/eeg_to_robot_demo.mp4):** the saved decoder predicts blue from S037's first held-out Day 2 trial, then the robot grasps that cube and places it in the yellow destination. Both physical execution and the intended target match succeed in this example. It is the first confirmation user and first test trial, selected without filtering for correctness.
+
+Both videos play at the recorded simulation rate. The controller locates the cube with RGB-D observations, then performs approach, finger closure, lift, transfer, release, and retreat. The cube moves through simulated contact and friction. The EEG module selects the target; the motion routine is a separate controller. This demonstrates system integration, rather than a learned robotic policy or a new cohort-wide success estimate. Slide 2 of the revised PPT embeds the EEG-to-robot video; the PDF displays its poster frame.
+
+[Rollout evidence and predictions](presentation/media/robot_demo_manifest.json) record the model hash, window scores, physical contacts, lift height, and final position. To reproduce, run `PYTHONPATH=src python scripts/record_robot_demo.py --workspace /path/to/EEGcontrol` in the project environment, with the cached S037 EEG and saved decoder available in that workspace. The presentation camera changes only rendering; control and physics use `src/eegcontrol/robot.py` unchanged.
 
 ![Main accuracy results](report/figures/final_accuracy.png)
 

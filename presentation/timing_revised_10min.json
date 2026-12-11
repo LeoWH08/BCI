@@ -1,7 +1,7 @@
 {
   "main_slides": 12,
   "backup_slides": 0,
-  "spoken_words": 1192,
+  "spoken_words": 1200,
   "planned_finish": "9:40",
   "timeline": [
     {
@@ -18,7 +18,7 @@
       "end": "1:00",
       "seconds": 40,
       "speaker": 1,
-      "words": 85
+      "words": 93
     },
     {
       "slide": 3,

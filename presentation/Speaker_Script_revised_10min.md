@@ -2,7 +2,7 @@
 
 12 presentation slides, with no backup pages. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.
 Each main-slide section below contains the spoken script.
-Main spoken text: 1192 words. Planned finish: 9:40. Data budget and complete-policy comparisons are explained explicitly.
+Main spoken text: 1200 words. Planned finish: 9:40. Data budget and complete-policy comparisons are explained explicitly.
 
 ## Slide 1 — 0:00–0:20 — Speaker 1
 
@@ -10,11 +10,11 @@ Hi everyone. We built a system where a person uses EEG to select an object, and 
 
 ## Slide 2 — 0:20–1:00 — Speaker 1
 
-Let me start with how the system works. We play a recorded EEG trial through our decoder, predict an intention, and decide whether to send that command. The arm then finds and moves the selected cube.
+Let me show you the system running. Here we use the first held-out EEG trial from our first confirmation user. Our decoder selects blue, and the arm locates the cube, closes its fingers, lifts it, and places it in the yellow region.
 
-Imagine the person meant red, and we chose blue. The arm could move blue correctly, and we would still count that as a failure because it was the wrong object.
+We have a separate controller for those movements. The EEG model only chooses the target.
 
-We saw this in our experiments. So we focused on improving the decision about which target the person wanted.
+So we check two things: did the arm move the cube successfully, and did it choose the object the person wanted? This example gets both right. Across users, recognizing the intended target was our main difficulty.
 
 ## Slide 3 — 1:00–1:45 — Speaker 1
 
