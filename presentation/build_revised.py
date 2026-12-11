@@ -19,61 +19,81 @@ FONT='Liberation Sans'
 TIMES=[20,45,45,55,55,65,75,65,50,60,45]
 SPEAKERS=[1,1,1,1,2,2,3,3,4,4,4]
 SPEECH=[
-"""Our project uses motor-imagery EEG to select a target for a robotic arm. The robot can perform the grasp, but only if we decode the right intention. We investigate how to improve that decision when the same user returns on another day.""",
-"""This is the complete engineering pathway. Recorded EEG is replayed, a classifier predicts an intention, and a decision policy either issues a target command or waits. The robot locates the selected cube using RGB and depth, then grasps, transfers, and releases it.
+"""Hi everyone. We built a system where a person uses EEG to select an object, and a robotic arm picks it up. We then asked how to recognize their intention more accurately when they come back on another day.""",
+"""Let me start with how the system works. We take a recorded EEG trial and play it through our decoder. We get a predicted intention, choose whether to send that command, and then let the arm find and move the selected cube.
 
-The distinction at the bottom is essential. A successful grasp does not prove successful brain control: the arm can move the wrong object perfectly. Our earlier physical experiments showed that execution was reliable in these simple scenes, while target selection was much weaker. That made intent decoding the main problem to study.""",
-"""Three established ideas guided us. First, spatial-feature methods such as CSP emphasize EEG patterns whose variance differs between imagined movements. Our later decoder represents how EEG channels vary together using covariance features.
+Now, imagine the person meant the red cube, and our decoder chose blue. The arm might pick up the blue cube and place it correctly. We would still count that as a failure, because we moved the wrong object.
 
-Second, temperature scaling adjusts the confidence of a trained classifier. Temperature alone cannot change which class ranks first. A class-specific bias can change that ranking.
+We saw this problem in our experiments. So we focused on improving the decision about which target the person wanted.""",
+"""To work on that, we looked at three ideas from earlier research.
 
-Third, BCI adaptation updates the classifier using a user's newer signals. This is different from correcting its output scores. Prior research motivates all three approaches; our contribution is comparing them within a working EEG-to-robot system under controlled data budgets.""",
-"""Here is the actual decoder, rather than just its name. We first retain the sensorimotor frequency band and extract four overlapping two-second windows. These observations all belong to one trial.
+First, we have methods like CSP. We combine signals from different electrodes and look for patterns whose variation helps distinguish imagined movements. We also considered covariance features, which describe how signals from different electrodes change together.
 
-For each window, a covariance matrix describes channel variation and co-variation. We regularize that estimate, normalize it, and take a matrix logarithm to obtain numerical features. Logistic regression then maps those features to class scores. The four window predictions are averaged at four seconds.
+Then we have calibration. We keep a trained model and adjust the scores it gives us. We will explain that with an example shortly.
 
-In an early matched four-user PhysioNet experiment, this representation achieved thirty-seven point five percent, compared with twenty-five percent for CSP. That preliminary result motivated using the covariance decoder in later comparisons. It is four-class evidence, not directly comparable with the final binary scores.""",
-"""Once the pipeline worked, we tried to avoid wrong commands by waiting for more consistent evidence. The hypothesis was that an uncertain intention might become clearer over time.
+And we also have adaptation, where we use newer EEG data to update the model itself.
 
-On a new four-user cohort, however, the fixed confidence gate produced twenty-eight correct and forty-nine wrong decisions. Temporal accumulation produced twenty-nine correct and fifty-five wrong. It decided earlier, but did not improve reliability.
+We wanted to compare these ideas in our system.""",
+"""Here is how we made a prediction. We filter the recording and take four overlapping windows, each two seconds long.
 
-The diagnostic on the right explains why. Sixty-six trials predicted the same class across all four windows, yet forty-four were wrong. The model was stable, but stably wrong. So adding more confirmation rules was not enough. We needed to correct user-specific score bias or change the underlying decoder.""",
-"""That failure leads to the distinction illustrated here. Output calibration leaves the trained decoder fixed. It transforms the scores using a temperature and optional class bias. Temperature can soften overconfidence; bias can change the relative preference for left versus right.
+For each window, we calculate a covariance matrix. If you look at the small example here, the diagonal tells us how much each channel varies. The other entries tell us how the two channels vary together.
 
-Retraining takes a different route. It uses the newly labeled EEG to refit the feature standardization and classifier weights, changing the mapping from EEG features to intention.
+We normalize and transform that matrix, then feed the resulting numbers into logistic regression. At four seconds, we average the four predictions.
 
-Our question is therefore how to allocate the same one hundred new labels. We can use all one hundred for calibration, split them fifty-fifty between model updating and calibration, or use all one hundred for retraining. In every case, the original two hundred training trials remain available. This separates three uses of the same labeling effort, rather than rewarding one method simply for receiving more target-day labels.""",
-"""We tested this on the complete fifty-four-person OpenBMI cohort, recorded on two days. There are two separate levels of data splitting.
+We first compared this with CSP on four users. We got thirty-seven point five percent, compared with twenty-five percent for CSP. That encouraged us to keep this decoder. We compare those early four-class scores only with each other.""",
+"""Once we had that working, we asked: what if we wait a little and look for the same prediction several times? Maybe that would help us avoid acting on an uncertain result.
 
-At the user level, thirty-six participants are used to select settings, and eighteen are held out for final confirmation. At the sample level, every participant, including those eighteen, has their own training data. We use all two hundred Day One trials for the initial model, one hundred Day Two trials for adaptation, and a separate one hundred Day Two trials for testing.
+We tried it on four new users. With our fixed gate, we got twenty-eight correct decisions and forty-nine wrong ones. When we accumulated predictions over time, we got twenty-nine correct and fifty-five wrong.
 
-No target test trial is used for fitting or threshold selection. Overlapping windows stay with their parent trial. Calibration uses trial-level cross-fitting, and its personal threshold uses calibration labels only.
+So we looked more closely. In sixty-six trials, the model chose the same class in all four windows. Forty-four of those were wrong.
 
-The confirmation result is therefore eighteen hundred test trials from eighteen people. It is user-specific cross-day decoding, not zero-shot decoding of an untrained person. All adaptation arms have three hundred non-test labels in total.""",
-"""For this result, every model answers every trial. The score is ordinary left-versus-right classification accuracy; no method can improve its score by rejecting difficult examples.
+That meant we could keep getting the same answer without getting closer to the right answer. This led us to try correcting the scores and updating the decoder.""",
+"""Let me explain what we mean by those two options.
 
-The Day One model reaches sixty-three point five percent. Personal output calibration reaches sixty-five point nine four. Updating plus calibration reaches sixty-eight point three nine. Full retraining reaches seventy point three nine percent.
+For calibration, we keep the decoder we already trained. Suppose it gives left a higher score than right. If we only change the temperature, we can make the scores closer together or further apart. We cannot make right overtake left. If we also learn a bias for each class, then we can change which one comes first.
 
-The gain over the Day One model is six point eight nine percentage points. The equal-budget comparison is between the last three bars: full retraining is about four point four points above calibration alone.
+For retraining, we go back to the EEG examples and their labels. We use them to fit the model again, so it can learn a different way to recognize left and right.
 
-This supports updating the decoder as the strongest tested use of the new labels. It does not prove that calibration is useless, or that seventy percent is sufficient for dependable robotic use. It tells us which strategy worked best under this protocol.""",
-"""We also checked individuals rather than reporting only the average. Each dot is one person's accuracy change after full retraining. Fourteen improved, two tied, and two declined.
+We compared three choices for the same one hundred new labels: use them all for calibration, split them fifty-fifty, or use them all for retraining. We also kept the original two hundred training trials available.""",
+"""We used OpenBMI, with fifty-four people recorded on two days.
 
-The largest gains were twenty-nine percentage points. One declining participant moved from sixty-one to fifty-six percent. Those outcomes are retained in the analysis.
+We used thirty-six people to choose our settings. Then we evaluated those settings on the other eighteen people.
 
-Paired participant bootstrap intervals put the average retraining gain at roughly three to eleven percentage points. Calibration alone has an interval that includes zero, so its smaller gain is less clear.
+Within each person, we also kept the data separate. We trained on two hundred trials from Day One. We had one hundred trials from Day Two for updating or calibration. Then we tested on a separate one hundred Day Two trials.
 
-There is also an unresolved mechanism: retraining adds more data and more recent data simultaneously. A fixed-count comparison is needed before attributing the benefit entirely to adapting across days.""",
-"""For a robot interface, we must also ask whether to execute uncertain predictions. The first row uses full retraining and always answers. It makes twelve hundred sixty-seven correct and five hundred thirty-three wrong decisions.
+So, even for those eighteen test users, we trained a model using their own training data. We did not use their final test trials to train it or choose thresholds.
 
-The second row combines updating, calibration, and a gate. It makes one thousand eighty correct decisions, four hundred forty-nine wrong decisions, and skips two hundred seventy-one trials.
+We also kept each trial's windows together, to avoid training and testing on overlapping EEG.
 
-That is eighty-four fewer wrong commands, but also one hundred eighty-seven fewer correct commands. These are two complete policies with different models and thresholds, not a clean gate-only ablation.
+This gave us eighteen hundred held-out trials for each method.""",
+"""Now we can look at the main result. On this slide, every model has to choose left or right for every trial. We are not skipping any trials.
 
-If an incorrect movement is costly and the user can retry, that tradeoff may be worthwhile. If skipped trials prevent task completion, it may not. We therefore keep correct, wrong, and abstained decisions visible together. These large-cohort counts measure EEG decisions; they are not eighteen hundred physical robot trials.""",
-"""We built an EEG-to-robot pathway and identified intention decoding as its bottleneck. Temporal consistency did not repair stable errors. Personal calibration had limited gains, while full retraining gave the strongest accuracy at the same target-day label budget.
+With the Day One model, we got sixty-three point five percent. With calibration, we got sixty-five point nine four. With updating and calibration together, we got sixty-eight point three nine. And with full retraining, we got seventy point three nine.
 
-Gating reduced wrong commands but also lost correct commands. A useful next experiment would hold training count fixed and vary data recency, followed by closed-loop manipulation with retries. Our practical takeaway is to update the intention decoder with current-day user data before adding motion-control complexity. Thank you."""
+That is six point eight nine percentage points above the original model. If we compare retraining with calibration alone, the difference is about four point four points.
+
+So, with these data, we got the best accuracy by using the new labels to retrain the model. We then checked whether that improvement was shared across users.""",
+"""Here, each dot is one person. It shows how their accuracy changed after retraining.
+
+We had fourteen people improve, two stay the same, and two get worse. For example, one person went from fifty to seventy-nine percent. Another went from sixty-one down to fifty-six.
+
+We also repeatedly resampled the participants to estimate how much the average gain could vary. For retraining, the interval was about three to eleven percentage points. For calibration alone, it included zero, so that smaller gain was less clear.
+
+There is still something we cannot separate here. We gave the model more data, and those data were also more recent. We need another comparison to work out how much each of those helped.""",
+"""We also asked what to do when the model is unsure. Should we send the command, or wait?
+
+In the first row, we always give an answer. We have twelve hundred sixty-seven correct decisions and five hundred thirty-three wrong ones.
+
+In the second row, we use the combined model and only send a command when it passes a confidence threshold. We have one thousand eighty correct, four hundred forty-nine wrong, and two hundred seventy-one skipped trials.
+
+So we avoid eighty-four wrong commands, and we also lose one hundred eighty-seven correct ones. Whether that is useful depends on how costly a wrong action is and whether the person can retry.
+
+Also, we changed both the model and the threshold between these rows. We cannot say the gate alone caused the difference. These are EEG decision counts; we tested the robot separately.""",
+"""So, to wrap up, we built a system where EEG selects a target and the arm moves it. The main difficulty was recognizing the target the person wanted.
+
+We tried waiting for consistent predictions, correcting the scores, and updating the model. With the same new-label budget, we got the highest accuracy from full retraining. We also saw why we need to count skipped trials when we judge a gate.
+
+Next, we would keep the training count fixed and change how recent the data are. We would also test robot tasks with retries. Thank you."""
 ]
 
 
