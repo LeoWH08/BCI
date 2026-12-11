@@ -6,7 +6,7 @@ A BCI semester engineering project: recorded motor-imagery EEG selects an object
 
 ## Report organization and presentation
 
-The report follows the course grading rubric. The presentation outline is deliberately separate from the detailed report: **[one-page presentation takeaways](report/presentation_takeaways.pdf)** ([LaTeX](report/presentation_takeaways.tex)). It covers the problem and motivation, brief prior work, brief approach, main results, and closing takeaways. This is a compact summary; the timed ten-minute deck is linked below.
+The concise seven-page report follows the course grading rubric and includes a conclusion and team collaboration section. The presentation outline is deliberately separate from the detailed report: **[one-page presentation takeaways](report/presentation_takeaways.pdf)** ([LaTeX](report/presentation_takeaways.tex)). It covers the problem and motivation, brief prior work, brief approach, main results, and closing takeaways. This is a compact summary; the timed ten-minute deck is linked below.
 
 **Full ten-minute presentation:** [revised editable PPT](presentation/BCI_presentation_revised_10min.pptx), [PDF preview](presentation/BCI_presentation_revised_10min.pdf), and [speaker script](presentation/Speaker_Script_revised_10min.md). This version has 12 presentation slides and no backup pages. It explains the algorithms and failed hypotheses, includes a dedicated improvement-path slide and a quantitative conclusion, and contains about 1,200 spoken words with a rehearsal target of 9:40. Original and earlier concise versions are retained. Build with `python presentation/build_revised.py` using python-pptx; embedded notes include slide times and four-speaker assignments, without delivery directions or source sections.
 
@@ -22,7 +22,7 @@ The report follows the course grading rubric. The presentation outline is delibe
 | Discussion | 15 | Section 8 |
 | Technical writing and organization | 5 | Consistent definitions, captions, references, evidence appendices, and Section 9 Conclusion |
 
-Development-stage details, reproducibility instructions, per-user scores, and the evidence map are in the appendices. The main results distinguish EEG classification, correct/wrong/abstained decisions, and measured robot execution.
+The report focuses on the problem, related work, methods, evaluation boundaries, main results, and takeaways. Detailed development records, per-user results, and reproducibility materials remain in the repository rather than report appendices. The main results distinguish EEG classification, correct/wrong/abstained decisions, and measured robot execution.
 
 ## Main result: complete 54-user OpenBMI cohort
 
