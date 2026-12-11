@@ -1,7 +1,7 @@
 {
-  "main_slides": 11,
-  "backup_slides": 3,
-  "spoken_words": 1201,
+  "main_slides": 12,
+  "backup_slides": 0,
+  "spoken_words": 1192,
   "planned_finish": "9:40",
   "timeline": [
     {
@@ -15,82 +15,90 @@
     {
       "slide": 2,
       "start": "0:20",
-      "end": "1:05",
-      "seconds": 45,
+      "end": "1:00",
+      "seconds": 40,
       "speaker": 1,
-      "words": 101
+      "words": 85
     },
     {
       "slide": 3,
-      "start": "1:05",
-      "end": "1:50",
+      "start": "1:00",
+      "end": "1:45",
       "seconds": 45,
       "speaker": 1,
       "words": 97
     },
     {
       "slide": 4,
-      "start": "1:50",
-      "end": "2:45",
+      "start": "1:45",
+      "end": "2:40",
       "seconds": 55,
       "speaker": 1,
       "words": 116
     },
     {
       "slide": 5,
-      "start": "2:45",
-      "end": "3:40",
-      "seconds": 55,
+      "start": "2:40",
+      "end": "3:30",
+      "seconds": 50,
       "speaker": 2,
       "words": 116
     },
     {
       "slide": 6,
-      "start": "3:40",
-      "end": "4:45",
-      "seconds": 65,
+      "start": "3:30",
+      "end": "4:30",
+      "seconds": 60,
       "speaker": 2,
       "words": 134
     },
     {
       "slide": 7,
-      "start": "4:45",
-      "end": "6:00",
-      "seconds": 75,
-      "speaker": 3,
-      "words": 124
+      "start": "4:30",
+      "end": "5:10",
+      "seconds": 40,
+      "speaker": 2,
+      "words": 85
     },
     {
       "slide": 8,
-      "start": "6:00",
-      "end": "7:05",
-      "seconds": 65,
+      "start": "5:10",
+      "end": "6:10",
+      "seconds": 60,
       "speaker": 3,
-      "words": 123
+      "words": 101
     },
     {
       "slide": 9,
-      "start": "7:05",
-      "end": "7:55",
-      "seconds": 50,
-      "speaker": 4,
-      "words": 117
+      "start": "6:10",
+      "end": "7:10",
+      "seconds": 60,
+      "speaker": 3,
+      "words": 97
     },
     {
       "slide": 10,
-      "start": "7:55",
-      "end": "8:55",
-      "seconds": 60,
+      "start": "7:10",
+      "end": "7:55",
+      "seconds": 45,
       "speaker": 4,
-      "words": 140
+      "words": 92
     },
     {
       "slide": 11,
-      "start": "8:55",
-      "end": "9:40",
-      "seconds": 45,
+      "start": "7:55",
+      "end": "8:50",
+      "seconds": 55,
       "speaker": 4,
-      "words": 94
+      "words": 120
+    },
+    {
+      "slide": 12,
+      "start": "8:50",
+      "end": "9:40",
+      "seconds": 50,
+      "speaker": 4,
+      "words": 110
     }
   ]
 }

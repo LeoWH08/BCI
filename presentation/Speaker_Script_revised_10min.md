@@ -1,22 +1,22 @@
 # Revised ten-minute presentation
 
-11 main slides + 3 backup slides. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.
+12 presentation slides, with no backup pages. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.
 Each main-slide section below contains the spoken script.
-Main spoken text: 1201 words. Planned finish: 9:40. Data budget and complete-policy comparisons are explained explicitly.
+Main spoken text: 1192 words. Planned finish: 9:40. Data budget and complete-policy comparisons are explained explicitly.
 
 ## Slide 1 — 0:00–0:20 — Speaker 1
 
 Hi everyone. We built a system where a person uses EEG to select an object, and a robotic arm picks it up. We then asked how to recognize their intention more accurately when they come back on another day.
 
-## Slide 2 — 0:20–1:05 — Speaker 1
+## Slide 2 — 0:20–1:00 — Speaker 1
 
-Let me start with how the system works. We take a recorded EEG trial and play it through our decoder. We get a predicted intention, choose whether to send that command, and then let the arm find and move the selected cube.
+Let me start with how the system works. We play a recorded EEG trial through our decoder, predict an intention, and decide whether to send that command. The arm then finds and moves the selected cube.
 
-Now, imagine the person meant the red cube, and our decoder chose blue. The arm might pick up the blue cube and place it correctly. We would still count that as a failure, because we moved the wrong object.
+Imagine the person meant red, and we chose blue. The arm could move blue correctly, and we would still count that as a failure because it was the wrong object.
 
-We saw this problem in our experiments. So we focused on improving the decision about which target the person wanted.
+We saw this in our experiments. So we focused on improving the decision about which target the person wanted.
 
-## Slide 3 — 1:05–1:50 — Speaker 1
+## Slide 3 — 1:00–1:45 — Speaker 1
 
 To work on that, we looked at three ideas from earlier research.
 
@@ -28,7 +28,7 @@ And we also have adaptation, where we use newer EEG data to update the model its
 
 We wanted to compare these ideas in our system.
 
-## Slide 4 — 1:50–2:45 — Speaker 1
+## Slide 4 — 1:45–2:40 — Speaker 1
 
 Here is how we made a prediction. We filter the recording and take four overlapping windows, each two seconds long.
 
@@ -38,7 +38,7 @@ We normalize and transform that matrix, then feed the resulting numbers into log
 
 We first compared this with CSP on four users. We got thirty-seven point five percent, compared with twenty-five percent for CSP. That encouraged us to keep this decoder. We compare those early four-class scores only with each other.
 
-## Slide 5 — 2:45–3:40 — Speaker 2
+## Slide 5 — 2:40–3:30 — Speaker 2
 
 Once we had that working, we asked: what if we wait a little and look for the same prediction several times? Maybe that would help us avoid acting on an uncertain result.
 
@@ -48,7 +48,7 @@ So we looked more closely. In sixty-six trials, the model chose the same class i
 
 That meant we could keep getting the same answer without getting closer to the right answer. This led us to try correcting the scores and updating the decoder.
 
-## Slide 6 — 3:40–4:45 — Speaker 2
+## Slide 6 — 3:30–4:30 — Speaker 2
 
 Let me explain what we mean by those two options.
 
@@ -58,57 +58,57 @@ For retraining, we go back to the EEG examples and their labels. We use them to 
 
 We compared three choices for the same one hundred new labels: use them all for calibration, split them fifty-fifty, or use them all for retraining. We also kept the original two hundred training trials available.
 
-## Slide 7 — 4:45–6:00 — Speaker 3
+## Slide 7 — 4:30–5:10 — Speaker 2
 
-We used OpenBMI, with fifty-four people recorded on two days.
+So, this is how these attempts connect. Waiting did not fix the wrong predictions, so we tried correcting each user's scores. That took accuracy from sixty-three point five to sixty-five point nine four percent in our final comparison, but the gain was small and uncertain.
 
-We used thirty-six people to choose our settings. Then we evaluated those settings on the other eighteen people.
+We then compared that with updating the model, either with calibration or by retraining it fully. Those options gave larger improvements. We used the same test trials to compare them, and the models were already trained separately for each user.
 
-Within each person, we also kept the data separate. We trained on two hundred trials from Day One. We had one hundred trials from Day Two for updating or calibration. Then we tested on a separate one hundred Day Two trials.
+## Slide 8 — 5:10–6:10 — Speaker 3
 
-So, even for those eighteen test users, we trained a model using their own training data. We did not use their final test trials to train it or choose thresholds.
+We used all fifty-four people in OpenBMI, recorded on two days. We used thirty-six people to choose settings, then evaluated on the other eighteen.
 
-We also kept each trial's windows together, to avoid training and testing on overlapping EEG.
+Each person had their own model. We trained it on two hundred Day One trials and had one hundred Day Two trials for updating or calibration. Then we tested on a separate one hundred Day Two trials.
 
-This gave us eighteen hundred held-out trials for each method.
+We kept that final test set out of training and threshold selection. We also kept each trial's windows together, so overlapping EEG could not appear in both training and testing.
 
-## Slide 8 — 6:00–7:05 — Speaker 3
+That gave us eighteen hundred held-out trials for each method.
 
-Now we can look at the main result. On this slide, every model has to choose left or right for every trial. We are not skipping any trials.
+## Slide 9 — 6:10–7:10 — Speaker 3
 
-With the Day One model, we got sixty-three point five percent. With calibration, we got sixty-five point nine four. With updating and calibration together, we got sixty-eight point three nine. And with full retraining, we got seventy point three nine.
+Now we can compare the four bars. Each model answers every trial, so none can improve its accuracy by skipping difficult cases.
 
-That is six point eight nine percentage points above the original model. If we compare retraining with calibration alone, the difference is about four point four points.
+The Day One model gets sixty-three point five percent. Calibration gets sixty-five point nine four. Updating plus calibration gets sixty-eight point three nine, and full retraining gets seventy point three nine.
 
-So, with these data, we got the best accuracy by using the new labels to retrain the model. We then checked whether that improvement was shared across users.
+So we gain six point eight nine percentage points over the original model, and about four point four points over calibration alone.
 
-## Slide 9 — 7:05–7:55 — Speaker 4
+We got the best accuracy by using the new labels to retrain. We also checked whether this improvement was shared across users.
 
-Here, each dot is one person. It shows how their accuracy changed after retraining.
+## Slide 10 — 7:10–7:55 — Speaker 4
 
-We had fourteen people improve, two stay the same, and two get worse. For example, one person went from fifty to seventy-nine percent. Another went from sixty-one down to fifty-six.
+Here, each dot is one person. Fourteen improved after retraining, two stayed the same, and two got worse. One went from fifty to seventy-nine percent; another went from sixty-one down to fifty-six.
 
-We also repeatedly resampled the participants to estimate how much the average gain could vary. For retraining, the interval was about three to eleven percentage points. For calibration alone, it included zero, so that smaller gain was less clear.
+We repeatedly sampled from these participants and recalculated the average gain. For retraining, the interval was about three to eleven percentage points. For calibration, it included zero.
 
-There is still something we cannot separate here. We gave the model more data, and those data were also more recent. We need another comparison to work out how much each of those helped.
+So the gain from calibration was less clear. Also, when we retrained, we added more data and more recent data together. We still need to work out how much each of those helped.
 
-## Slide 10 — 7:55–8:55 — Speaker 4
+## Slide 11 — 7:55–8:50 — Speaker 4
 
-We also asked what to do when the model is unsure. Should we send the command, or wait?
+We also asked whether to send a command when the model is unsure.
 
-In the first row, we always give an answer. We have twelve hundred sixty-seven correct decisions and five hundred thirty-three wrong ones.
+In the first row, we always answer. We get twelve hundred sixty-seven correct decisions and five hundred thirty-three wrong ones.
 
-In the second row, we use the combined model and only send a command when it passes a confidence threshold. We have one thousand eighty correct, four hundred forty-nine wrong, and two hundred seventy-one skipped trials.
+In the second row, we use the combined model with a confidence threshold. We get one thousand eighty correct, four hundred forty-nine wrong, and two hundred seventy-one skipped trials.
 
-So we avoid eighty-four wrong commands, and we also lose one hundred eighty-seven correct ones. Whether that is useful depends on how costly a wrong action is and whether the person can retry.
+That means eighty-four fewer wrong commands, and one hundred eighty-seven fewer correct ones. Whether that helps depends on the cost of a wrong movement and whether the person can retry.
 
-Also, we changed both the model and the threshold between these rows. We cannot say the gate alone caused the difference. These are EEG decision counts; we tested the robot separately.
+We changed both the model and the threshold between these rows, so the gate alone cannot explain the difference. These are EEG decisions; we tested the robot separately.
 
-## Slide 11 — 8:55–9:40 — Speaker 4
+## Slide 12 — 8:50–9:40 — Speaker 4
 
-So, to wrap up, we built a system where EEG selects a target and the arm moves it. The main difficulty was recognizing the target the person wanted.
+So, to wrap up, we built a system where a person can use recorded EEG to select a target for a robotic arm.
 
-We tried waiting for consistent predictions, correcting the scores, and updating the model. With the same new-label budget, we got the highest accuracy from full retraining. We also saw why we need to count skipped trials when we judge a gate.
+We then compared several ways to improve that selection. By retraining each person's decoder with their labeled data from the second day, we increased accuracy from sixty-three point five to seventy point three nine percent. That is a gain of six point eight nine percentage points, and fourteen of the eighteen test users improved.
 
-Next, we would keep the training count fixed and change how recent the data are. We would also test robot tasks with retries. Thank you.
+We also learned that calibration gave a smaller improvement, and that avoiding wrong commands could leave more tasks unfinished. Overall, our experiments give us a practical direction for improving EEG-guided manipulation. Thank you.
 

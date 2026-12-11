@@ -16,15 +16,15 @@ DATA=json.loads((ROOT/'outputs/openbmi_full/confirmation_summary.json').read_tex
 P=Presentation();P.slide_width=Inches(13.333);P.slide_height=Inches(7.5)
 BG='F8F9FB';WHITE='FFFFFF';INK='17212D';MUTED='5E6979';BLUE='3036C9';PALE='ECEEFE';LINE='DDE2EA';GREEN='18846A';RED='B84747'
 FONT='Liberation Sans'
-TIMES=[20,45,45,55,55,65,75,65,50,60,45]
-SPEAKERS=[1,1,1,1,2,2,3,3,4,4,4]
+TIMES=[20,40,45,55,50,60,40,60,60,45,55,50]
+SPEAKERS=[1,1,1,1,2,2,2,3,3,4,4,4]
 SPEECH=[
 """Hi everyone. We built a system where a person uses EEG to select an object, and a robotic arm picks it up. We then asked how to recognize their intention more accurately when they come back on another day.""",
-"""Let me start with how the system works. We take a recorded EEG trial and play it through our decoder. We get a predicted intention, choose whether to send that command, and then let the arm find and move the selected cube.
+"""Let me start with how the system works. We play a recorded EEG trial through our decoder, predict an intention, and decide whether to send that command. The arm then finds and moves the selected cube.
 
-Now, imagine the person meant the red cube, and our decoder chose blue. The arm might pick up the blue cube and place it correctly. We would still count that as a failure, because we moved the wrong object.
+Imagine the person meant red, and we chose blue. The arm could move blue correctly, and we would still count that as a failure because it was the wrong object.
 
-We saw this problem in our experiments. So we focused on improving the decision about which target the person wanted.""",
+We saw this in our experiments. So we focused on improving the decision about which target the person wanted.""",
 """To work on that, we looked at three ideas from earlier research.
 
 First, we have methods like CSP. We combine signals from different electrodes and look for patterns whose variation helps distinguish imagined movements. We also considered covariance features, which describe how signals from different electrodes change together.
@@ -55,45 +55,42 @@ For calibration, we keep the decoder we already trained. Suppose it gives left a
 For retraining, we go back to the EEG examples and their labels. We use them to fit the model again, so it can learn a different way to recognize left and right.
 
 We compared three choices for the same one hundred new labels: use them all for calibration, split them fifty-fifty, or use them all for retraining. We also kept the original two hundred training trials available.""",
-"""We used OpenBMI, with fifty-four people recorded on two days.
+"""So, this is how these attempts connect. Waiting did not fix the wrong predictions, so we tried correcting each user's scores. That took accuracy from sixty-three point five to sixty-five point nine four percent in our final comparison, but the gain was small and uncertain.
 
-We used thirty-six people to choose our settings. Then we evaluated those settings on the other eighteen people.
+We then compared that with updating the model, either with calibration or by retraining it fully. Those options gave larger improvements. We used the same test trials to compare them, and the models were already trained separately for each user.""",
+"""We used all fifty-four people in OpenBMI, recorded on two days. We used thirty-six people to choose settings, then evaluated on the other eighteen.
 
-Within each person, we also kept the data separate. We trained on two hundred trials from Day One. We had one hundred trials from Day Two for updating or calibration. Then we tested on a separate one hundred Day Two trials.
+Each person had their own model. We trained it on two hundred Day One trials and had one hundred Day Two trials for updating or calibration. Then we tested on a separate one hundred Day Two trials.
 
-So, even for those eighteen test users, we trained a model using their own training data. We did not use their final test trials to train it or choose thresholds.
+We kept that final test set out of training and threshold selection. We also kept each trial's windows together, so overlapping EEG could not appear in both training and testing.
 
-We also kept each trial's windows together, to avoid training and testing on overlapping EEG.
+That gave us eighteen hundred held-out trials for each method.""",
+"""Now we can compare the four bars. Each model answers every trial, so none can improve its accuracy by skipping difficult cases.
 
-This gave us eighteen hundred held-out trials for each method.""",
-"""Now we can look at the main result. On this slide, every model has to choose left or right for every trial. We are not skipping any trials.
+The Day One model gets sixty-three point five percent. Calibration gets sixty-five point nine four. Updating plus calibration gets sixty-eight point three nine, and full retraining gets seventy point three nine.
 
-With the Day One model, we got sixty-three point five percent. With calibration, we got sixty-five point nine four. With updating and calibration together, we got sixty-eight point three nine. And with full retraining, we got seventy point three nine.
+So we gain six point eight nine percentage points over the original model, and about four point four points over calibration alone.
 
-That is six point eight nine percentage points above the original model. If we compare retraining with calibration alone, the difference is about four point four points.
+We got the best accuracy by using the new labels to retrain. We also checked whether this improvement was shared across users.""",
+"""Here, each dot is one person. Fourteen improved after retraining, two stayed the same, and two got worse. One went from fifty to seventy-nine percent; another went from sixty-one down to fifty-six.
 
-So, with these data, we got the best accuracy by using the new labels to retrain the model. We then checked whether that improvement was shared across users.""",
-"""Here, each dot is one person. It shows how their accuracy changed after retraining.
+We repeatedly sampled from these participants and recalculated the average gain. For retraining, the interval was about three to eleven percentage points. For calibration, it included zero.
 
-We had fourteen people improve, two stay the same, and two get worse. For example, one person went from fifty to seventy-nine percent. Another went from sixty-one down to fifty-six.
+So the gain from calibration was less clear. Also, when we retrained, we added more data and more recent data together. We still need to work out how much each of those helped.""",
+"""We also asked whether to send a command when the model is unsure.
 
-We also repeatedly resampled the participants to estimate how much the average gain could vary. For retraining, the interval was about three to eleven percentage points. For calibration alone, it included zero, so that smaller gain was less clear.
+In the first row, we always answer. We get twelve hundred sixty-seven correct decisions and five hundred thirty-three wrong ones.
 
-There is still something we cannot separate here. We gave the model more data, and those data were also more recent. We need another comparison to work out how much each of those helped.""",
-"""We also asked what to do when the model is unsure. Should we send the command, or wait?
+In the second row, we use the combined model with a confidence threshold. We get one thousand eighty correct, four hundred forty-nine wrong, and two hundred seventy-one skipped trials.
 
-In the first row, we always give an answer. We have twelve hundred sixty-seven correct decisions and five hundred thirty-three wrong ones.
+That means eighty-four fewer wrong commands, and one hundred eighty-seven fewer correct ones. Whether that helps depends on the cost of a wrong movement and whether the person can retry.
 
-In the second row, we use the combined model and only send a command when it passes a confidence threshold. We have one thousand eighty correct, four hundred forty-nine wrong, and two hundred seventy-one skipped trials.
+We changed both the model and the threshold between these rows, so the gate alone cannot explain the difference. These are EEG decisions; we tested the robot separately.""",
+"""So, to wrap up, we built a system where a person can use recorded EEG to select a target for a robotic arm.
 
-So we avoid eighty-four wrong commands, and we also lose one hundred eighty-seven correct ones. Whether that is useful depends on how costly a wrong action is and whether the person can retry.
+We then compared several ways to improve that selection. By retraining each person's decoder with their labeled data from the second day, we increased accuracy from sixty-three point five to seventy point three nine percent. That is a gain of six point eight nine percentage points, and fourteen of the eighteen test users improved.
 
-Also, we changed both the model and the threshold between these rows. We cannot say the gate alone caused the difference. These are EEG decision counts; we tested the robot separately.""",
-"""So, to wrap up, we built a system where EEG selects a target and the arm moves it. The main difficulty was recognizing the target the person wanted.
-
-We tried waiting for consistent predictions, correcting the scores, and updating the model. With the same new-label budget, we got the highest accuracy from full retraining. We also saw why we need to count skipped trials when we judge a gate.
-
-Next, we would keep the training count fixed and change how recent the data are. We would also test robot tasks with retries. Thank you."""
+We also learned that calibration gave a smaller improvement, and that avoiding wrong commands could leave more tasks unfinished. Overall, our experiments give us a practical direction for improving EEG-guided manipulation. Thank you."""
 ]
 
 
@@ -201,7 +198,18 @@ text(s,'Same 100 new labels:',.86,5.77,3.0,.42,19,BLUE,True)
 text(s,'0 / 100   calibrate      50 / 50   combine      100 / 0   retrain',3.8,5.77,8.55,.7,19)
 tag(s,'The comparison is how to allocate labels—not which method gets more labels.')
 
-# 7: full cohort + strict within-user splits.
+# 7: connect the hypotheses and outcomes within the same final test set.
+s=slide('Our improvement path','How we moved from low accuracy to model updating',
+    subtitle='Final OpenBMI comparison: same 1,800 test trials; Day 1 baseline = 63.50%.',
+    source='All methods were already user-specific; output calibration is not signal registration.')
+table(s,['Attempt','What we change','Accuracy','What we learned'],
+    [['Personal calibration','Confidence and class preference','65.94%','Small gain; interval includes 0'],
+     ['Update + calibration','Model weights, then output scores','68.39%','Larger observed improvement'],
+     ['Full retraining','Refit using all 300 labeled trials','70.39%','Best accuracy in this comparison']],
+    .75,2.72,[3.15,4.25,1.65,2.65],.83)
+tag(s,'After temporal consistency failed, we tested score correction and decoder updating.')
+
+# 8: full cohort + strict within-user splits.
 s=slide('Fair experiment and leakage prevention','54 participants, with two levels of separation',
     subtitle='Small-cohort calibration gains were inconsistent; final comparisons use all 54 users.',
     source='OpenBMI (Lee et al., 2019); frozen full-data protocol; 108 verified caches')
@@ -211,7 +219,7 @@ table(s,['Each user’s records','Count','Role'],[['Day 1: both recording blocks
 text(s,'18 × 100 = 1,800 final test trials',.85,6.3,7.1,.55,23,BLUE,True)
 text(s,'Windows stay in their trial.\nEach user gets their own model.',8.05,6.2,4.2,.75,16,MUTED)
 
-# 8: editable chart built from actual saved aggregate metrics.
+# 9: editable chart built from actual saved aggregate metrics.
 s=slide('Main result','Full retraining gave the highest unconditional accuracy',source='Same 18 users / 1,800 target-day trials; outputs/openbmi_full/confirmation_summary.json')
 chart_data=CategoryChartData();chart_data.categories=['Day 1 baseline','Output calibration','Update + calibrate','Full retraining']
 vals=[100*DATA['overall'][k]['correct_rate'] for k in ['raw_argmax','bias_argmax','joint_argmax','full_argmax']]
@@ -230,7 +238,7 @@ text(s,'vs. Day 1 model',9.89,3.62,2.25,.6,17,WHITE)
 text(s,'+4.39 pp\nvs. calibration alone',9.89,4.36,2.25,.8,18,WHITE,True)
 tag(s,'No rejected trials in this figure: improvement is not obtained by skipping cases.')
 
-# 9: individual effect and interpretation, native editable dots.
+# 10: individual effect and interpretation, native editable dots.
 s=slide('Result analysis','Most users improved, but the gain was not universal',source='All confirmation users; paired-user bootstrap; report §7.2 / per-user appendix')
 x0=1.4;span=7.1;y0=3.8
 rect(s,x0,y0,span,.018,LINE)
@@ -247,60 +255,39 @@ for yy,n,label,c in [(2.4,14,'improved',BLUE),(3.3,2,'unchanged',MUTED),(4.2,2,'
 text(s,'Descriptive retraining-gain interval: +3.00 to +11.33 pp',.82,5.67,11.8,.45,20,BLUE,True)
 tag(s,'More data and newer data change together—their separate effects remain unresolved.')
 
-# 10: decision cost, not a misleading ablation claim.
+# 11: decision cost, not a misleading ablation claim.
 s=slide('Decision policy and task consequences','Fewer erroneous commands can also mean fewer completed tasks',source='Frozen policies on 1,800 EEG trials; different models AND thresholds; not a gate-only ablation')
 table(s,['Complete policy','Correct','Wrong','Abstain'],[['Retrain all, always answer',1267,533,0],['Update + calibrate, gated',1080,449,271]],.75,2.45,[6.2,1.8,1.8,1.5],.72)
 for x,n,t,c in [(.85,'84 fewer','wrong commands',GREEN),(5.0,'187 fewer','correct commands',RED),(9.12,'271','abstentions',BLUE)]:
     text(s,n,x,5.0,3.55,.65,30,c,True);text(s,t,x,5.72,3.55,.5,19,MUTED)
 tag(s,'Choose the operating point from application costs—not accepted accuracy alone.')
 
-# 11: answers rather than a generic summary.
-s=slide('Takeaways','Improve the intention decoder before adding control complexity',source='Scope: recorded, cued EEG; physical simulation demonstrated separately')
+# 12: answers rather than a generic summary.
+s=slide('Conclusion','We improved EEG decoding through target-day model updates',source='Scope: recorded, cued EEG; physical simulation demonstrated separately')
 for yy,n,title,body in [(2.15,'1','The full pathway works','EEG selects a target; the autonomous arm handles execution.'),
- (3.45,'2','Stable confidence is not enough','Temporal consistency did not repair stable classification errors.'),
- (4.75,'3','Retraining was the strongest tested option','70.39% vs. 63.50%; calibration alone had a smaller, less clear gain.')]:
+ (3.45,'2','We compared uses of the same new labels','Calibration had limited gains; retraining gave the highest accuracy.'),
+ (4.75,'3','Accuracy increased by 6.89 percentage points','63.50% to 70.39%; 14 of 18 confirmation users improved.')]:
     rect(s,.8,yy,.55,.55,BLUE,radius=True);text(s,n,.95,yy+.05,.28,.4,22,WHITE,True)
     text(s,title,1.62,yy,10.6,.45,23,BLUE,True);text(s,body,1.64,yy+.56,10.6,.65,19)
 tag(s,'Next: fix the trial count, vary data recency, then test closed-loop retry policies.')
 
-# 12–14: backup material only.
-s=slide('Backup: validation','What prevents information leakage?',source='Report §6; tests and frozen-code audits; not included in the 10-minute delivery')
-for yy,t in [(2.25,'Training, adaptation, and target-test recordings have explicit roles.'),(3.02,'All overlapping windows remain within their parent trial.'),(3.79,'Scalers and classifier weights fit training trials only.'),(4.56,'Personal thresholds use cross-fitted calibration scores; global settings use development users.'),(5.33,'Confirmation labels score results only; no test-driven user selection.')]:
-    text(s,'•  '+t,.85,yy,11.6,.68,22)
-
-s=slide('Backup: all confirmation users','Individual scores are retained, including declines',source='Unconditional accuracy, each user has 100 held-out trials; not included in the timed talk')
-users=list(DATA['per_subject'].items())
-for start,x in [(0,.75),(9,6.95)]:
-    rows=[]
-    for user,m in users[start:start+9]:rows.append(['S'+user,f"{m['raw_argmax']['correct']}",f"{m['bias_argmax']['correct']}",f"{m['full_argmax']['correct']}"])
-    table(s,['User','Day 1','Calibrate','Retrain'],rows,x,2.25,[1.2,1.2,1.5,1.4],.42)
-
-s=slide('Backup: references','Prior algorithms and dataset sources',source='Full references and protocols are in the report and repository')
-refs=[
- 'Vidaurre et al. (2011). Machine-learning-based coadaptive calibration.\nNeural Computation. doi:10.1162/NECO_a_00089',
- 'Guo et al. (2017). On Calibration of Modern Neural Networks. ICML.\nproceedings.mlr.press/v70/guo17a.html',
- 'Suurmeijer et al. (2025). Uncertainty Quantification for Motor Imagery BCI.\narxiv.org/abs/2507.07511',
- 'Lee et al. (2019). EEG dataset and OpenBMI toolbox. GigaScience.\ndoi:10.1093/gigascience/giz002',
- 'Ganeshkumar et al. (2017). Reject option for EEG motor-imagery BCI.\ndoi:10.1109/EMBC.2017.8037479']
-for i,r in enumerate(refs):text(s,r,.8,2.12+i*.87,11.8,.75,17)
-
 elapsed=0;timeline=[];markdown=['# Revised ten-minute presentation','',
-    '11 main slides + 3 backup slides. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.',
+    '12 presentation slides, with no backup pages. The target finish is 9:40, leaving 20 seconds before a strict 10-minute cutoff.',
     'Each main-slide section below contains the spoken script.','']
 def stamp(t):return f'{t//60}:{t%60:02d}'
 for i,s in enumerate(P.slides):
-    if i<11:
+    if i<len(SPEECH):
         count=len(re.findall(r"\b\w+(?:[’'-]\w+)*\b",SPEECH[i]));timing=f'{stamp(elapsed)}–{stamp(elapsed+TIMES[i])}'
         timeline.append(dict(slide=i+1,start=stamp(elapsed),end=stamp(elapsed+TIMES[i]),seconds=TIMES[i],speaker=SPEAKERS[i],words=count))
         note=f'Slide {i+1} | Speaker {SPEAKERS[i]} | {timing}\n\n{SPEECH[i]}'
         markdown+=[f'## Slide {i+1} — {timing} — Speaker {SPEAKERS[i]}','',SPEECH[i],'']
         elapsed+=TIMES[i]
     else:
-        note='Backup slide — Q&A only.'
+        raise ValueError('Unexpected slide without a spoken script')
     notes(s,note)
 out=HERE/'BCI_presentation_revised_10min.pptx';P.save(out)
 words=sum(r['words'] for r in timeline)
 markdown.insert(4,f'Main spoken text: {words} words. Planned finish: {stamp(elapsed)}. Data budget and complete-policy comparisons are explained explicitly.')
 (HERE/'Speaker_Script_revised_10min.md').write_text('\n'.join(markdown)+'\n')
-(HERE/'timing_revised_10min.json').write_text(json.dumps(dict(main_slides=11,backup_slides=3,spoken_words=words,planned_finish=stamp(elapsed),timeline=timeline),indent=2)+'\n')
+(HERE/'timing_revised_10min.json').write_text(json.dumps(dict(main_slides=len(SPEECH),backup_slides=0,spoken_words=words,planned_finish=stamp(elapsed),timeline=timeline),indent=2)+'\n')
 print(json.dumps(dict(output=str(out),main_words=words,finish=stamp(elapsed)),indent=2))
